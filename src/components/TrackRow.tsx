@@ -21,17 +21,36 @@ export default function TrackRow({ track, queue, channel }: Props) {
     play(track, queue, channel);
   };
 
-  const handleDownload = () => {
+  const handleDownload = async () => {
     if (disabled) return;
+
     const href = buildAudioUrl(track.audiofile);
     if (!href) return;
-    const a = document.createElement("a");
-    a.href = href;
-    a.download = `${track.titleExecutorFull} - ${track.titleTrack}.mp3`;
-    a.target = "_blank";
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
+
+    const fileName = `${track.titleExecutorFull} - ${track.titleTrack}.mp3`;
+
+    try {
+      // 1. Скачиваем файл как Blob
+      const response = await fetch(href);
+      if (!response.ok) throw new Error("Network response was not ok");
+
+      const blob = await response.blob();
+
+      // 2. Создаём временную ссылку того же домена
+      const blobUrl = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = blobUrl;
+      a.download = fileName;
+
+      // 3. Триггерим скачивание и убираем за собой
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(blobUrl);
+    } catch (err) {
+      console.error("Download failed:", err);
+      // Опционально: показать пользователю сообщение об ошибке
+    }
   };
 
   return (

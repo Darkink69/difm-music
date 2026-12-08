@@ -12,15 +12,16 @@ export default function FavoritesView() {
     );
   }
 
-  // Для избранного используем псевдо-канал — очередь формируется из самих избранных
   const channel = { site: "favorites", channelId: 0, channelName: "Избранное" };
 
   return (
-    <div className="w-full max-w-7xl mx-auto px-6 py-8">
+    <div className="w-full max-w-7xl mx-auto px-6 py-8 overflow-hidden">
       <h2 className="text-3xl font-bold mb-6">Избранное</h2>
-      {favorites.map((t) => (
-        <TrackRow key={t.id} track={t} queue={favorites} channel={channel} />
-      ))}
+      <div className="w-full overflow-hidden">
+        {favorites.map((t) => (
+          <TrackRow key={t.id} track={t} queue={favorites} channel={channel} />
+        ))}
+      </div>
     </div>
   );
 }

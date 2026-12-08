@@ -1,5 +1,17 @@
 @import "tailwindcss";
 
+html, body, #root {
+  background-color: #000;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  color: #fff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
 /* Скрыть горизонтальный скроллбар у шапки табов */
 .no-scrollbar {
   -ms-overflow-style: none;
@@ -64,11 +76,10 @@
     font-size: 24px !important;
   }
   .player-bar .rhap_main-controls-button svg {
-    width: 24px !important;
-    height: 24px !important;
+    width: 36px !important;
+    height: 36px !important;
   }
 
-  /* Плеер не выпирает */
   .player-bar,
   .player-bar .rhap_container,
   .player-bar .rhap_main {
