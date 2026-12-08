@@ -218,14 +218,55 @@ interface PlayerBarProps {
   onPause: () => void;
 }
 
+interface PlayerBarProps {
+  playerRef: RefObject<H5AudioPlayer | null>;
+  onOpenPip: () => void;
+  onPlay: () => void;
+  onPause: () => void;
+}
+
 function PlayerBar({ playerRef, onOpenPip, onPlay, onPause }: PlayerBarProps) {
   const { currentTrack, currentChannel, next, prev } = usePlayer();
+  const [progress, setProgress] = useState(0); // 0..1
+
+  // Обновляем прогресс для мобильной полосы
+  useEffect(() => {
+    const audio = playerRef.current?.audio.current;
+    if (!audio) return;
+    const onTime = () => {
+      if (!audio.duration || !isFinite(audio.duration)) return;
+      setProgress(audio.currentTime / audio.duration);
+    };
+    audio.addEventListener("timeupdate", onTime);
+    audio.addEventListener("loadedmetadata", onTime);
+    return () => {
+      audio.removeEventListener("timeupdate", onTime);
+      audio.removeEventListener("loadedmetadata", onTime);
+    };
+  }, [playerRef, currentTrack]);
+
+  const handleSeekMobile = (e: React.MouseEvent<HTMLDivElement>) => {
+    const audio = playerRef.current?.audio.current;
+    if (!audio || !audio.duration) return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    const ratio = (e.clientX - rect.left) / rect.width;
+    audio.currentTime = ratio * audio.duration;
+    setProgress(ratio);
+  };
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 bg-neutral-950 border-t border-neutral-800">
-      <div className="w-full px-3 md:px-6 py-2 md:py-3 flex items-center gap-2 md:gap-4 overflow-hidden">
-        {/* обложка */}
-        <div className="w-8 h-8 md:w-16 md:h-16 rounded-md overflow-hidden bg-neutral-900 shrink-0">
+      <div className="relative w-full px-3 md:px-6 py-2 md:py-3 flex items-center gap-2 md:gap-4 overflow-hidden player-bar">
+        {/* Мобильная полоса прогресса — сверху, без отступов */}
+        <div className="mobile-progress" onClick={handleSeekMobile}>
+          <div
+            className="mobile-progress-filled"
+            style={{ width: `${progress * 100}%` }}
+          />
+        </div>
+
+        {/* обложка — увеличили на мобильных (32 → 40) */}
+        <div className="w-10 h-10 md:w-16 md:h-16 rounded-md overflow-hidden bg-neutral-900 shrink-0">
           {currentTrack && (
             <img
               src={buildImageUrl(currentTrack.coverOriginal)}
@@ -235,8 +276,8 @@ function PlayerBar({ playerRef, onOpenPip, onPlay, onPause }: PlayerBarProps) {
           )}
         </div>
 
-        {/* инфо — уже на мобильных, крупнее шрифт на десктопе */}
-        <div className="min-w-0 shrink w-24 sm:w-32 md:w-64">
+        {/* инфо */}
+        <div className="min-w-0 shrink w-40 sm:w-32 md:w-64">
           <div className="text-xs md:text-sm font-semibold text-white truncate">
             {currentTrack?.titleTrack ?? "---"}
           </div>
@@ -246,7 +287,7 @@ function PlayerBar({ playerRef, onOpenPip, onPlay, onPause }: PlayerBarProps) {
           </div>
         </div>
 
-        {/* плеер — не даём ему расширяться за пределы */}
+        {/* плеер */}
         <div className="flex-1 min-w-0 player-bar overflow-hidden">
           <H5AudioPlayer
             ref={playerRef}
@@ -317,7 +358,6 @@ function MiniPlayer({
         fontFamily: "system-ui, -apple-system, sans-serif",
       }}
     >
-      {/* затемнение */}
       <div
         style={{
           position: "absolute",
@@ -327,7 +367,6 @@ function MiniPlayer({
         }}
       />
 
-      {/* кнопки по hover */}
       <div
         style={{
           position: "absolute",
@@ -335,13 +374,13 @@ function MiniPlayer({
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          gap: 16,
+          gap: 24,
           opacity: hovered ? 1 : 0,
           transition: "opacity 0.2s ease",
         }}
       >
-        <button onClick={onPrev} aria-label="Назад" style={btnStyle(40)}>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff">
+        <button onClick={onPrev} aria-label="Назад" style={btnStyle(80)}>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="#fff">
             <polygon points="19,5 9,12 19,19" />
             <rect x="5" y="5" width="3" height="14" />
           </svg>
@@ -350,29 +389,28 @@ function MiniPlayer({
         <button
           onClick={onTogglePlay}
           aria-label={isPlaying ? "Pause" : "Play"}
-          style={btnStyle(52)}
+          style={btnStyle(104)}
         >
           {isPlaying ? (
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="#fff">
               <rect x="6" y="4" width="4" height="16" />
               <rect x="14" y="4" width="4" height="16" />
             </svg>
           ) : (
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="#fff">
               <polygon points="6,4 20,12 6,20" />
             </svg>
           )}
         </button>
 
-        <button onClick={onNext} aria-label="Вперёд" style={btnStyle(40)}>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff">
+        <button onClick={onNext} aria-label="Вперёд" style={btnStyle(80)}>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="#fff">
             <polygon points="5,5 15,12 5,19" />
             <rect x="16" y="5" width="3" height="14" />
           </svg>
         </button>
       </div>
 
-      {/* инфо о треке */}
       <div
         style={{
           position: "absolute",

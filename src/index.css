@@ -10,64 +10,94 @@
 }
 
 /* --- Плеер: общие правила --- */
+.player-bar {
+  position: relative;
+}
 .player-bar .rhap_container {
   padding: 0;
   min-width: 0;
 }
-
 .player-bar .rhap_main-controls,
 .player-bar .rhap_controls-section {
   display: flex;
   align-items: center;
   min-width: 0;
 }
-
 .player-bar .rhap_progress-section {
   display: none !important;
 }
-
 .player-bar .rhap_volume-container {
   margin-right: 0.75rem;
 }
-
 .player-bar .rhap_main-controls {
   gap: 0.25rem;
 }
 
 /* --- Плеер: мобильные правила --- */
 @media (max-width: 767px) {
-  /* скрываем громкость и прогресс на мобильных */
-  .player-bar .rhap_volume-container,
+  /* Скрываем громкость (остаётся только на десктопе) */
+  .player-bar .rhap_volume-container {
+    display: none !important;
+  }
+
+  /* Скрываем стандартную секцию прогресса внутри контролов,
+     т.к. полосу выносим наверх панели отдельным блоком */
   .player-bar .rhap_progress-section,
   .player-bar .rhap_progress-container {
     display: none !important;
   }
 
-  /* уменьшаем кнопки, чтобы всё влезло на iPhone SE */
-  .player-bar .rhap_main-controls {
-    gap: 0;
-  }
-
-  .player-bar .rhap_main-controls-button {
-    width: 28px !important;
-    height: 28px !important;
-    font-size: 20px !important;
-  }
-
-  .player-bar .rhap_main-controls-button svg {
-    width: 20px !important;
-    height: 20px !important;
-  }
-
+  /* Контролы прижимаем влево, чтобы не было "дыры" от текста до кнопок */
   .player-bar .rhap_controls-section {
-    justify-content: flex-end;
+    justify-content: flex-start;
+    flex-grow: 0;
+    flex-shrink: 0;
   }
 
-  /* плеер не должен выпирать */
+  /* Увеличиваем кнопки: чуть больше, чем было (28 → 36) */
+  .player-bar .rhap_main-controls {
+    gap: 0.125rem;
+  }
+  .player-bar .rhap_main-controls-button {
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 24px !important;
+  }
+  .player-bar .rhap_main-controls-button svg {
+    width: 24px !important;
+    height: 24px !important;
+  }
+
+  /* Плеер не выпирает */
   .player-bar,
   .player-bar .rhap_container,
   .player-bar .rhap_main {
     min-width: 0 !important;
     overflow: hidden;
+  }
+}
+
+/* --- Мобильная полоса прогресса поверх панели --- */
+/* Толщина полосы ≈ 6px (было 4px) и на всю ширину без отступов */
+.player-bar .mobile-progress {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .player-bar .mobile-progress {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+    z-index: 10;
+  }
+  .player-bar .mobile-progress-filled {
+    height: 100%;
+    background: #fff;
+    transition: width 0.1s linear;
   }
 }
