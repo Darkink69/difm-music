@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* Скрыть горизонтальный скроллбар у шапки табов */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* --- Плеер: общие правила --- */
+.player-bar .rhap_container {
+  padding: 0;
+  min-width: 0;
+}
+
+.player-bar .rhap_main-controls,
+.player-bar .rhap_controls-section {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.player-bar .rhap_progress-section {
+  display: none !important;
+}
+
+.player-bar .rhap_volume-container {
+  margin-right: 0.75rem;
+}
+
+.player-bar .rhap_main-controls {
+  gap: 0.25rem;
+}
+
+/* --- Плеер: мобильные правила --- */
+@media (max-width: 767px) {
+  /* скрываем громкость и прогресс на мобильных */
+  .player-bar .rhap_volume-container,
+  .player-bar .rhap_progress-section,
+  .player-bar .rhap_progress-container {
+    display: none !important;
+  }
+
+  /* уменьшаем кнопки, чтобы всё влезло на iPhone SE */
+  .player-bar .rhap_main-controls {
+    gap: 0;
+  }
+
+  .player-bar .rhap_main-controls-button {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 20px !important;
+  }
+
+  .player-bar .rhap_main-controls-button svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  .player-bar .rhap_controls-section {
+    justify-content: flex-end;
+  }
+
+  /* плеер не должен выпирать */
+  .player-bar,
+  .player-bar .rhap_container,
+  .player-bar .rhap_main {
+    min-width: 0 !important;
+    overflow: hidden;
+  }
+}
