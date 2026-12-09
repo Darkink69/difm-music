@@ -29,8 +29,9 @@ body {
   padding: 0;
   min-width: 0;
 }
-.player-bar .rhap_main-controls,
-.player-bar .rhap_controls-section {
+.player-bar .rhap_main,
+.player-bar .rhap_controls-section,
+.player-bar .rhap_main-controls {
   display: flex;
   align-items: center;
   min-width: 0;
@@ -43,6 +44,16 @@ body {
 }
 .player-bar .rhap_main-controls {
   gap: 0.25rem;
+}
+
+/* Цвет полосы проигрывания (десктоп) */
+.player-bar .rhap_progress-filled,
+.player-bar .rhap_progress-indicator,
+.player-bar .rhap_volume-indicator {
+  background-color: #26a69a !important;
+}
+.player-bar .rhap_progress-indicator {
+  box-shadow: none !important;
 }
 
 /* --- Плеер: мобильные правила --- */
@@ -89,7 +100,6 @@ body {
 }
 
 /* --- Мобильная полоса прогресса поверх панели --- */
-/* Толщина полосы ≈ 6px (было 4px) и на всю ширину без отступов */
 .player-bar .mobile-progress {
   display: none;
 }
@@ -101,14 +111,14 @@ body {
     top: 0;
     left: 0;
     right: 0;
-    height: 6px;
+    height: 3px;                       /* было 6px → 3px */
     background: rgba(255, 255, 255, 0.15);
     cursor: pointer;
     z-index: 10;
   }
   .player-bar .mobile-progress-filled {
     height: 100%;
-    background: #fff;
+    background: #26a69a;               /* было #fff */
     transition: width 0.1s linear;
   }
 }

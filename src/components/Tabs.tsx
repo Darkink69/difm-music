@@ -1,41 +1,66 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import NetworkBlock from "./NetworkBlock";
 import PlaylistView from "./PlaylistView";
 import FavoritesView from "./FavoritesView";
+import SearchResultsView from "./SearchResultsView";
 import { NETWORKS } from "../config/networks";
 import type { Channel } from "../types/channel";
 import type { ActiveChannelInfo } from "../types/track";
-import type { TabKey } from "../config/tabs";
 import { buildAssetUrl } from "../api/channels";
+import { useSearch } from "../search/SearchContext";
+
+type ThirdTab =
+  | { kind: "channel"; info: ActiveChannelInfo }
+  | { kind: "search" }
+  | null;
 
 export default function Tabs() {
-  const [active, setActive] = useState<TabKey>("playlists");
-  const [activeChannel, setActiveChannel] = useState<ActiveChannelInfo | null>(
-    null,
+  const [active, setActive] = useState<"favorites" | "playlists" | "third">(
+    "playlists",
   );
+  const [thirdTab, setThirdTab] = useState<ThirdTab>(null);
+
+  const { lastRunAt } = useSearch();
+
+  // при новом поиске — переключаемся на третью вкладку (результаты)
+  useEffect(() => {
+    if (lastRunAt > 0) {
+      setThirdTab({ kind: "search" });
+      setActive("third");
+    }
+  }, [lastRunAt]);
 
   const handleChannelSelect = (channel: Channel, site: string) => {
-    setActiveChannel({
-      site,
-      channelId: channel.id,
-      channelName: channel.name,
-      imageUrl: channel.image_square
-        ? buildAssetUrl(channel.image_square)
-        : undefined,
+    setThirdTab({
+      kind: "channel",
+      info: {
+        site,
+        channelId: channel.id,
+        channelName: channel.name,
+        imageUrl: channel.image_square
+          ? buildAssetUrl(channel.image_square)
+          : undefined,
+      },
     });
-    setActive("playlist");
+    setActive("third");
   };
 
-  const tabBtn = (key: TabKey) =>
+  const tabBtn = (key: "favorites" | "playlists" | "third") =>
     `flex items-center gap-2 flex-shrink-0 whitespace-nowrap px-4 py-3 text-sm font-medium transition-colors border-b-2 ${
       active === key
         ? "border-white text-white"
         : "border-transparent text-neutral-500 hover:text-neutral-300"
     }`;
 
+  const thirdLabel =
+    thirdTab?.kind === "channel"
+      ? thirdTab.info.channelName
+      : thirdTab?.kind === "search"
+        ? "Результаты поиска"
+        : null;
+
   return (
     <div className="w-full">
-      {/* Шапка табов: на мобильных — свайп по горизонтали */}
       <div className="w-full max-w-7xl mx-auto px-0 md:px-6">
         <div className="overflow-x-auto no-scrollbar">
           <div className="flex gap-2 border-b border-neutral-800 px-4 md:px-0 min-w-max">
@@ -74,10 +99,10 @@ export default function Tabs() {
               Плейлисты
             </button>
 
-            {activeChannel && (
+            {thirdLabel && (
               <button
-                onClick={() => setActive("playlist")}
-                className={tabBtn("playlist")}
+                onClick={() => setActive("third")}
+                className={tabBtn("third")}
               >
                 <svg
                   width="18"
@@ -93,7 +118,7 @@ export default function Tabs() {
                   <line x1="4" y1="12" x2="20" y2="12" />
                   <line x1="4" y1="18" x2="14" y2="18" />
                 </svg>
-                {activeChannel.channelName}
+                {thirdLabel}
               </button>
             )}
           </div>
@@ -114,8 +139,12 @@ export default function Tabs() {
         </div>
       )}
 
-      {active === "playlist" && activeChannel && (
-        <PlaylistView activeChannel={activeChannel} />
+      {active === "third" && thirdTab?.kind === "channel" && (
+        <PlaylistView activeChannel={thirdTab.info} />
+      )}
+
+      {active === "third" && thirdTab?.kind === "search" && (
+        <SearchResultsView />
       )}
     </div>
   );
