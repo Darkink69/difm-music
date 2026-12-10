@@ -13,6 +13,7 @@ import H5AudioPlayer, { RHAP_UI } from "react-h5-audio-player";
 import "react-h5-audio-player/lib/styles.css";
 import type { ActiveChannelInfo, Track } from "../types/track";
 import { buildAudioUrl, buildImageUrl } from "../utils/format";
+import { useFavorites } from "../hooks/useFavorites";
 
 interface PlayerCtx {
   queue: Track[];
@@ -36,6 +37,25 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [pipWindow, setPipWindow] = useState<Window | null>(null);
   const playerRef = useRef<H5AudioPlayer>(null);
+  const { favorites } = useFavorites();
+  const initializedRef = useRef(false);
+
+  useEffect(() => {
+    if (initializedRef.current) return;
+    if (favorites.length === 0) return;
+    if (queue.length > 0) return;
+
+    initializedRef.current = true;
+    // const last = favorites[favorites.length - 1];
+
+    setQueue(favorites);
+    setCurrentIndex(favorites.length - 1);
+    setCurrentChannel({
+      site: "favorites",
+      channelId: 0,
+      channelName: "Избранное",
+    });
+  }, [favorites, queue.length]);
 
   const currentTrack =
     currentIndex >= 0 && currentIndex < queue.length

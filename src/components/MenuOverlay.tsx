@@ -78,7 +78,7 @@ export default function MenuOverlay({ open, onClose }: MenuOverlayProps) {
 
         {/* Другие проекты */}
         <div className="w-full max-w-3xl mt-14">
-          <h3 className="text-neutral-400 text-sm font-medium mb-4 text-center md:text-left">
+          <h3 className="text-neutral-400 text-sm font-medium mb-4 text-center">
             Другие проекты
           </h3>
           <div className="flex flex-col md:flex-row gap-6 items-stretch justify-center">
