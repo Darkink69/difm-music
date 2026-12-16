@@ -1,31 +1,13 @@
-import { useEffect, useRef } from "react";
 import { useSearch } from "../search/SearchContext";
 
-const DEBOUNCE_MS = 500;
 const MIN_QUERY_LEN = 3;
 
 export default function SearchBar() {
   const { query, setQuery, runSearch, clear } = useSearch();
-  const timer = useRef<number | null>(null);
-
-  // debounce-поиск
-  useEffect(() => {
-    if (timer.current) window.clearTimeout(timer.current);
-    const trimmed = query.trim();
-    if (trimmed.length < MIN_QUERY_LEN) return;
-
-    timer.current = window.setTimeout(() => {
-      runSearch(trimmed);
-    }, DEBOUNCE_MS);
-
-    return () => {
-      if (timer.current) window.clearTimeout(timer.current);
-    };
-  }, [query, runSearch]);
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
-      if (timer.current) window.clearTimeout(timer.current);
+      if (query.trim().length < MIN_QUERY_LEN) return;
       runSearch(query);
     }
   };

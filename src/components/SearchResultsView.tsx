@@ -12,10 +12,17 @@ const SEARCH_PSEUDO_CHANNEL: ActiveChannelInfo = {
 };
 
 export default function SearchResultsView() {
-  const { results, loading, error, query, hasSearched } = useSearch();
+  const {
+    results,
+    loading,
+    error,
+    query,
+    hasSearched,
+    searchMore,
+    usedMoreLimit,
+  } = useSearch();
   const [visible, setVisible] = useState(PAGE_SIZE);
 
-  // сбрасываем пагинацию при новом наборе
   useEffect(() => {
     setVisible(PAGE_SIZE);
   }, [results]);
@@ -51,6 +58,7 @@ export default function SearchResultsView() {
             ))}
           </div>
 
+          {/* Пагинация внутри текущей выдачи */}
           {visible < results.length && (
             <div className="mt-6 flex justify-center">
               <button
@@ -58,6 +66,19 @@ export default function SearchResultsView() {
                 className="px-6 py-2 rounded-full bg-neutral-900 hover:bg-neutral-800 border border-neutral-800 text-sm text-neutral-200 transition-colors"
               >
                 Показать еще
+              </button>
+            </div>
+          )}
+
+          {/* Запрос с увеличенным лимитом */}
+          {!usedMoreLimit && (
+            <div className="mt-4 flex justify-center">
+              <button
+                onClick={() => searchMore()}
+                disabled={loading}
+                className="px-6 py-2 rounded-full bg-[#26a69a] hover:bg-[#22958a] disabled:opacity-50 text-sm text-white font-medium transition-colors"
+              >
+                Искать еще
               </button>
             </div>
           )}

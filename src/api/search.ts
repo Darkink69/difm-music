@@ -1,7 +1,8 @@
 import type { Track } from "../types/track";
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL;
-export const SEARCH_LIMIT = 20; // константа для настройки лимита
+export const SEARCH_LIMIT = 20;
+export const SEARCH_LIMIT_MORE = 100;
 
 export async function searchTracks(
   q: string,

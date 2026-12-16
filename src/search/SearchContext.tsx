@@ -6,7 +6,7 @@ import {
   useState,
 } from "react";
 import type { Track } from "../types/track";
-import { searchTracks, SEARCH_LIMIT } from "../api/search";
+import { searchTracks, SEARCH_LIMIT, SEARCH_LIMIT_MORE } from "../api/search";
 
 interface SearchState {
   query: string;
@@ -14,12 +14,14 @@ interface SearchState {
   loading: boolean;
   error: string | null;
   hasSearched: boolean;
-  lastRunAt: number; // метка времени последнего запуска поиска
+  lastRunAt: number;
+  usedMoreLimit: boolean;
 }
 
 interface SearchCtx extends SearchState {
   setQuery: (q: string) => void;
   runSearch: (q: string) => Promise<void>;
+  searchMore: () => Promise<void>;
   clear: () => void;
 }
 
@@ -32,6 +34,7 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   const [error, setError] = useState<string | null>(null);
   const [hasSearched, setHasSearched] = useState(false);
   const [lastRunAt, setLastRunAt] = useState<number>(0);
+  const [usedMoreLimit, setUsedMoreLimit] = useState(false);
 
   const runSearch = useCallback(async (q: string) => {
     const trimmed = q.trim();
@@ -41,6 +44,7 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
     setLoading(true);
     setError(null);
     setHasSearched(true);
+    setUsedMoreLimit(false);
     try {
       const data = await searchTracks(trimmed, SEARCH_LIMIT);
       setResults(data);
@@ -52,11 +56,30 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
+  const searchMore = useCallback(async () => {
+    const trimmed = query.trim();
+    if (trimmed.length < 3) return;
+    if (usedMoreLimit) return;
+
+    setLoading(true);
+    setError(null);
+    try {
+      const data = await searchTracks(trimmed, SEARCH_LIMIT_MORE);
+      setResults(data);
+      setUsedMoreLimit(true);
+    } catch (e: any) {
+      setError(e?.message ?? "Ошибка поиска");
+    } finally {
+      setLoading(false);
+    }
+  }, [query, usedMoreLimit]);
+
   const clear = useCallback(() => {
     setQuery("");
     setResults([]);
     setError(null);
     setHasSearched(false);
+    setUsedMoreLimit(false);
   }, []);
 
   const value = useMemo<SearchCtx>(
@@ -67,11 +90,24 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
       error,
       hasSearched,
       lastRunAt,
+      usedMoreLimit,
       setQuery,
       runSearch,
+      searchMore,
       clear,
     }),
-    [query, results, loading, error, hasSearched, lastRunAt, runSearch, clear],
+    [
+      query,
+      results,
+      loading,
+      error,
+      hasSearched,
+      lastRunAt,
+      usedMoreLimit,
+      runSearch,
+      searchMore,
+      clear,
+    ],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
