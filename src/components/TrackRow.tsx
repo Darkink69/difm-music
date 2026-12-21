@@ -64,7 +64,7 @@ export default function TrackRow({ track, queue, channel }: Props) {
       <button
         onClick={isCurrent ? handleToggle : handlePlay}
         disabled={disabled}
-        className="relative w-16 h-16 rounded-md overflow-hidden flex-shrink-0 bg-neutral-900 disabled:cursor-not-allowed"
+        className="relative w-16 h-16 rounded-md overflow-hidden shrink-0 bg-neutral-900 disabled:cursor-not-allowed"
       >
         <img
           src={buildImageUrl(track.coverOriginal)}

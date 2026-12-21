@@ -1,3 +1,4 @@
+// SearchResultsView.tsx
 import { useEffect, useMemo, useState } from "react";
 import { useSearch } from "../search/SearchContext";
 import TrackRow from "./TrackRow";
@@ -20,12 +21,15 @@ export default function SearchResultsView() {
     hasSearched,
     searchMore,
     usedMoreLimit,
+    lastRunAt,
   } = useSearch();
   const [visible, setVisible] = useState(PAGE_SIZE);
 
+  // Сбрасываем пагинацию только при новом поиске (runSearch),
+  // но НЕ при добавлении результатов из второго источника.
   useEffect(() => {
     setVisible(PAGE_SIZE);
-  }, [results]);
+  }, [lastRunAt]);
 
   const shown = useMemo(() => results.slice(0, visible), [results, visible]);
 
@@ -70,7 +74,7 @@ export default function SearchResultsView() {
             </div>
           )}
 
-          {/* Запрос с увеличенным лимитом */}
+          {/* Запрос ко второму источнику (/api/search2) */}
           {!usedMoreLimit && (
             <div className="mt-4 flex justify-center">
               <button

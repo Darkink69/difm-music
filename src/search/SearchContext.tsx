@@ -1,3 +1,4 @@
+// SearchContext.tsx
 import {
   createContext,
   useCallback,
@@ -6,7 +7,12 @@ import {
   useState,
 } from "react";
 import type { Track } from "../types/track";
-import { searchTracks, SEARCH_LIMIT, SEARCH_LIMIT_MORE } from "../api/search";
+import {
+  searchTracks,
+  searchTracksSecond,
+  SEARCH_LIMIT,
+  SEARCH_LIMIT_MORE,
+} from "../api/search";
 
 interface SearchState {
   query: string;
@@ -15,6 +21,7 @@ interface SearchState {
   error: string | null;
   hasSearched: boolean;
   lastRunAt: number;
+  /** Второй источник (/api/search2) уже был запрошен для текущего запроса */
   usedMoreLimit: boolean;
 }
 
@@ -26,6 +33,17 @@ interface SearchCtx extends SearchState {
 }
 
 const Ctx = createContext<SearchCtx | null>(null);
+
+function dedupeById(list: Track[]): Track[] {
+  const seen = new Set<string | number>();
+  const out: Track[] = [];
+  for (const t of list) {
+    if (seen.has(t.id)) continue;
+    seen.add(t.id);
+    out.push(t);
+  }
+  return out;
+}
 
 export function SearchProvider({ children }: { children: React.ReactNode }) {
   const [query, setQuery] = useState("");
@@ -59,20 +77,22 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   const searchMore = useCallback(async () => {
     const trimmed = query.trim();
     if (trimmed.length < 3) return;
-    if (usedMoreLimit) return;
+    if (usedMoreLimit || loading) return;
 
     setLoading(true);
     setError(null);
     try {
-      const data = await searchTracks(trimmed, SEARCH_LIMIT_MORE);
-      setResults(data);
+      const data = await searchTracksSecond(trimmed, SEARCH_LIMIT_MORE);
+      // ВАЖНО: дополняем, а не заменяем. Дедуп по id на случай пересечения баз.
+      setResults((prev) => dedupeById([...prev, ...data]));
       setUsedMoreLimit(true);
     } catch (e: any) {
       setError(e?.message ?? "Ошибка поиска");
+      // Результаты первого поиска не трогаем — они остаются на экране.
     } finally {
       setLoading(false);
     }
-  }, [query, usedMoreLimit]);
+  }, [query, usedMoreLimit, loading]);
 
   const clear = useCallback(() => {
     setQuery("");

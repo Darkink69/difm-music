@@ -1,3 +1,4 @@
+// SearchBar.tsx
 import { useSearch } from "../search/SearchContext";
 
 const MIN_QUERY_LEN = 3;
