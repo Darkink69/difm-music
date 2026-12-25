@@ -1,3 +1,5 @@
+// Tabs.tsx
+
 import { useEffect, useState } from "react";
 import NetworkBlock from "./NetworkBlock";
 import PlaylistView from "./PlaylistView";

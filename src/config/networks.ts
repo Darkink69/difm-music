@@ -1,3 +1,4 @@
+// networks.ts
 import type { NetworkConfig } from "../types/channel";
 
 export const NETWORKS: NetworkConfig[] = [

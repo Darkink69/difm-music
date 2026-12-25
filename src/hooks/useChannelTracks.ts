@@ -1,3 +1,4 @@
+// useChannelTracks.ts
 import { useEffect, useState } from "react";
 import type { Track } from "../types/track";
 
@@ -12,16 +13,32 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
+/**
+ * Перемешиваем треки, затем стабильно переносим «задизейбленные»
+ * (без audiofile) в конец. Порядок внутри обеих групп — случайный.
+ */
+function arrangeTracks(list: Track[]): Track[] {
+  const shuffled = shuffle(list);
+  const playable: Track[] = [];
+  const disabled: Track[] = [];
+  for (const t of shuffled) {
+    if (t.audiofile) playable.push(t);
+    else disabled.push(t);
+  }
+  return [...playable, ...disabled];
+}
+
 export function useChannelTracks(site: string, channelId: number | null) {
   const [tracks, setTracks] = useState<Track[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (channelId == null) {
+    if (channelId == null || !site) {
       setTracks([]);
       return;
     }
+
     const key = `${site}_${channelId}`;
     if (cache.has(key)) {
       setTracks(cache.get(key)!);
@@ -31,15 +48,15 @@ export function useChannelTracks(site: string, channelId: number | null) {
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetch(`/${key}.json`)
+    fetch(`/${site}/${key}.json`)
       .then((r) => {
         if (!r.ok) throw new Error(`Failed to load ${key}.json`);
         return r.json();
       })
       .then((data: Track[]) => {
-        const shuffled = shuffle(data); // перемешиваем 1 раз
-        cache.set(key, shuffled);
-        if (!cancelled) setTracks(shuffled);
+        const arranged = arrangeTracks(data); // перемешиваем + disabled в конец, 1 раз
+        cache.set(key, arranged);
+        if (!cancelled) setTracks(arranged);
       })
       .catch((e) => {
         if (!cancelled) setError(e.message);

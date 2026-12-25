@@ -1,0 +1,5408 @@
+[
+  {
+    "id": 126098,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Dirty Dog",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/4/b/7/4/7e4b748b4d44e5ead81e9017304be8fa.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 11303,
+    "titleExecutorFull": "Foreigner",
+    "titleTrack": "Urgent",
+    "coverOriginal": "/201809/37/55b2f6552deb779b565305848d7c446a.jpeg",
+    "audiofile": "/201809/37/a61ed9acb93cd6a94061fe246d5b2abc.mp3",
+    "duration": 262,
+    "albumTitle": "4",
+    "year": "1981"
+  },
+  {
+    "id": 30427,
+    "titleExecutorFull": "The Band",
+    "titleTrack": "The Weight",
+    "coverOriginal": "/202110/41/fbcaa979a5dcdac40c53836cd9459012.jpeg",
+    "audiofile": "/202110/41/1219f52361e2557de1d2b6b2f072fffe.mp3",
+    "duration": 270,
+    "albumTitle": "Country & Folk",
+    "year": "2021"
+  },
+  {
+    "id": 31560,
+    "titleExecutorFull": "Def Leppard",
+    "titleTrack": "Another Hit And Run",
+    "coverOriginal": "/201907/30/39436a52951684a3bb7a6c2a53bb7ec3.jpeg",
+    "audiofile": "/201907/30/d938bc31baccd9f08ab6ea872b94363a.mp3",
+    "duration": 296,
+    "albumTitle": "High'n'dry",
+    "year": "1981"
+  },
+  {
+    "id": 32982,
+    "titleExecutorFull": "Joe Walsh",
+    "titleTrack": "Rocky Mountain Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/4/8/5/f/31485f8f4473891867ab47bf28d7b6e8.jpg",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 54420,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "What You're Doing",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/a/e/e/2/66aee26908e86a63101852fbc97576d2.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 95047,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "What Is and What Should Never Be",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/3/5/3/4/bd35345c016168dc480fe91600233578.jpg",
+    "audiofile": "",
+    "duration": 279
+  },
+  {
+    "id": 66179,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Waiting On A Friend",
+    "coverOriginal": "/202504/17/04fd0bb33f73003eea790b072e560e28.png",
+    "audiofile": "/201702/06/7f1bacb41cf8d03429d8f80eedf7c744.mp3",
+    "duration": 268,
+    "albumTitle": "Tattoo You",
+    "year": "1981"
+  },
+  {
+    "id": 691366,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Tush",
+    "coverOriginal": "/201406/4353053431c488a689ec7c5f9e77d8a6.jpg",
+    "audiofile": "/201406/46ae72ef8e148e25b4174c33fd7f1c4b.mp3",
+    "duration": 132,
+    "albumTitle": "Fandango!",
+    "year": "1975"
+  },
+  {
+    "id": 6695,
+    "titleExecutorFull": "The Hollies",
+    "titleTrack": "Bus Stop",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/0/0/5/e/0f005e50ee1ccdebebc22a53af2da8f4.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 691324,
+    "titleExecutorFull": "The Police",
+    "titleTrack": "Every Breath You Take",
+    "coverOriginal": "/201808/32/4adff7be7afadc952b64ba3620bacb27.jpeg",
+    "audiofile": "/201811/46/f47d4152547f97ba50dc8d2da66c5409.mp3",
+    "duration": 186,
+    "albumTitle": "Every Breath You Take (The Singles)",
+    "year": "1986"
+  },
+  {
+    "id": 596077,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "You Shook Me All Night Long",
+    "coverOriginal": "/201404/26f8aea001fa38159e54e4f9905e8ced.png",
+    "audiofile": "/201708/34/b68875103dc4d84748828b449bc22b63.mp3",
+    "duration": 208,
+    "albumTitle": "Back in Black",
+    "year": "1980"
+  },
+  {
+    "id": 71473,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "L.A. Woman",
+    "coverOriginal": "/201411/e809b97ce5a372677bff3b7ba2030049.jpg",
+    "audiofile": "/201411/9c1fe6c624143106d2e528c0ad343e93.mp3",
+    "duration": 467,
+    "albumTitle": "L.A. Woman",
+    "year": "1971"
+  },
+  {
+    "id": 6411,
+    "titleExecutorFull": "Badfinger",
+    "titleTrack": "No Matter What",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/9/8/1/4/e09814897cb7c1464fbd74a71801123d.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 41132,
+    "titleExecutorFull": "Ted Nugent",
+    "titleTrack": "Just What The Doctor Ordered",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/d/7/2/f/5/2d72f5adb5c6fc06e6428db1e3643f2c.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 59923,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Place In Line",
+    "coverOriginal": "/201702/06/066816a92a416e82cd622e3878a50f28.jpg",
+    "audiofile": "/201702/06/1cf2e611b89466593555fc37dfdbed2b.mp3",
+    "duration": 384,
+    "albumTitle": "Who Do We Think We Are!",
+    "year": "1973"
+  },
+  {
+    "id": 63774,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Lookin' Out My Backdoor",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/f/f/3/5/26ff3598643d40ce8acfa455e35023df.jpg",
+    "audiofile": "",
+    "duration": 151
+  },
+  {
+    "id": 105187,
+    "titleExecutorFull": "The Guess Who",
+    "titleTrack": "American Woman",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/d/0/4/9/57d0495ac3cbb06d7bfa2bec64e52eef.jpg",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 5385,
+    "titleExecutorFull": "Van Halen",
+    "titleTrack": "Dance The Night Away",
+    "coverOriginal": "/201803/12/4ff0f3d24009c33a1dad9e43bdea9948.jpeg",
+    "audiofile": "/201803/12/7680dc7de22b065ed6c20e651ee6bf21.mp3",
+    "duration": 177,
+    "albumTitle": "Van Halen II",
+    "year": "1979"
+  },
+  {
+    "id": 20087,
+    "titleExecutorFull": "John Fogerty",
+    "titleTrack": "Rock And Roll Girls",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/3/0/4/a/85304a2a351865d98db0e11de1ed7314.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 64431,
+    "titleExecutorFull": "Def Leppard",
+    "titleTrack": "Let It Go",
+    "coverOriginal": "/201407/8ea9c3d2a2b07edbd083c30227706a92.jpeg",
+    "audiofile": "/201407/1e6d78412fd77523e5c73f315bb8d72f.mp3",
+    "duration": 282,
+    "albumTitle": "High 'n' Dry",
+    "year": "1981"
+  },
+  {
+    "id": 81834,
+    "titleExecutorFull": "Crosby, Stills, Nash & Young",
+    "titleTrack": "Ohio",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/5/6/2/1/0e5621470caef9ecd82ed6257a043abe.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 40569,
+    "titleExecutorFull": "Cheap Trick",
+    "titleTrack": "Surrender",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/b/0/3/f/a1b03fbdb7ed48321577086f31849a3d.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 19,
+    "titleExecutorFull": "David Bowie",
+    "titleTrack": "Changes",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/c/5/f/d/0ac5fd8b22188475f5f091437765abc4.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 42751,
+    "titleExecutorFull": "Bad Company",
+    "titleTrack": "Feel Like Makin' Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/2/8/c/3/6b28c30c2a8ceb8e6ab5bf49d9f7177c.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 14490,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Been Down So Long",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/2/9/7/e/b6297e76b3874ccaade525fe9e6afce7.jpg",
+    "audiofile": "",
+    "duration": 279
+  },
+  {
+    "id": 74626,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "'69",
+    "coverOriginal": "/201702/06/7064ece22c81968f1f461e06c59e04a2.jpg",
+    "audiofile": "/201702/06/d52b464c6bc2f4d3629a802951084146.mp3",
+    "duration": 294,
+    "albumTitle": "Abandon",
+    "year": "1998"
+  },
+  {
+    "id": 34251,
+    "titleExecutorFull": "The Sweet",
+    "titleTrack": "Ballroom Blitz",
+    "coverOriginal": "/201804/15/127d3b8dd58938dad0051f51b7bdeccf.jpeg",
+    "audiofile": "/201804/15/d874a080e6a1d9fbb1ff10b503b61f64.mp3",
+    "duration": 238,
+    "albumTitle": "The Ballroom Blitz",
+    "year": "1973"
+  },
+  {
+    "id": 23359,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Come On (Let the Good Times Roll)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/e/5/d/4/0ee5d47f7f6e621178a8243b51622d00.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 22832,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Riders On The Storm",
+    "coverOriginal": "/201411/e809b97ce5a372677bff3b7ba2030049.jpg",
+    "audiofile": "/201411/b7fdffb450d864296ced4ca5f1394dfe.mp3",
+    "duration": 423,
+    "albumTitle": "L.A. Woman",
+    "year": "1971"
+  },
+  {
+    "id": 31881,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Nobody's Fault but Mine",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/b/c/1/3/5/9bc1359b15ba2787ef14c3f3245290b7.jpg",
+    "audiofile": "",
+    "duration": 376
+  },
+  {
+    "id": 106868,
+    "titleExecutorFull": "Journey",
+    "titleTrack": "Wheel in the Sky",
+    "coverOriginal": "/202004/16/575e99c0264f311aa45a50ef98d8f344.jpeg",
+    "audiofile": "/202004/16/a4adcf55a274e5822e07e75b6e0b34a3.mp3",
+    "duration": 246,
+    "albumTitle": "Greatest Hits",
+    "year": "2006"
+  },
+  {
+    "id": 83306,
+    "titleExecutorFull": "Kiss",
+    "titleTrack": "I Was Made For Lovin' You",
+    "coverOriginal": "/201410/3983d8cb64fef376fe57bc5c9c967f59.jpg",
+    "audiofile": "/201410/6ea122d5998f40d1e6b11f989c510453.mp3",
+    "duration": 262,
+    "albumTitle": "Dynasty",
+    "year": "1979"
+  },
+  {
+    "id": 77389,
+    "titleExecutorFull": "George Harrison",
+    "titleTrack": "All Those Years Ago",
+    "coverOriginal": "/201506/86861c7f800b321a208c52f11bb3a1d1.jpg",
+    "audiofile": "/201506/08f9d54fd4deb56e16b9d597b50333cf.mp3",
+    "duration": 211,
+    "albumTitle": "Somewhere In England",
+    "year": "1981"
+  },
+  {
+    "id": 23992,
+    "titleExecutorFull": "Robert Palmer",
+    "titleTrack": "Bad Case of Loving You",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/2/f/0/c/8a2f0ce71f8880efa7d14c368b3aff26.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 82079,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "Searching",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/4/2/1/9/c442190ac13c71ea46087faba852642b.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 1664,
+    "titleExecutorFull": "Supertramp",
+    "titleTrack": "The Logical Song",
+    "coverOriginal": "/201808/32/29cf5e119f90c2283792df72fe89fd5d.jpeg",
+    "audiofile": "/201808/32/3e52ec1aaaa923fa2d21970265916bb7.mp3",
+    "duration": 243,
+    "albumTitle": "The Logical Song",
+    "year": "1979"
+  },
+  {
+    "id": 1281,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Give It Up",
+    "coverOriginal": "/201806/26/41f3f46830f6f72ad29d306e0ef76475.jpeg",
+    "audiofile": "/201806/26/c3546704f5018a857908aeff2cf9caeb.mp3",
+    "duration": 199,
+    "albumTitle": "Legend Series",
+    "year": "2002"
+  },
+  {
+    "id": 596068,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Whole Lotta Rosie",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/1/2/3/d/aa123d50fed8b28b5c083d1e57b42761.jpg",
+    "audiofile": "",
+    "duration": 322
+  },
+  {
+    "id": 19966,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Break On Through",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/7/9/3/4/05793431e424666ec200fb6259ebb95c.jpg",
+    "audiofile": "",
+    "duration": 145
+  },
+  {
+    "id": 75569,
+    "titleExecutorFull": "Grand Funk Railroad",
+    "titleTrack": "Some Kind of Wonderful",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/7/a/0/e/3c7a0e728bc039917de2327276064640.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 40160,
+    "titleExecutorFull": "George Harrison",
+    "titleTrack": "Got My Mind Set On You",
+    "coverOriginal": "/201903/10/4ae1a1ccdf8831e362cbfcbc95c86aa7.jpeg",
+    "audiofile": "/201903/10/da4f9f33d6ca60bf77f808f5512aabbb.mp3",
+    "duration": 174,
+    "albumTitle": "Got My Mind Set On You",
+    "year": "1987"
+  },
+  {
+    "id": 59127,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "The Changeling",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/b/1/e/0/fdb1e004dd9dc8b8060afed33dbba102.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 36123,
+    "titleExecutorFull": "Foreigner",
+    "titleTrack": "Cold As Ice",
+    "coverOriginal": "/201802/07/1524446633b96a357d0f48253f9311a1.jpeg",
+    "audiofile": "/201802/07/e9e7aff7be54c54ea5785fb1454eab73.mp3",
+    "duration": 188,
+    "albumTitle": "It's Only Rock N' Roll ...But"
+  },
+  {
+    "id": 27974,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Play With Fire",
+    "coverOriginal": "/201702/07/ea27172c304ce6ff57124b2ca172a05e.jpg",
+    "audiofile": "/201702/07/e1f60e1bd2d06ddf071b7ad8cba3c5a5.mp3",
+    "duration": 131,
+    "albumTitle": "Out of Our Heads US (CD 5)",
+    "year": "1965"
+  },
+  {
+    "id": 56181,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Young Lust",
+    "coverOriginal": "/201702/06/2ccd1dbfbabbe0728614f6b2feb0ecc0.jpeg",
+    "audiofile": "/201702/06/9dac6d371d38c72729df65ac82e8610c.mp3",
+    "duration": 211,
+    "albumTitle": "The Wall",
+    "year": "1979"
+  },
+  {
+    "id": 38332,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Get Back",
+    "coverOriginal": "/201709/39/7278f15060cf7e61ca7d2e77022e81b0.jpg",
+    "audiofile": "/201506/1dfb9d5537e841380d47cf0a3404752a.mp3",
+    "duration": 185,
+    "albumTitle": "Let It Be",
+    "year": "1970"
+  },
+  {
+    "id": 682782,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "One Of These Nights",
+    "coverOriginal": "/201307/972e96ec1647496ade61a90c35b18da5.jpg",
+    "audiofile": "/201804/15/b9f34f976c3c0005b1e40cd888b86cd1.mp3",
+    "duration": 281,
+    "albumTitle": "One Of These Nights",
+    "year": "1975"
+  },
+  {
+    "id": 38157,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Heartbreaker & Livin' Lovin' Maid",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/f/d/4/5/1dfd45801dc7db656fcc2768d1774a59.jpg",
+    "audiofile": "",
+    "duration": 413
+  },
+  {
+    "id": 63684,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "The Wind Cries Mary",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/c/3/a/1/70c3a1df7d3d72919055d534c53a66d5.jpg",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 41331,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Dead Or Alive",
+    "coverOriginal": "/201702/06/b2458eaa9cf791071d4559021822d0e9.jpg",
+    "audiofile": "/201702/06/269e5ca23e9a9c179edd08310bce9fde.mp3",
+    "duration": 291,
+    "albumTitle": "The House Of Blue Light",
+    "year": "1987"
+  },
+  {
+    "id": 39131,
+    "titleExecutorFull": "The Edgar Winter Group",
+    "titleTrack": "Free Ride",
+    "coverOriginal": "/202104/17/075429bbba0810fa6fa06a2b303419f6.jpeg",
+    "audiofile": "/202104/17/049d1c9ab7c7555f7dd023cca7ac2ea6.mp3",
+    "duration": 181,
+    "albumTitle": "They Only Come Out At Night",
+    "year": "1972"
+  },
+  {
+    "id": 45418,
+    "titleExecutorFull": "Stevie Ray Vaughan",
+    "titleTrack": "Ain't Gone 'N' Give Up On Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/6/7/8/0/e9678041d0ca1c38aacecc2908bf3b9d.jpg",
+    "audiofile": "",
+    "duration": 368
+  },
+  {
+    "id": 690977,
+    "titleExecutorFull": "Elton John",
+    "titleTrack": "Tiny Dancer",
+    "coverOriginal": "/201406/fc86efa7f082c5cbc3a68d558861ba9e.jpg",
+    "audiofile": "/201406/dc3c287c5c381bd07173fdbab9efe24c.mp3",
+    "duration": 371,
+    "albumTitle": "Madman Across the Water",
+    "year": "1971"
+  },
+  {
+    "id": 75369,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Immigrant Song",
+    "coverOriginal": "/201405/27a3a8e74ca21fc6ceb0c25b49b49934.jpg",
+    "audiofile": "/201405/3b5cdd6bc963e7ec42c4e99fa7938f21.mp3",
+    "duration": 143,
+    "albumTitle": "Led Zeppelin III",
+    "year": "1970"
+  },
+  {
+    "id": 26526,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Up Around The Bend",
+    "coverOriginal": "/201901/03/13180b3aaffb309a439c6e5a68de7975.jpeg",
+    "audiofile": "/201901/03/dd842c0eb05789bd5b4768ded06b0873.mp3",
+    "duration": 155,
+    "albumTitle": "More Creedence Gold",
+    "year": "1973"
+  },
+  {
+    "id": 35817,
+    "titleExecutorFull": "Uriah Heep",
+    "titleTrack": "Lady In Black",
+    "coverOriginal": "/201407/04d8e6ae6ceca922c085c3065ef34c0a.jpg",
+    "audiofile": "/201407/08f266a1c7cbf7d8c1dafa818094c126.mp3",
+    "duration": 217,
+    "albumTitle": "Salisbury",
+    "year": "1971"
+  },
+  {
+    "id": 691272,
+    "titleExecutorFull": "Stevie Ray Vaughan",
+    "titleTrack": "Voodoo Child (Slight Return)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/0/d/e/2/260de2b506dc56611e81d9155269b8a2.jpg",
+    "audiofile": "",
+    "duration": 477
+  },
+  {
+    "id": 691330,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Start Me Up",
+    "coverOriginal": "/201702/06/9233abd4f495a9761b6af21905335255.jpg",
+    "audiofile": "/201702/06/eb70dc547bf4a587a23f1bebfe9725d4.mp3",
+    "duration": 234,
+    "albumTitle": "Flashpoint",
+    "year": "1991"
+  },
+  {
+    "id": 83268,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "Freebird",
+    "coverOriginal": "/201803/12/0799c35be250e45617cdef24dbafbd53.jpeg",
+    "audiofile": "/201803/12/cc0662d89494f26af4100a47a19d9bbe.mp3",
+    "duration": 207,
+    "albumTitle": "Greatest Ever Rock",
+    "year": "2006"
+  },
+  {
+    "id": 29315,
+    "titleExecutorFull": "The Zombies",
+    "titleTrack": "She's Not There",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/2/f/2/f/cb2f2fc6440625332631ac717e3e1d00.jpg",
+    "audiofile": "",
+    "duration": 144
+  },
+  {
+    "id": 31975,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Houses Of The Holy",
+    "coverOriginal": "/201405/811329db4ba32eb176cc57b4883e3403.jpg",
+    "audiofile": "/201405/0e34ddb8d013795a4085da17adfd5a67.mp3",
+    "duration": 239,
+    "albumTitle": "Physical Graffiti",
+    "year": "1975"
+  },
+  {
+    "id": 70087,
+    "titleExecutorFull": "Iron Maiden",
+    "titleTrack": "The Evil That Men Do",
+    "coverOriginal": "/201405/d17c95bac0e147e12ed3419e7b76fe4c.jpg",
+    "audiofile": "/201405/a3914338b904f057cd81c17ace8816b9.mp3",
+    "duration": 271,
+    "albumTitle": "Seventh Son Of A Seventh Son",
+    "year": "1988"
+  },
+  {
+    "id": 35397,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Heart Of Stone",
+    "coverOriginal": "/201702/07/4ae7c9b4905b91c732f200b26ce2424f.jpg",
+    "audiofile": "/201702/07/45d4c26aaeabd58a8f25702cfdd68fa6.mp3",
+    "duration": 163,
+    "albumTitle": "The Rolling Stones Now! (CD4)",
+    "year": "1965"
+  },
+  {
+    "id": 66424,
+    "titleExecutorFull": "Kiss",
+    "titleTrack": "Strutter '78",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/e/b/4/c/6deb4c4ea497efbf559acb491a55a89a.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 18213,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Lodi",
+    "coverOriginal": "/201803/12/d88696a5a6bc1c5aafa7acfab555854c.jpeg",
+    "audiofile": "/201803/12/247dd703b9e2ff7e8efedf9bba8a0eed.mp3",
+    "duration": 184,
+    "albumTitle": "Green River",
+    "year": "1969"
+  },
+  {
+    "id": 49785,
+    "titleExecutorFull": "Procol Harum",
+    "titleTrack": "Whiter Shade Of Pale",
+    "coverOriginal": "/201808/32/8d33ba9a82b814621c0e2f49d9fb21cb.jpeg",
+    "audiofile": "/201808/32/66f65825208cbb2848c4577ee51bdf02.mp3",
+    "duration": 236,
+    "albumTitle": "A Whiter Shade Of Pale",
+    "year": "1968"
+  },
+  {
+    "id": 76518,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Highway Star",
+    "coverOriginal": "/201702/06/a4be9ca9b932e0b8e81516c6ffe8f264.jpg",
+    "audiofile": "/201702/06/7502f205b7042a63098503d59163739f.mp3",
+    "duration": 364,
+    "albumTitle": "Machine Head",
+    "year": "1972"
+  },
+  {
+    "id": 691329,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Brown Sugar",
+    "coverOriginal": "/201702/06/9233abd4f495a9761b6af21905335255.jpg",
+    "audiofile": "/201702/06/eaa978d8c3d689240959ee9f5283a7b5.mp3",
+    "duration": 250,
+    "albumTitle": "Flashpoint",
+    "year": "1991"
+  },
+  {
+    "id": 596036,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Bad Boy Boogie",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/3/a/1/0/c63a10b301e5356229c4d953c76bf10c.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 35679,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "Hitch a Ride",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/e/9/6/6/eee966237b4ab12b6ef03c59169440e1.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 96033,
+    "titleExecutorFull": "Steve Miller Band",
+    "titleTrack": "Fly Like an Eagle",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/f/9/e/4/c/1f9e4c0398ae51dbf54c397182235251.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 75797,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Hey Joe",
+    "coverOriginal": "/201905/21/82a2112f858115fef836835dbd4f0e8f.jpeg",
+    "audiofile": "/201905/21/47f68bed40b444e404266e7a02c22854.mp3",
+    "duration": 321,
+    "albumTitle": "Live At Woodstock",
+    "year": "1999"
+  },
+  {
+    "id": 14685,
+    "titleExecutorFull": "The Guess Who",
+    "titleTrack": "No Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/d/0/4/9/57d0495ac3cbb06d7bfa2bec64e52eef.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 35432,
+    "titleExecutorFull": "Dire Straits",
+    "titleTrack": "Walk Of Life",
+    "coverOriginal": "/201803/13/5d847824560324a7600a8d288df5ac36.jpeg",
+    "audiofile": "/201803/13/5832312fc61c265fd57d63d055a7344c.mp3",
+    "duration": 236,
+    "albumTitle": "Money For Nothing",
+    "year": "1988"
+  },
+  {
+    "id": 68487,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "We Can Work It Out",
+    "coverOriginal": "/201709/39/e6adba02b02bdb99f0b49b86689b3a90.jpg",
+    "audiofile": "/201709/39/bd54cf11d3dd7c94fc7617a0e211aef6.mp3",
+    "duration": 133,
+    "albumTitle": "Past Masters, Vol. 2",
+    "year": "1988"
+  },
+  {
+    "id": 62947,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Peace Frog",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/9/9/0/b/b8990b4f994a0371da7bf0852e80dc41.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 3459,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Come Together",
+    "coverOriginal": "/201709/39/e349f780da254f1e305487cbdf9172d8.jpg",
+    "audiofile": "/201506/9bd31adcd40f4cdf7e7e2cc55b425db5.mp3",
+    "duration": 246,
+    "albumTitle": "Abbey Road",
+    "year": "1969"
+  },
+  {
+    "id": 78072,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Who Are You",
+    "coverOriginal": "/201406/9ec226f29a29c2662f4a990457b894db.jpg",
+    "audiofile": "/201406/c1321c6c1b7f76b9f3c198b46bb88190.mp3",
+    "duration": 372,
+    "albumTitle": "Who Are You",
+    "year": "1978"
+  },
+  {
+    "id": 31365,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Thank You",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/1/5/1/d/d3151dce1b9f51c5d541f81ef70defd1.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 47836,
+    "titleExecutorFull": "Cream",
+    "titleTrack": "Crossroads",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/0/a/8/1/220a811dd2e53f6b98445a53d5244ac3.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 35197,
+    "titleExecutorFull": "Electric Light Orchestra",
+    "titleTrack": "Don't Bring Me Down",
+    "coverOriginal": "/201803/13/46e163d1c32a63c141b23fc5c9296ae9.jpeg",
+    "audiofile": "/201803/13/bb2dc6af1e1c2753e1ef84337184186f.mp3",
+    "duration": 240,
+    "albumTitle": "All Over The World - The Very Best Of Electric Light Orchestra",
+    "year": "2005"
+  },
+  {
+    "id": 15094,
+    "titleExecutorFull": "Mountain",
+    "titleTrack": "Mississippi Queen",
+    "coverOriginal": "/202004/16/9572a1c260cfdd3d6eb5a17068d303f3.jpeg",
+    "audiofile": "/202004/16/eab8d2422e53035b5c837f7a9a4409f2.mp3",
+    "duration": 147,
+    "albumTitle": "Drivin' South: Southern Rockin' Smash Hits",
+    "year": "2001"
+  },
+  {
+    "id": 49479,
+    "titleExecutorFull": "Crosby, Stills, Nash & Young",
+    "titleTrack": "Carry On",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/3/9/a/6/1c39a6a942df1f27dc506d95c4ea7109.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 5025,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Heartbreaker",
+    "coverOriginal": "/201405/1a1b9c81169913feee29dd381ab6b60c.jpg",
+    "audiofile": "/201405/99de478621a4140bf6a2d809ca9c4d36.mp3",
+    "duration": 253,
+    "albumTitle": "Led Zeppelin II",
+    "year": "1969"
+  },
+  {
+    "id": 81217,
+    "titleExecutorFull": "The Beach Boys",
+    "titleTrack": "Good Vibrations",
+    "coverOriginal": "/202004/16/2b582784a523146c6b972a30e57e7651.jpeg",
+    "audiofile": "/202004/16/b454b11e5e38e3afe51629253772ee06.mp3",
+    "duration": 214,
+    "albumTitle": "The Very Best Of The Beach Boys: Sounds Of Summer",
+    "year": "2014"
+  },
+  {
+    "id": 65769,
+    "titleExecutorFull": "Styx",
+    "titleTrack": "Renegade",
+    "coverOriginal": "/201803/12/75ba3def25eac879f094a44ceb3e6002.jpeg",
+    "audiofile": "/201803/12/88db1a7486ff7ddc96b8cdc61a9660dd.mp3",
+    "duration": 245,
+    "albumTitle": "Greatest Hits",
+    "year": "1995"
+  },
+  {
+    "id": 14943,
+    "titleExecutorFull": "James Gang",
+    "titleTrack": "Funk #49",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/c/d/b/c/fccdbcc018c92b1caef186c170cbec67.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 690941,
+    "titleExecutorFull": "David Bowie",
+    "titleTrack": "Fame",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/e/b/2/a/8beb2a22fab6ab189e621763b09c9216.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 66864,
+    "titleExecutorFull": "Golden Earring",
+    "titleTrack": "Twilight Zone",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/e/e/8/d/43ee8d303bab61060f0a157b7efe7b33.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 28232,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Blue Letter",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/5/a/4/5/2f5a45eec3509c9c11ae32909df35ef7.jpg",
+    "audiofile": "",
+    "duration": 158
+  },
+  {
+    "id": 58817,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Beast Of Burden",
+    "coverOriginal": "/201702/06/3659f6e28f99c81756b3ad13dfd95b0b.png",
+    "audiofile": "/201702/06/39debca11349ca9f888d9072d99e3904.mp3",
+    "duration": 259,
+    "albumTitle": "Some Girls",
+    "year": "1978"
+  },
+  {
+    "id": 71614,
+    "titleExecutorFull": "Blackfoot",
+    "titleTrack": "Highway Song",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/a/3/a/f/45a3af960f2cbb6b3815e19b0bf4e6c7.jpg",
+    "audiofile": "",
+    "duration": 621
+  },
+  {
+    "id": 65583,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "Bohemian Rhapsody",
+    "coverOriginal": "/201608/1cc05da6f6e2369a7626a122a83a27d9.jpeg",
+    "audiofile": "/201608/d723b80a41154296befe81b115931b32.mp3",
+    "duration": 347,
+    "albumTitle": "A Night At The Opera (Deluxe Edition)",
+    "year": "1975"
+  },
+  {
+    "id": 37922,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Fire",
+    "coverOriginal": "/201905/21/82a2112f858115fef836835dbd4f0e8f.jpeg",
+    "audiofile": "/201905/21/5d156650bd157379f31651fe9358e875.mp3",
+    "duration": 201,
+    "albumTitle": "Live At Woodstock",
+    "year": "1999"
+  },
+  {
+    "id": 81851,
+    "titleExecutorFull": "Janis Joplin",
+    "titleTrack": "Me And Bobby McGee",
+    "coverOriginal": "/201806/26/635174e4b38e53ca05812aa1d5d19a46.jpeg",
+    "audiofile": "/201806/26/fa0d200620ed1afa95c1e3092e285d78.mp3",
+    "duration": 266,
+    "albumTitle": "The Very Best Of Janis Joplin",
+    "year": "1995"
+  },
+  {
+    "id": 47697,
+    "titleExecutorFull": "The Alan Parsons Project",
+    "titleTrack": "Games People Play",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/2/4/b/6/c124b66fbe2c3f060403d0e40cb35d42.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 30006,
+    "titleExecutorFull": "Procol Harum",
+    "titleTrack": "Wall Street Blues",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/3/3/a/7/6833a71b35e35e79acdbc85060acc8e5.jpg",
+    "audiofile": "",
+    "duration": 545
+  },
+  {
+    "id": 6860,
+    "titleExecutorFull": "The Guess Who",
+    "titleTrack": "Share The Land",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/d/f/b/c/07dfbcea0bca4a8ab3e4734518d3b5f7.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 72313,
+    "titleExecutorFull": "UFO",
+    "titleTrack": "Darker Days",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/5/1/a/d/6c51adc0529fd1064b17d7922c15fc22.jpg",
+    "audiofile": "",
+    "duration": 339
+  },
+  {
+    "id": 596062,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "This House Is On Fire",
+    "coverOriginal": "/201404/96b9664b2ff1a61cf12b345735a30de9.png",
+    "audiofile": "/201808/33/9f6ec635847ef9583e6c554c9948bb58.mp3",
+    "duration": 201,
+    "albumTitle": "Flick of the Switch",
+    "year": "1983"
+  },
+  {
+    "id": 22805,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Yesterday",
+    "coverOriginal": "/201711/47/c9bf561261c25063424bbe18d47c52c7.jpg",
+    "audiofile": "/201711/48/c0690a729e29d35f6b61869b3d2f5a5b.mp3",
+    "duration": 124,
+    "albumTitle": "Fifth Ed Sallivan Show",
+    "year": "1965"
+  },
+  {
+    "id": 652269,
+    "titleExecutorFull": "Santana",
+    "titleTrack": "Oye Como Va",
+    "coverOriginal": "/201903/11/5d6e99a18686ca46eda1ffd5437b1151.jpeg",
+    "audiofile": "/201903/11/5e9903b4bf755fbccb3a1980d60df6ac.mp3",
+    "duration": 253,
+    "albumTitle": "Oye Como Va",
+    "year": "1971"
+  },
+  {
+    "id": 6469,
+    "titleExecutorFull": "Rockets",
+    "titleTrack": "Oh Well",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/e/f/4/4/bbef4433f7bd527e31a8fdfa2740a893.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 23868,
+    "titleExecutorFull": "Foghat",
+    "titleTrack": "Fool for the City",
+    "coverOriginal": "/202104/17/a93cb61314eedc24c0d8199764ed8fe2.jpeg",
+    "audiofile": "/202104/17/fffdfc7af60335efe92a7b3d1728d676.mp3",
+    "duration": 270,
+    "albumTitle": "Rhino Hi-Five: Foghat",
+    "year": "2006"
+  },
+  {
+    "id": 24588,
+    "titleExecutorFull": "U2",
+    "titleTrack": "Sunday Bloody Sunday",
+    "coverOriginal": "/201410/d82e5d4fa993a92ec5dc46fc12b2ec86.jpg",
+    "audiofile": "/201410/0306b5dcbcaa24f4bfb436b83a547c16.mp3",
+    "duration": 274,
+    "albumTitle": "War",
+    "year": "1983"
+  },
+  {
+    "id": 72028,
+    "titleExecutorFull": "Tom Petty & The Heartbreakers",
+    "titleTrack": "American Girl",
+    "coverOriginal": "/201907/30/d4fe7ef85987f1072505904694984da2.jpeg",
+    "audiofile": "/201907/30/79362a434c300af2fbb7eebc48ca6393.mp3",
+    "duration": 205,
+    "albumTitle": "Scrubs Season 3",
+    "year": "2005"
+  },
+  {
+    "id": 48704,
+    "titleExecutorFull": "Lovin' Spoonful",
+    "titleTrack": "Summer In The City",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/e/8/1/6/f/fe816fe888a60d12d7f194d0ced1521b.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 66052,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "Workin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/f/b/9/1/1cfb9124efde023aa9260cad529c925b.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 70158,
+    "titleExecutorFull": "Def Leppard",
+    "titleTrack": "Rock Of Ages",
+    "coverOriginal": "/201407/c72a6116d0051b69b90108cbbed0e449.jpg",
+    "audiofile": "/201407/d4b56d229b06ed9f6f769be36ceaf321.mp3",
+    "duration": 243,
+    "albumTitle": "Pyromania ",
+    "year": "1983"
+  },
+  {
+    "id": 73593,
+    "titleExecutorFull": "Red Rider",
+    "titleTrack": "Lunatic Fringe",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/f/a/0/6/1bfa067890a31d6ac8d0980a3084693f.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 87878,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "The Cut Runs Deep",
+    "coverOriginal": "/201702/06/8a5c197c1367058f065059d4f82a1bac.jpg",
+    "audiofile": "/201702/06/321b51b2384dbf4e792f981c6b86720a.mp3",
+    "duration": 322,
+    "albumTitle": "Slaves And Masters",
+    "year": "1990"
+  },
+  {
+    "id": 2241,
+    "titleExecutorFull": "Jethro Tull",
+    "titleTrack": "Bungle in the Jungle",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/5/1/8/4/115184e49a695046263f9d785c01d4c5.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 39343,
+    "titleExecutorFull": "Allman Brothers Band",
+    "titleTrack": "Whipping Post",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/6/4/8/8/8a64886cd7feb06e7af263afb0cc66ca.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 14102,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "The Rain Song",
+    "coverOriginal": "/201405/a644db86511be75fd37121bd202fc261.jpg",
+    "audiofile": "/201405/68a43b68bce5ba81b109d471310841d2.mp3",
+    "duration": 454,
+    "albumTitle": "Houses of the Holy",
+    "year": "1973"
+  },
+  {
+    "id": 62141,
+    "titleExecutorFull": "David Bowie",
+    "titleTrack": "Space Oddity",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/e/7/6/2/8be76229bc852cfb31cab64c0f1d6ae5.jpg",
+    "audiofile": "",
+    "duration": 314
+  },
+  {
+    "id": 42295,
+    "titleExecutorFull": "Aerosmith",
+    "titleTrack": "Walk This Way",
+    "coverOriginal": "/201312/50e3aaec736516ccc04f4970d3925bdc.jpg",
+    "audiofile": "/201608/6776989f976632c9337c1ae18c41a2de.mp3",
+    "duration": 215,
+    "albumTitle": "Toys In The Attic",
+    "year": "1975"
+  },
+  {
+    "id": 33524,
+    "titleExecutorFull": "Derek and The Dominos",
+    "titleTrack": "Layla",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/4/c/5/1/b84c518fc62915d99ec146faf870ba48.jpg",
+    "audiofile": "",
+    "duration": 425
+  },
+  {
+    "id": 25878,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "I Heard It Through The Grapevine",
+    "coverOriginal": "/201608/8dba971219a88b29cf928fa36df82a64.jpg",
+    "audiofile": "/201608/c06097ad5f6af6adc0cb76056cb43f0a.mp3",
+    "duration": 656,
+    "albumTitle": "Cosmo's Factory",
+    "year": "1970"
+  },
+  {
+    "id": 4204,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "All Along the Watchtower",
+    "coverOriginal": "/202004/16/ed8ea0258683d6c57d3bf4e77e3554c6.jpeg",
+    "audiofile": "/202004/16/ef6baa4aedcccfb3fc585133ffe0673f.mp3",
+    "duration": 237,
+    "albumTitle": "Electric Ladyland",
+    "year": "2010"
+  },
+  {
+    "id": 85765,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Crawling King Snake",
+    "coverOriginal": "/201411/e809b97ce5a372677bff3b7ba2030049.jpg",
+    "audiofile": "/201411/964827395c4d9800d49bfb4d141ec961.mp3",
+    "duration": 296,
+    "albumTitle": "L.A. Woman",
+    "year": "1971"
+  },
+  {
+    "id": 49593,
+    "titleExecutorFull": "Electric Light Orchestra",
+    "titleTrack": "Livin' Thing",
+    "coverOriginal": "/201312/1a5d39db58731d3080233cc80b47169b.jpg",
+    "audiofile": "/201312/2853acbe089d1a608b9d3818746a695b.mp3",
+    "duration": 207,
+    "albumTitle": "A New World Record",
+    "year": "1976"
+  },
+  {
+    "id": 67975,
+    "titleExecutorFull": "John Cougar Mellencamp",
+    "titleTrack": "ROCK in the USA (A Salute to 60's Rock)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/e/d/1/2/24ed125638f3e0ee75bc37fe8bc5dcf6.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 2138,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Blue Jean Blues",
+    "coverOriginal": "/201406/4353053431c488a689ec7c5f9e77d8a6.jpg",
+    "audiofile": "/201406/19f6c016274319b6e34402df9dcb6470.mp3",
+    "duration": 273,
+    "albumTitle": "Fandango!",
+    "year": "1975"
+  },
+  {
+    "id": 13375,
+    "titleExecutorFull": "George Harrison",
+    "titleTrack": "What Is Life",
+    "coverOriginal": "/201506/2fb9fbe1c6667a5c6c181a60268781ac.jpg",
+    "audiofile": "/201506/ebda51dc21607914b5109b3f6daab187.mp3",
+    "duration": 251,
+    "albumTitle": "All Things Must Pass. CD1.",
+    "year": "1970"
+  },
+  {
+    "id": 76271,
+    "titleExecutorFull": "The Moody Blues",
+    "titleTrack": "The Story In Your Eyes",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/4/d/8/f/6d4d8fcb644c857ab1907b91a7e181f1.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 23149,
+    "titleExecutorFull": "John Fogerty",
+    "titleTrack": "The Old Man Down the Road",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/0/5/a/1/cf05a13c0e1e5114f6f51ee9e153b2b3.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 35112,
+    "titleExecutorFull": "Canned Heat",
+    "titleTrack": "Going Up The Country",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/3/0/f/5/1/530f51cc19e18a0c06428ff4076084d9.jpg",
+    "audiofile": "",
+    "duration": 171
+  },
+  {
+    "id": 26302,
+    "titleExecutorFull": "Yardbirds",
+    "titleTrack": "For Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/7/d/8/a/b/e7d8abfd8a66b585034afd3cab9333ae.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 691303,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "Lyin’ Eyes",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/1/b/e/b/af1beb7fe8164e593bb0e4d47017c291.jpg",
+    "audiofile": "",
+    "duration": 381
+  },
+  {
+    "id": 31158,
+    "titleExecutorFull": "The Steve Miller Band",
+    "titleTrack": "Jet Airliner",
+    "coverOriginal": "/202004/16/87af1f6806a002ebc9d3e77d7459880b.jpeg",
+    "audiofile": "/202004/16/6f586042f8d5589c581192f641fe06dd.mp3",
+    "duration": 208,
+    "albumTitle": "Greatest Hits 1974-78",
+    "year": "2014"
+  },
+  {
+    "id": 596293,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Speak To Me / Breathe",
+    "coverOriginal": "/201702/06/5fa1d607e40ee63fcf0e02a414f69b40.jpeg",
+    "audiofile": "/201702/06/a8c4f5b40e9886da7c999db8b95c6ec9.mp3",
+    "duration": 232,
+    "albumTitle": "The Dark Side Of The Moon",
+    "year": "1973"
+  },
+  {
+    "id": 75234,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "King Of Dreams",
+    "coverOriginal": "/201702/06/8a5c197c1367058f065059d4f82a1bac.jpg",
+    "audiofile": "/201702/06/b63da831ed30d581fcd9afdfbd463a50.mp3",
+    "duration": 322,
+    "albumTitle": "Slaves And Masters",
+    "year": "1990"
+  },
+  {
+    "id": 44753,
+    "titleExecutorFull": "Alice Cooper",
+    "titleTrack": "No More Mr. Nice Guy",
+    "coverOriginal": "/201905/21/73d65c82f2ec99f7a35d211fba45ee79.jpeg",
+    "audiofile": "/201905/21/8d200c56645b9244c91224aa4783137b.mp3",
+    "duration": 180,
+    "albumTitle": "A Fistful Of Alice",
+    "year": "1997"
+  },
+  {
+    "id": 72958,
+    "titleExecutorFull": "Cream",
+    "titleTrack": "Strange Brew",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/f/1/c/a/eef1ca897ff9ddfd02a347d3130df451.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 62404,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "That Smell",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/f/7/f/a/32f7fa29072a326a6cd3416c6fc024bc.jpg",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 691305,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "Take It Easy",
+    "coverOriginal": "/201307/54ec8c607d2f22680f6d9d497048d7ae.png",
+    "audiofile": "/201804/15/54cacc4ca682fdec8fc784090c189b8f.mp3",
+    "duration": 206,
+    "albumTitle": "Eagles",
+    "year": "1972"
+  },
+  {
+    "id": 2902,
+    "titleExecutorFull": "Neil Young",
+    "titleTrack": "Cinnamon Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/7/9/e/5/5b79e5da5a6fd8a50e97473efcc10bfa.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 18954,
+    "titleExecutorFull": "The Hollies",
+    "titleTrack": "Long Cool Woman (In A Black Dress)",
+    "coverOriginal": "/202312/49/5dd3c0f65959d1a708241a5c61746642.jpeg",
+    "audiofile": "/202312/49/fa9105620a064b9a44b87486bc22a6e2.mp3",
+    "duration": 193,
+    "albumTitle": "Finest",
+    "year": "2007"
+  },
+  {
+    "id": 110941,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "Gimme Three Steps",
+    "coverOriginal": "/202004/16/d44cf24ad448da0e812602569f4abda4.jpeg",
+    "audiofile": "/202104/17/3c465aa3f0d0278efb08a70d7b8763ea.mp3",
+    "duration": 264,
+    "albumTitle": "(Pronounced 'Leh-'Nérd 'Skin-'Nérd)",
+    "year": "2001"
+  },
+  {
+    "id": 39606,
+    "titleExecutorFull": "Thin Lizzy",
+    "titleTrack": "Dancing In The Moonlight",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/0/6/f/5/5806f5067643f9bc6f4481d960ba7fb3.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 50753,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Sympathy For The Devil",
+    "coverOriginal": "/201702/06/9233abd4f495a9761b6af21905335255.jpg",
+    "audiofile": "/201702/06/19fd49ad4ddd5d63a1c5f7f68a072ac3.mp3",
+    "duration": 335,
+    "albumTitle": "Flashpoint",
+    "year": "1991"
+  },
+  {
+    "id": 18806,
+    "titleExecutorFull": "Animals",
+    "titleTrack": "We've Gotta Get Out Of This Place",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/0/5/f/4/9605f47483c8154a92dfab4b9018b842.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 596059,
+    "titleExecutorFull": "Ac-Dc",
+    "titleTrack": "There's Gonna Be Some Rockin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/a/6/7/d/21a67de14706ec6a287fbffc8ba7de24.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 690997,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Go Your Own Way",
+    "coverOriginal": "/202004/16/fce9b9711dc575689f9872c0793c62f4.jpeg",
+    "audiofile": "/202004/16/a18e15c6ac22086abb5341e1ece90437.mp3",
+    "duration": 213,
+    "albumTitle": "Greatest Hits",
+    "year": "2007"
+  },
+  {
+    "id": 69468,
+    "titleExecutorFull": "Crosby, Stills & Nash",
+    "titleTrack": "Helplessly Hoping",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/5/0/b/d/8050bd710856e9c279a6a7f376cc5159.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 4288,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Can You See Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/8/1/a/8/d081a8da88080ce43a980833352dab66.jpg",
+    "audiofile": "",
+    "duration": 153
+  },
+  {
+    "id": 11103,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Dyer Maker",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/6/0/c/f/5060cf271fb8a0a6a8c3bf3e3b352b49.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 33104,
+    "titleExecutorFull": "Supertramp",
+    "titleTrack": "Goodbye Stranger",
+    "coverOriginal": "/201608/8b0873027b46eb0ccdfddadbf14e4c88.jpg",
+    "audiofile": "/201608/73eae7b0dbc716fc796194a235a92b9b.mp3",
+    "duration": 341,
+    "albumTitle": "Breakfast In America",
+    "year": "1977"
+  },
+  {
+    "id": 690934,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Bad Moon Rising",
+    "coverOriginal": "/201608/58df29cebc5c368db4ea54743b7282c7.jpg",
+    "audiofile": "/201608/079b214d36bcf5c071534b78ebfcaaef.mp3",
+    "duration": 136,
+    "albumTitle": "Green River",
+    "year": "1969"
+  },
+  {
+    "id": 691261,
+    "titleExecutorFull": "Steve Miller Band",
+    "titleTrack": "Take the Money and Run",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/0/2/1/7/b80217e0548c1e2eee354cdd06164dcc.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 35263,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "Closer to the Heart",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/0/4/a/9/8904a999f6a419cf853cc516c05d400d.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 67851,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "No No No",
+    "coverOriginal": "/201702/06/994db93e1d1e8ce8ac0fe8362549bbaa.jpg",
+    "audiofile": "/201702/06/d8c5a8350e89a31f716bbbc599de4b6b.mp3",
+    "duration": 410,
+    "albumTitle": "Fireball",
+    "year": "1971"
+  },
+  {
+    "id": 28017,
+    "titleExecutorFull": "Derek and The Dominos",
+    "titleTrack": "Bell Bottom Blues",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/4/c/5/1/b84c518fc62915d99ec146faf870ba48.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 36655,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "One Vision",
+    "coverOriginal": "/201608/e153426d9ce8da0de68752ba4da227f4.jpeg",
+    "audiofile": "/201608/707837c72494909daeea05c0d11be48f.mp3",
+    "duration": 300,
+    "albumTitle": "A Kind Of Magic (Deluxe Edition)",
+    "year": "1986"
+  },
+  {
+    "id": 652167,
+    "titleExecutorFull": "Canned Heat",
+    "titleTrack": "On the Road Again",
+    "coverOriginal": "/201806/26/fb432853f8c1af1edf5536041f3ca0d5.jpeg",
+    "audiofile": "/201806/26/adff91fa411fa0ace8ed91853cb821c1.mp3",
+    "duration": 286,
+    "albumTitle": "Boogie With Canned Heat",
+    "year": "1968"
+  },
+  {
+    "id": 29370,
+    "titleExecutorFull": "The Kinks",
+    "titleTrack": "You Really Got Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/1/1/f/2/ee11f220d541575591f10a20d79ff2f0.jpg",
+    "audiofile": "",
+    "duration": 135
+  },
+  {
+    "id": 55654,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Going To California",
+    "coverOriginal": "/201405/1f9b86085ef793405e0172ff95d6a6fe.jpg",
+    "audiofile": "/201405/87d8de9b49dcd038f88259f544e7e19c.mp3",
+    "duration": 205,
+    "albumTitle": "Led Zeppelin IV",
+    "year": "1971"
+  },
+  {
+    "id": 91824,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Run Like Hell",
+    "coverOriginal": "/201702/06/2ccd1dbfbabbe0728614f6b2feb0ecc0.jpeg",
+    "audiofile": "/201702/06/3f3b918c8601ff35a8db2bfd22de5e55.mp3",
+    "duration": 260,
+    "albumTitle": "The Wall",
+    "year": "1979"
+  },
+  {
+    "id": 2315,
+    "titleExecutorFull": "The Kinks",
+    "titleTrack": "Destroyer",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/1/6/0/5/3e16052cf97f6c8a6da9b213c92a9b12.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 690880,
+    "titleExecutorFull": "America",
+    "titleTrack": "Ventura Highway",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/6/6/7/9/646679cb848501a9c5cc4cdea45efd94.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 52099,
+    "titleExecutorFull": "Foghat",
+    "titleTrack": "Drivin' Wheel",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/7/0/5/4/f470549913d63fb6c9bc01363e842acc.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 42341,
+    "titleExecutorFull": "A NIGHT WITH JANIS JOPLIN",
+    "titleTrack": "Piece Of My Heart",
+    "coverOriginal": "",
+    "audiofile": "/201510/7465e8de2be32916cfe242f4fac37764.mp3",
+    "duration": 286
+  },
+  {
+    "id": 18038,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Eleanor Rigby",
+    "coverOriginal": "/201709/39/99d1a9240d303ef08c0392d16df88f42.jpg",
+    "audiofile": "/201506/66866f6b1a450ba8c65b61537f31be19.mp3",
+    "duration": 124,
+    "albumTitle": "Revolver",
+    "year": "1966"
+  },
+  {
+    "id": 27040,
+    "titleExecutorFull": "Billy Joel",
+    "titleTrack": "Piano Man",
+    "coverOriginal": "/201812/52/63027127f7d32dad54d033171020bddc.jpeg",
+    "audiofile": "/201812/52/a6e8be1799aa61de713cc8009ffa1a86.mp3",
+    "duration": 332,
+    "albumTitle": "Greatest Hits Volume I",
+    "year": "1985"
+  },
+  {
+    "id": 21372,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Fortunate Son",
+    "coverOriginal": "/201608/7821bab70b03ab8ef228cc50e8d08bc0.jpg",
+    "audiofile": "/201608/8fb0ec6c14fbfe44227d461113d9ea0b.mp3",
+    "duration": 133,
+    "albumTitle": "Willy And The Poor",
+    "year": "1969"
+  },
+  {
+    "id": 34988,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Let It Be",
+    "coverOriginal": "/201709/39/7278f15060cf7e61ca7d2e77022e81b0.jpg",
+    "audiofile": "/201506/953ce77428f5622d83e7fe5cea1c5454.mp3",
+    "duration": 239,
+    "albumTitle": "Let It Be",
+    "year": "1970"
+  },
+  {
+    "id": 14762,
+    "titleExecutorFull": "Dire Straits",
+    "titleTrack": "Solid Rock",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/c/d/3/f/aacd3fe8a546899778c2a1b085be1e95.jpg",
+    "audiofile": "",
+    "duration": 361
+  },
+  {
+    "id": 31108,
+    "titleExecutorFull": "Bruce Springsteen",
+    "titleTrack": "Pink Cadillac",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/8/2/7/7/7882779700ac5acc6a79b67fd7152065.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 26056,
+    "titleExecutorFull": "Jeff Beck & Seal",
+    "titleTrack": "Manic Depression",
+    "coverOriginal": "/201905/20/345766838cfa2d1d6ff115aece95aafd.jpeg",
+    "audiofile": "/201905/20/0e6b4cae958f0b80560cc0db67fc540e.mp3",
+    "duration": 308,
+    "albumTitle": "A Tribute To Jimi Hendrix",
+    "year": "1993"
+  },
+  {
+    "id": 12156,
+    "titleExecutorFull": "Van Halen",
+    "titleTrack": "Jump",
+    "coverOriginal": "/201608/1abba50d7696ebee4b6e2688cf027689.jpg",
+    "audiofile": "/201608/dd95980096c294c05c95f568175e055f.mp3",
+    "duration": 233,
+    "albumTitle": "1984",
+    "year": "1984"
+  },
+  {
+    "id": 65199,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Down On The Corner",
+    "coverOriginal": "/201608/7821bab70b03ab8ef228cc50e8d08bc0.jpg",
+    "audiofile": "/201608/2073d2c1b4d60f7f513f760ef197880a.mp3",
+    "duration": 157,
+    "albumTitle": "Willy And The Poor",
+    "year": "1969"
+  },
+  {
+    "id": 9374,
+    "titleExecutorFull": "Cat Stevens",
+    "titleTrack": "Peace Train",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/8/6/a/9/5786a959041fa1e16f010781303969dd.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 49001,
+    "titleExecutorFull": "John Fogerty",
+    "titleTrack": "Centerfield",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/6/3/c/4/a/163c4a86ba6e539e8124e128f5936750.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 60547,
+    "titleExecutorFull": "Blue Oyster Cult",
+    "titleTrack": "E.T.I. (Extra Terrestrial Intelligence)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/9/c/7/4/e29c74c728d061bc0fd3e660345357b9.jpg",
+    "audiofile": "",
+    "duration": 320
+  },
+  {
+    "id": 62517,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Love Her Madly",
+    "coverOriginal": "/201411/e809b97ce5a372677bff3b7ba2030049.jpg",
+    "audiofile": "/201411/717b844b88e417742c2fe909559f04b8.mp3",
+    "duration": 197,
+    "albumTitle": "L.A. Woman",
+    "year": "1971"
+  },
+  {
+    "id": 51818,
+    "titleExecutorFull": "Foghat",
+    "titleTrack": "Slow Ride",
+    "coverOriginal": "/202004/16/73f4cfe49b386814fb622287921d1a04.jpeg",
+    "audiofile": "/202004/16/5d51fa98579b0e46a45a8f2c2559c1eb.mp3",
+    "duration": 228,
+    "albumTitle": "Slow Ride / Save Your Loving [For Me] [Digital 45]",
+    "year": "2009"
+  },
+  {
+    "id": 43455,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Purple Haze",
+    "coverOriginal": "/202004/16/f37541b44968f792f860f6e727830dc4.jpeg",
+    "audiofile": "/202004/16/b5debd03b53c2e7ee234b80e2e35fd74.mp3",
+    "duration": 166,
+    "albumTitle": "Experience Hendrix: The Best Of Jimi Hendrix",
+    "year": "2010"
+  },
+  {
+    "id": 34526,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Rhiannon (Single Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/2/0/d/f/7f20df66b13e99c2e6520717cede154d.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 624534,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Won’t Get Fooled Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/d/e/9/8/79de98683c7440642a893dd2094676ab.jpg",
+    "audiofile": "",
+    "duration": 516
+  },
+  {
+    "id": 48289,
+    "titleExecutorFull": "David Bowie",
+    "titleTrack": "Ziggy Stardust",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/4/f/3/1/414f31980111f51a249aeca8308ad5d3.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 50495,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Another Brick in the Wall",
+    "coverOriginal": "/201803/12/9a82755008a288664db01e858edc17b2.jpeg",
+    "audiofile": "/201808/32/e20fbcbbf2db90ca6466b588410a4246.mp3",
+    "duration": 234,
+    "albumTitle": "Echoes (The Best Of Pink Floyd)",
+    "year": "2001"
+  },
+  {
+    "id": 129019,
+    "titleExecutorFull": "Bob Seger & The Silver Bullet Band",
+    "titleTrack": "Against The Wind",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/3/c/8/a/db3c8aa7a87458c9c04d84b7a3db6ab1.jpg",
+    "audiofile": "",
+    "duration": 333
+  },
+  {
+    "id": 52384,
+    "titleExecutorFull": "Eric Burdon & The Animals",
+    "titleTrack": "House Of The Rising Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/4/e/c/9/524ec90d9d91dfcd855aeaeda1b3c3dc.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 35732,
+    "titleExecutorFull": "Electric Light Orchestra",
+    "titleTrack": "Day Tripper",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/d/b/b/9/8/2dbb9804d473f73cc0e6b9c91cdc0415.jpg",
+    "audiofile": "",
+    "duration": 400
+  },
+  {
+    "id": 67423,
+    "titleExecutorFull": "Bob Seger & The Silver Bullet Band",
+    "titleTrack": "Old Time Rock & Roll",
+    "coverOriginal": "/202312/49/8b9ff58286ac3498d5bc0a9b64019cdd.jpeg",
+    "audiofile": "/202312/49/982bb966a6c33d306a69a1651c43d02c.mp3",
+    "duration": 190,
+    "albumTitle": "Best 70s Rock 2022",
+    "year": "2022"
+  },
+  {
+    "id": 1970,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "I Can See For Miles",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/3/e/4/5/eb3e459a63925563a32749fba7945b6a.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 34650,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Revolution",
+    "coverOriginal": "/201709/39/e6adba02b02bdb99f0b49b86689b3a90.jpg",
+    "audiofile": "/201709/39/41a1f393dffbc7f67689e35cf6a1f675.mp3",
+    "duration": 202,
+    "albumTitle": "Past Masters, Vol. 2",
+    "year": "1988"
+  },
+  {
+    "id": 30135,
+    "titleExecutorFull": "Alice Cooper",
+    "titleTrack": "I'm Eighteen",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/4/0/a/3/1440a30a142f8e4fd75fcdec3e1de07c.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 33730,
+    "titleExecutorFull": "Allman Brothers Band",
+    "titleTrack": "Blue Sky",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/e/0/6/8/c/fe068c02adf67a3f69571027525a4954.png",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 84309,
+    "titleExecutorFull": "Molly Hatchet",
+    "titleTrack": "Flirtin' With Disaster",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/5/8/5/c/6f585cd489188a98c37e1a008c5cf0b7.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 2429,
+    "titleExecutorFull": "Badfinger",
+    "titleTrack": "Day After Day",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/0/6/f/b/ca06fbd314a7831dcd7a3d71f7e68197.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 36721,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "Amanda",
+    "coverOriginal": "/202110/41/fbcaa979a5dcdac40c53836cd9459012.jpeg",
+    "audiofile": "/202110/41/035faefce9ce7947710274508a500c56.mp3",
+    "duration": 253,
+    "albumTitle": "Country & Folk",
+    "year": "2021"
+  },
+  {
+    "id": 24400,
+    "titleExecutorFull": "Blue Oyster Cult",
+    "titleTrack": "Godzilla",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/7/4/4/e/95744ecb907472744e319d6d055cfa08.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 56865,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Good Times Bad Times",
+    "coverOriginal": "/201405/80592de4386c8e23fcb8446843537b9d.jpg",
+    "audiofile": "/201405/9ed1bfddafa66fda7a065999ceadffe9.mp3",
+    "duration": 161,
+    "albumTitle": "Led Zeppelin",
+    "year": "1969"
+  },
+  {
+    "id": 596056,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "T.N.T.",
+    "coverOriginal": "/201611/45/5c85bcf638b09e6010b40a7e6800f229.jpg",
+    "audiofile": "/201611/45/2d766c601acf5452e339416f750a560e.mp3",
+    "duration": 198,
+    "albumTitle": "Black Ice",
+    "year": "2008"
+  },
+  {
+    "id": 925,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Any Colour You Like",
+    "coverOriginal": "/201702/06/5fa1d607e40ee63fcf0e02a414f69b40.jpeg",
+    "audiofile": "/201702/06/130983f2315f4b646d0998e98a762057.mp3",
+    "duration": 205,
+    "albumTitle": "The Dark Side Of The Moon",
+    "year": "1973"
+  },
+  {
+    "id": 43610,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Dazed and Confused",
+    "coverOriginal": "/201405/80592de4386c8e23fcb8446843537b9d.jpg",
+    "audiofile": "/201405/5df83393f3aa17465552d0789d9ec4a3.mp3",
+    "duration": 385,
+    "albumTitle": "Led Zeppelin",
+    "year": "1969"
+  },
+  {
+    "id": 7120,
+    "titleExecutorFull": "Peter Frampton",
+    "titleTrack": "Lying",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/d/f/f/8/a3dff8f9ea18ccd49933eefad6ea4d6c.jpg",
+    "audiofile": "",
+    "duration": 370
+  },
+  {
+    "id": 8439,
+    "titleExecutorFull": "Janis Joplin",
+    "titleTrack": "Buried Alive in the Blues",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/b/f/a/5/98bfa58b6eaf0188d3fbb2cb57fe861e.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 40517,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "Crossroads",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/4/2/1/9/c442190ac13c71ea46087faba852642b.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 56310,
+    "titleExecutorFull": "Manfred Mann's Earth Band",
+    "titleTrack": "Blinded By The Light",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/9/f/d/a/e/19fdae747fd3de60bf451a0ae37404ef.jpg",
+    "audiofile": "",
+    "duration": 425
+  },
+  {
+    "id": 61072,
+    "titleExecutorFull": "Def Leppard",
+    "titleTrack": "Bringin' On The Heartbreak",
+    "coverOriginal": "/201407/8ea9c3d2a2b07edbd083c30227706a92.jpeg",
+    "audiofile": "/201407/37e59744a3e5bd85d1be108f3ad27bb4.mp3",
+    "duration": 273,
+    "albumTitle": "High 'n' Dry",
+    "year": "1981"
+  },
+  {
+    "id": 56642,
+    "titleExecutorFull": "Stevie Ray Vaughan",
+    "titleTrack": "Empty Arms",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/1/c/2/3/121c239074aa12b604d931555a121dda.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 22642,
+    "titleExecutorFull": "Neil Young",
+    "titleTrack": "Southern Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/0/d/b/c/400dbc8992bbb51f9888788927073310.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 124317,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Since I've Been Loving You",
+    "coverOriginal": "/201405/27a3a8e74ca21fc6ceb0c25b49b49934.jpg",
+    "audiofile": "/201405/1c4c0397b3ffdd1c0b0f706e0e2ac4fd.mp3",
+    "duration": 442,
+    "albumTitle": "Led Zeppelin III",
+    "year": "1970"
+  },
+  {
+    "id": 68226,
+    "titleExecutorFull": "John Fogerty",
+    "titleTrack": "Change In The Weather",
+    "coverOriginal": "/201806/26/8fde8179c674bca1f46d04ae4c51dec7.jpeg",
+    "audiofile": "/201806/26/7e93e0fa649899d9761aa64f9674a955.mp3",
+    "duration": 397,
+    "albumTitle": "Eye Of The Zombie",
+    "year": "1986"
+  },
+  {
+    "id": 11710,
+    "titleExecutorFull": "Bad Company",
+    "titleTrack": "Rock 'n' Roll Fantasy",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/0/f/6/9/b40f69d67c680cb1b476ee0d0cb18e19.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 68151,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "The Chain",
+    "coverOriginal": "/201804/15/eddd8def0389f94a4428aee61938a076.jpeg",
+    "audiofile": "/201804/15/9b6ef2b1d5eaedd2712d1d6ebc217704.mp3",
+    "duration": 257,
+    "albumTitle": "Rumours",
+    "year": "1977"
+  },
+  {
+    "id": 32811,
+    "titleExecutorFull": "Them",
+    "titleTrack": "Baby Please Don't Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/0/b/4/c/590b4c4f0669f9099d7deb28f0250760.jpg",
+    "audiofile": "",
+    "duration": 159
+  },
+  {
+    "id": 125260,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Stairway To Heaven",
+    "coverOriginal": "/201405/1f9b86085ef793405e0172ff95d6a6fe.jpg",
+    "audiofile": "/201405/5624d56d5b5308ff8419fed8899fdb79.mp3",
+    "duration": 475,
+    "albumTitle": "Led Zeppelin IV",
+    "year": "1971"
+  },
+  {
+    "id": 64472,
+    "titleExecutorFull": "Animals",
+    "titleTrack": "It's My Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/2/b/6/7/342b6795e572818199dadb002f6846d0.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 16169,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Long Live Rock",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/a/6/f/9/9da6f9c36b5e595d8e7f8d89e98aa27f.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 40958,
+    "titleExecutorFull": "Dire Straits",
+    "titleTrack": "Telegraph Road",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/7/7/d/3/8c77d39df96fa6e32fb1f7e1a3ce52a4.jpg",
+    "audiofile": "",
+    "duration": 823
+  },
+  {
+    "id": 123127,
+    "titleExecutorFull": "The Guess Who",
+    "titleTrack": "Laughing",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/b/7/b/a/49b7bafd3d5c6de671113385088fa955.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 91675,
+    "titleExecutorFull": "The Allman Brothers Band",
+    "titleTrack": "Jessica",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/c/4/6/1/c1c4618724f29790af91a651a21a5da8.jpg",
+    "audiofile": "",
+    "duration": 451
+  },
+  {
+    "id": 81149,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "Peace of Mind",
+    "coverOriginal": "/202004/16/ca1358ceec59e091fbab58d9fa2f6d29.jpeg",
+    "audiofile": "/202004/16/31f9e694d289508e8809767a0d2eebd0.mp3",
+    "duration": 294,
+    "albumTitle": "Boston",
+    "year": "2014"
+  },
+  {
+    "id": 40715,
+    "titleExecutorFull": "Jethro Tull",
+    "titleTrack": "Thick As A Brick, Part 2",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/b/3/8/6/dab386e470ff7fbbbd44948a2a4c81d1.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 23645,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Lovething",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/e/7/f/9/1/fe7f9172b99794519f7383696f61989e.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 86340,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Mary Long",
+    "coverOriginal": "/201702/06/066816a92a416e82cd622e3878a50f28.jpg",
+    "audiofile": "/201702/06/ee996df4a7b731181cb58ece075426b5.mp3",
+    "duration": 258,
+    "albumTitle": "Who Do We Think We Are!",
+    "year": "1973"
+  },
+  {
+    "id": 46982,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "Who Wants To Live Forever",
+    "coverOriginal": "/201903/12/424d1c77e50e4dcb497f89e71183b53f.jpeg",
+    "audiofile": "/201903/12/c52b60ce27e521ab7cda9b7c5e7959fc.mp3",
+    "duration": 309,
+    "albumTitle": "Who Wants To Live Forever / Friends Will Be Friends"
+  },
+  {
+    "id": 70275,
+    "titleExecutorFull": "Steely Dan",
+    "titleTrack": "Josie",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/9/0/0/2/8/19002805591589ee4140d63efb33c2fc.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 65344,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Can't Stop Rockin'",
+    "coverOriginal": "/201806/26/41f3f46830f6f72ad29d306e0ef76475.jpeg",
+    "audiofile": "/201806/26/81cc57a79650a0b76effa7d201b9ba04.mp3",
+    "duration": 177,
+    "albumTitle": "Legend Series",
+    "year": "2002"
+  },
+  {
+    "id": 9899,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Let It Bleed",
+    "coverOriginal": "/201702/07/211e7f576b7a264ec1b50d3473fe832f.jpg",
+    "audiofile": "/201702/07/7c9dbd8cd76c81d588a5d960ff297963.mp3",
+    "duration": 319,
+    "albumTitle": "More Hot Rocks (Big Hits & Fazed Cookies) (CD2)",
+    "year": "2002"
+  },
+  {
+    "id": 28283,
+    "titleExecutorFull": "Black Sabbath",
+    "titleTrack": "Wasp / Behind The Wall / Basically / N.I.B.",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/9/e/6/f/a/99e6fa072b1eecfadcb1a8d8ef2d7bb4.jpg",
+    "audiofile": "",
+    "duration": 584
+  },
+  {
+    "id": 34116,
+    "titleExecutorFull": "Head East",
+    "titleTrack": "Never Been Any Reason",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/e/3/c/e/fce3cee9a2a28d06364d7d90b0b3c5cc.jpg",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 23596,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Eight Days A Week",
+    "coverOriginal": "/201709/39/1c0c299acf0b1ccc1934204a484047f9.jpg",
+    "audiofile": "/201506/3aee114ac523c6a23b997c141d76e584.mp3",
+    "duration": 161,
+    "albumTitle": "Beatles For Sale",
+    "year": "1964"
+  },
+  {
+    "id": 75682,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "Fly by Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/2/e/c/c/1a2eccef692c8808cf4af30268b0465f.png",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 72351,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "All My Love",
+    "coverOriginal": "/201405/2900cd578d9bccb8c5406933273d8362.jpg",
+    "audiofile": "/201405/8f2bc0e9985427278055f79c07625cf2.mp3",
+    "duration": 339,
+    "albumTitle": "In Through the Out Door",
+    "year": "1979"
+  },
+  {
+    "id": 90452,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Baba O'riley",
+    "coverOriginal": "/201406/76357e28a49ab4091b4bec1582503381.jpg",
+    "audiofile": "/201406/d334bfdbc129d558f62ec0bdeb422b3d.mp3",
+    "duration": 297,
+    "albumTitle": "Who's Next",
+    "year": "1971"
+  },
+  {
+    "id": 5663,
+    "titleExecutorFull": "Foreigner",
+    "titleTrack": "Hot Blooded",
+    "coverOriginal": "/201809/37/16c0d178bc580a6b52d11f8e80b6b31d.jpeg",
+    "audiofile": "/201809/37/114b7a4c6746f15abda20fb54925dc44.mp3",
+    "duration": 260,
+    "albumTitle": "Double Vision",
+    "year": "1978"
+  },
+  {
+    "id": 38047,
+    "titleExecutorFull": "Blue Oyster Cult",
+    "titleTrack": "(Don't Fear) The Reaper",
+    "coverOriginal": "/202004/16/bb5840062a073981106367e49d99d736.jpeg",
+    "audiofile": "/202004/16/78dac93c4a941925215ea941ad8040f0.mp3",
+    "duration": 301,
+    "albumTitle": "Halloween Classics: Hellbent For Halloween",
+    "year": "2007"
+  },
+  {
+    "id": 31267,
+    "titleExecutorFull": "Foghat",
+    "titleTrack": "Eight Days On The Road",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/8/1/0/3/148103e0e406629b0e13932c60e81ab0.jpg",
+    "audiofile": "",
+    "duration": 364
+  },
+  {
+    "id": 12395,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Angie",
+    "coverOriginal": "/201702/06/9ee5dfdd27d3e6512498acbed311d772.jpg",
+    "audiofile": "/201702/06/d5002069a7b45a8b0957d7c4dec79f30.mp3",
+    "duration": 269,
+    "albumTitle": "Forty Licks",
+    "year": "2002"
+  },
+  {
+    "id": 4565,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Bargain",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/b/1/5/f/7ab15f7beabee9bab1aa5bce360f01bd.jpg",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 58786,
+    "titleExecutorFull": "Pat Benatar",
+    "titleTrack": "Heartbreaker",
+    "coverOriginal": "/202104/17/2ce0322342acc834f38b27446752b707.jpeg",
+    "audiofile": "/202104/17/f28de398fad111bfd9fe37346ecf4ef7.mp3",
+    "duration": 205,
+    "albumTitle": "Premium Gold Collection",
+    "year": "1998"
+  },
+  {
+    "id": 10085,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Help!",
+    "coverOriginal": "/201709/39/a0b02bc000803810ab014a7f77e17cbe.jpg",
+    "audiofile": "/201506/dd35710e756f3a4a9ae5263fb29c3a04.mp3",
+    "duration": 136,
+    "albumTitle": "Help!",
+    "year": "1965"
+  },
+  {
+    "id": 9590,
+    "titleExecutorFull": "Kingsmen",
+    "titleTrack": "Louie Louie",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/8/6/6/d/67866db4e15ebd58716629b72a777026.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 54457,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Hey You",
+    "coverOriginal": "/201702/06/2ccd1dbfbabbe0728614f6b2feb0ecc0.jpeg",
+    "audiofile": "/201702/06/a7a16caa20e813edcd0e311d8048bb3c.mp3",
+    "duration": 277,
+    "albumTitle": "The Wall",
+    "year": "1979"
+  },
+  {
+    "id": 102730,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "Something About You",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/1/c/b/9/a71cb9dd8ce35e449191dfc0fe98dbec.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 47548,
+    "titleExecutorFull": "Jethro Tull",
+    "titleTrack": "Aqualung",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/2/c/1/8/272c181b0a13494b03e9c13ef6fbeb1c.jpg",
+    "audiofile": "",
+    "duration": 392
+  },
+  {
+    "id": 55323,
+    "titleExecutorFull": "The Guess Who",
+    "titleTrack": "No Sugar Tonight / New Mother Nature",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/d/0/4/9/57d0495ac3cbb06d7bfa2bec64e52eef.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 52866,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Super Trouper",
+    "coverOriginal": "/201702/06/066816a92a416e82cd622e3878a50f28.jpg",
+    "audiofile": "/201702/06/cba0cacb34d50e7dacf87d494e19f7e3.mp3",
+    "duration": 172,
+    "albumTitle": "Who Do We Think We Are!",
+    "year": "1973"
+  },
+  {
+    "id": 5597,
+    "titleExecutorFull": "Van Morrison",
+    "titleTrack": "Brown Eyed Girl",
+    "coverOriginal": "/202004/16/efde6a4373b8834505e8220fe3d935dd.jpeg",
+    "audiofile": "/202004/16/3f310c98ead6965a076c52adcb15efdc.mp3",
+    "duration": 179,
+    "albumTitle": "Forever Love",
+    "year": "2007"
+  },
+  {
+    "id": 42497,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Fortuneteller",
+    "coverOriginal": "/201702/06/8a5c197c1367058f065059d4f82a1bac.jpg",
+    "audiofile": "/201702/06/2769462371088e91f863a95fc8b6e616.mp3",
+    "duration": 333,
+    "albumTitle": "Slaves And Masters",
+    "year": "1990"
+  },
+  {
+    "id": 124419,
+    "titleExecutorFull": "Ted Nugent",
+    "titleTrack": "Stranglehold",
+    "coverOriginal": "/202104/17/02487bd067f5d4601880bf1ecffc7b48.jpeg",
+    "audiofile": "/202104/17/fe76083c4edda1b1ebb5430eaad1789c.mp3",
+    "duration": 499,
+    "albumTitle": "Ted Nugent",
+    "year": "1997"
+  },
+  {
+    "id": 27653,
+    "titleExecutorFull": "Grand Funk Railroad",
+    "titleTrack": "We're An American Band",
+    "coverOriginal": "/202104/17/1bfc3adce0f4a878c99d0ccf69cd7890.jpeg",
+    "audiofile": "/202104/17/de6ec60dee3f32fbf9bb6d9f326ecb1d.mp3",
+    "duration": 204,
+    "albumTitle": "Greatest Hits: Grand Funk Railroad (Remastered)",
+    "year": "2006"
+  },
+  {
+    "id": 70187,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Something",
+    "coverOriginal": "/201709/39/e349f780da254f1e305487cbdf9172d8.jpg",
+    "audiofile": "/201506/c655b2f3ef3fec23275b97c467490f25.mp3",
+    "duration": 179,
+    "albumTitle": "Abbey Road",
+    "year": "1969"
+  },
+  {
+    "id": 10022,
+    "titleExecutorFull": "Foreigner",
+    "titleTrack": "Feels Like the First Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/9/9/6/e/c/c996ec95ffe30e64a54140c98c078c3d.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 88564,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Kashmir",
+    "coverOriginal": "/201405/811329db4ba32eb176cc57b4883e3403.jpg",
+    "audiofile": "/201405/3b223dc9302112a8a43440fc2071af99.mp3",
+    "duration": 502,
+    "albumTitle": "Physical Graffiti",
+    "year": "1975"
+  },
+  {
+    "id": 13787,
+    "titleExecutorFull": "Foghat",
+    "titleTrack": "What A Shame",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/e/c/0/9/a6ec09de9f31254d48381f58cfeb7606.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 77605,
+    "titleExecutorFull": "Sharon Doorson",
+    "titleTrack": "Touch Me",
+    "coverOriginal": "/201805/20/573c66724baed57a19fe1d9b546e7e72.jpeg",
+    "audiofile": "/201805/20/1e3732edf36dcf61afb09579cbb42f1c.mp3",
+    "duration": 192,
+    "albumTitle": "Touch Me There - Single",
+    "year": "2016"
+  },
+  {
+    "id": 682777,
+    "titleExecutorFull": "The Eagles",
+    "titleTrack": "Hotel California",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/8/4/7/9/5/0847954cfba8f72a045c1b6dbde07589.jpg",
+    "audiofile": "",
+    "duration": 389
+  },
+  {
+    "id": 41857,
+    "titleExecutorFull": "Bob Seger & The Silver Bullet Band",
+    "titleTrack": "Turn The Page",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/7/2/8/e/64728e2f3b2c9bda67ebf4476a8aa6ea.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 111201,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Strawberry Fields Forever",
+    "coverOriginal": "/201709/39/cd7fd31884ee64f0bebf20a9d8cc072a.jpg",
+    "audiofile": "/201506/52bd4be29daf8a846c9112264215d2e5.mp3",
+    "duration": 239,
+    "albumTitle": "Magical Mystery Tour",
+    "year": "1967"
+  },
+  {
+    "id": 54034,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Welcome To The Machine",
+    "coverOriginal": "/201702/06/1ebaeb730000a133b1e984e56f72c74a.jpeg",
+    "audiofile": "/201702/06/4dad0174ce2f554ed38f149599369ff8.mp3",
+    "duration": 436,
+    "albumTitle": "Wish You Were Here",
+    "year": "1975"
+  },
+  {
+    "id": 66676,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "With A Little Help From My Friends",
+    "coverOriginal": "/201709/39/78a18e6eb0868f7aa10a8522e739f697.jpg",
+    "audiofile": "/201709/39/2f854a3b27fac853acbc5fbe321e7bf9.mp3",
+    "duration": 274,
+    "albumTitle": "Sgt. Pepper's Lonely Hearts Club Band",
+    "year": "1967"
+  },
+  {
+    "id": 7943,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Wish You Were Here",
+    "coverOriginal": "/201702/06/1ebaeb730000a133b1e984e56f72c74a.jpeg",
+    "audiofile": "/201702/06/58c3eb7c3609d441dfd5ae7b04ce6f76.mp3",
+    "duration": 336,
+    "albumTitle": "Wish You Were Here",
+    "year": "1975"
+  },
+  {
+    "id": 81107,
+    "titleExecutorFull": "Kiss",
+    "titleTrack": "Rock And Roll All Nite (Live)",
+    "coverOriginal": "/201905/21/9a35f92f24a69f0da1c2c143e53bd413.jpeg",
+    "audiofile": "/201905/21/eafd2fe66b42678ed0f0b0a2904a6864.mp3",
+    "duration": 414,
+    "albumTitle": "Kiss Symphony: Alive IV. Act Three",
+    "year": "2003"
+  },
+  {
+    "id": 67322,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Planet of Women",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/2/6/9/b/2b269b7c8a714849371554bd1c33cae3.png",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 596234,
+    "titleExecutorFull": "Jethro Tull",
+    "titleTrack": "Cross-Eyed Mary",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/2/c/1/8/272c181b0a13494b03e9c13ef6fbeb1c.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 17003,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Speed King",
+    "coverOriginal": "/201702/06/57df2906a7fafd2e0dd0b7e36e02ebf4.jpg",
+    "audiofile": "/201702/06/eaea488e7ff3e6074560a166fcbca980.mp3",
+    "duration": 347,
+    "albumTitle": "In Rock",
+    "year": "1970"
+  },
+  {
+    "id": 624506,
+    "titleExecutorFull": "George Thorogood & The Destroyers",
+    "titleTrack": "Bad to the Bone",
+    "coverOriginal": "/201608/9cefbfdfd352db36792fe5f44f3c8a65.jpeg",
+    "audiofile": "/201608/6af80c0d44820d1aeffeefb4ab846af0.mp3",
+    "duration": 286,
+    "albumTitle": "Bad To The Bone",
+    "year": "1982"
+  },
+  {
+    "id": 71737,
+    "titleExecutorFull": "John Cougar Mellencamp",
+    "titleTrack": "Rain On The Scarecrow",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/d/6/b/0/74d6b081b7ee52a351bdf9adbbb9c2f7.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 4296,
+    "titleExecutorFull": "Ozzy Osbourne",
+    "titleTrack": "For What It's Worth",
+    "coverOriginal": "/201405/1361bc3e977624c29449bebea917558c.jpg",
+    "audiofile": "/201905/20/7e8f387344991b0e71895500edd10675.mp3",
+    "duration": 198,
+    "albumTitle": "Under Cover",
+    "year": "2005"
+  },
+  {
+    "id": 60958,
+    "titleExecutorFull": "38 Special",
+    "titleTrack": "Hold On Loosely",
+    "coverOriginal": "/202004/16/527b05169234bcf4972ecc743bc4ff41.jpeg",
+    "audiofile": "/202004/16/874f17dd9f2e11ff5031680f057a69db.mp3",
+    "duration": 269,
+    "albumTitle": "The Very Best Of The A&M Years (1977-1988)",
+    "year": "2009"
+  },
+  {
+    "id": 9344,
+    "titleExecutorFull": "Black Sabbath",
+    "titleTrack": "Paranoid",
+    "coverOriginal": "/201405/734973a92cf0ad5b828d59a9ce352840.jpg",
+    "audiofile": "/201405/286b26a4c30cb28227bbaccc95d294bf.mp3",
+    "duration": 165,
+    "albumTitle": "Paranoid",
+    "year": "1970"
+  },
+  {
+    "id": 7247,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Pinball Wizard",
+    "coverOriginal": "/201406/7334b69d2fcb1109b2c63a2292ea0168.jpg",
+    "audiofile": "/201406/74bbd1ed396a91ba62db54d8829e3de1.mp3",
+    "duration": 177,
+    "albumTitle": "Tommy",
+    "year": "1969"
+  },
+  {
+    "id": 46467,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Don't Make Me Happy",
+    "coverOriginal": "/201702/06/7064ece22c81968f1f461e06c59e04a2.jpg",
+    "audiofile": "/201702/06/1d74fd0f565d4985b28d744bf5da7957.mp3",
+    "duration": 289,
+    "albumTitle": "Abandon",
+    "year": "1998"
+  },
+  {
+    "id": 596101,
+    "titleExecutorFull": "Bachman-Turner Overdrive",
+    "titleTrack": "You Ain't Seen Nothing Yet",
+    "coverOriginal": "/202005/22/3e6ec6e34f4a38dc27c79f7634769b4b.jpeg",
+    "audiofile": "/202005/22/936e42d5c9fffa97774a03c702d10b0b.mp3",
+    "duration": 230,
+    "albumTitle": "'70s Pop #1's",
+    "year": "2007"
+  },
+  {
+    "id": 44518,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "I Think I Like It",
+    "coverOriginal": "/201808/33/52fd02b18c571a8c27731373822dbd09.jpeg",
+    "audiofile": "/201808/33/d61d8cc00f59e0a95383b88e0dacaaee.mp3",
+    "duration": 237,
+    "albumTitle": "Third Stage",
+    "year": "1986"
+  },
+  {
+    "id": 45797,
+    "titleExecutorFull": "Kansas",
+    "titleTrack": "Carry On Wayward Son",
+    "coverOriginal": "/201410/ee6e5cc395772969fece67913718b50d.jpg",
+    "audiofile": "/201410/a54bfc6b9107e75d975a3a69267af91e.mp3",
+    "duration": 317,
+    "albumTitle": "Leftoverture",
+    "year": "1976"
+  },
+  {
+    "id": 32562,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Light My Fire",
+    "coverOriginal": "/201411/07cb4289e8e5ca624118acd4f9e6f716.jpg",
+    "audiofile": "/201411/26164cde8f25a2d759cc3e96bf750749.mp3",
+    "duration": 424,
+    "albumTitle": "The Doors",
+    "year": "1967"
+  },
+  {
+    "id": 35951,
+    "titleExecutorFull": "Crosby, Stills & Nash",
+    "titleTrack": "Almost Cut My Hair",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/e/9/1/3/4ae913914776aed782628ef4ef079188.jpg",
+    "audiofile": "",
+    "duration": 532
+  },
+  {
+    "id": 5982,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Time",
+    "coverOriginal": "/201702/06/5fa1d607e40ee63fcf0e02a414f69b40.jpeg",
+    "audiofile": "/201702/06/83ed326295e9c5a906d2cc60cc01733e.mp3",
+    "duration": 423,
+    "albumTitle": "The Dark Side Of The Moon",
+    "year": "1973"
+  },
+  {
+    "id": 691363,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "La Grange",
+    "coverOriginal": "/201808/32/d571c74e42e91b971d303986e998c0d9.jpeg",
+    "audiofile": "/201808/32/db39a40aeadd85580e42303e2b516a60.mp3",
+    "duration": 165,
+    "albumTitle": "The Best Of ZZ Top",
+    "year": "2004"
+  },
+  {
+    "id": 36772,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Sleeping Bag",
+    "coverOriginal": "/201406/53f65a801cf5914a9603e66e553900ee.jpg",
+    "audiofile": "/201406/50582cda49bdc7de0b2ce718e9522419.mp3",
+    "duration": 240,
+    "albumTitle": "Afterburner",
+    "year": "1985"
+  },
+  {
+    "id": 3703,
+    "titleExecutorFull": "The Byrds",
+    "titleTrack": "Turn Turn Turn",
+    "coverOriginal": "/201901/03/c56848ea9a6b231cac606c560a6c0d69.jpeg",
+    "audiofile": "/201901/03/58bbe25b8791595c955b612ee3cdf25c.mp3",
+    "duration": 130,
+    "albumTitle": "The World Turns All Around Her",
+    "year": "1967"
+  },
+  {
+    "id": 76034,
+    "titleExecutorFull": "Aerosmith",
+    "titleTrack": "Dream On",
+    "coverOriginal": "/201803/12/66d8b14aa573a8c45ce0d45a2d2c41c9.jpeg",
+    "audiofile": "/201803/12/43dc62411944097aecdec8fd99a627e7.mp3",
+    "duration": 261,
+    "albumTitle": "Aerosmith",
+    "year": "1973"
+  },
+  {
+    "id": 46030,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Under My Thumb",
+    "coverOriginal": "/201702/07/8efb1de341e05ce3d15af5697de8cfed.jpg",
+    "audiofile": "/201702/07/c102f3d663cb878790e42e42ae0d6fd0.mp3",
+    "duration": 199,
+    "albumTitle": "Aftermath US (CD8)",
+    "year": "1966"
+  },
+  {
+    "id": 33234,
+    "titleExecutorFull": "Allman Brothers Band",
+    "titleTrack": "The High Cost Of Low Living",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/c/d/8/9/facd8910f17ca801230940fe80356a55.jpg",
+    "audiofile": "",
+    "duration": 467
+  },
+  {
+    "id": 691263,
+    "titleExecutorFull": "The Steve Miller Band",
+    "titleTrack": "The Joker",
+    "coverOriginal": "/201809/39/79afa7db6c3ae26bd1cb86655e5d6cd3.jpeg",
+    "audiofile": "/201809/39/d5c0182ca59c657afa123d62a45f6320.mp3",
+    "duration": 258,
+    "albumTitle": "The Joker",
+    "year": "1973"
+  },
+  {
+    "id": 72244,
+    "titleExecutorFull": "Genesis",
+    "titleTrack": "Home by the Sea",
+    "coverOriginal": "/201905/21/28a027a047ec50348b16f42de9bcc3f5.jpeg",
+    "audiofile": "/201905/21/33289f53c6c51755d1fc0db4cbdc6526.mp3",
+    "duration": 719,
+    "albumTitle": "When In Rome 2007. CD1",
+    "year": "2008"
+  },
+  {
+    "id": 75276,
+    "titleExecutorFull": "Neil Young",
+    "titleTrack": "Rockin' In The Free World",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/f/d/d/1/b4fdd11d680a5a5e0168ea6fe07bf753.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 1803,
+    "titleExecutorFull": "U2",
+    "titleTrack": "New Year's Day",
+    "coverOriginal": "/201410/d82e5d4fa993a92ec5dc46fc12b2ec86.jpg",
+    "audiofile": "/201410/ddabc2e567eda7a06ed5a251dcab25b1.mp3",
+    "duration": 328,
+    "albumTitle": "War",
+    "year": "1983"
+  },
+  {
+    "id": 100112,
+    "titleExecutorFull": "Kinks",
+    "titleTrack": "Well Respected Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/a/d/2/c/2cad2c015cf7cd6e9cd5b82188f6e25a.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 81657,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Paint It, Black",
+    "coverOriginal": "/201702/06/9ee5dfdd27d3e6512498acbed311d772.jpg",
+    "audiofile": "/201702/06/fe44e712b8d911ab46d34b9e4e3b4203.mp3",
+    "duration": 220,
+    "albumTitle": "Forty Licks",
+    "year": "2002"
+  },
+  {
+    "id": 691302,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "Already Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/8/f/9/b/7c8f9ba414e99a9427fc09f6acc7965c.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 34839,
+    "titleExecutorFull": "Crosby, Stills & Nash",
+    "titleTrack": "Haven't We Lost Enough?",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/4/e/1/f/b84e1f4302bd1f1de99128afb574d4c5.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 47089,
+    "titleExecutorFull": "Bachman Turner Overdrive",
+    "titleTrack": "Takin' Care of Business",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/d/4/6/6/cfd4669410df228bf598a9f3f4110086.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 59281,
+    "titleExecutorFull": "Cream",
+    "titleTrack": "White Room",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/d/9/b/0/63d9b0c6594d3dcbc90c7b9a62dde398.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 17531,
+    "titleExecutorFull": "Don Henley",
+    "titleTrack": "Dirty Laundry",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/9/1/b/1/5b91b1d11cc9b72c81a73a2787ff09ca.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 104420,
+    "titleExecutorFull": "Genesis",
+    "titleTrack": "I Can't Dance",
+    "coverOriginal": "/201711/44/f70b10dda7d4578c5e2b9650f69e4f65.jpeg",
+    "audiofile": "/201803/12/50cbab9a53c4dfcd87b5404bf5ec5d80.mp3",
+    "duration": 231,
+    "albumTitle": "We Can't Dance",
+    "year": "1991"
+  },
+  {
+    "id": 84143,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Miss You",
+    "coverOriginal": "/201702/06/9ee5dfdd27d3e6512498acbed311d772.jpg",
+    "audiofile": "/201702/06/382652c5b5d401ffb4b1b0d26e9434cc.mp3",
+    "duration": 209,
+    "albumTitle": "Forty Licks",
+    "year": "2002"
+  },
+  {
+    "id": 22456,
+    "titleExecutorFull": "Kansas",
+    "titleTrack": "Hold On",
+    "coverOriginal": "/201410/e3e0600118ed27c822372fd21925a3c5.jpg",
+    "audiofile": "/201410/dda2ec75d9ed3a6565c1f1d87e1dd79c.mp3",
+    "duration": 227,
+    "albumTitle": "Audio-Visions",
+    "year": "1980"
+  },
+  {
+    "id": 73486,
+    "titleExecutorFull": "Tom Petty & The Heartbreakers",
+    "titleTrack": "I Won't Back Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/9/1/3/4/d791347355b91fb4ae6dec779beab46e.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 690935,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Have You Ever Seen The Rain",
+    "coverOriginal": "/201808/32/5f73fd5fe5913645eb8ef5dbec436f62.jpeg",
+    "audiofile": "/201808/32/55191daf3c1cdd50e32f4ca3c550ad99.mp3",
+    "duration": 155,
+    "albumTitle": "Have You Ever Seen The Rain / Hey Tonight",
+    "year": "1971"
+  },
+  {
+    "id": 8483,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "Take It To The Limit",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/f/e/0/2/7dfe02993761db4f0bd5a515b2e4335f.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 2488,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "In the End",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/2/e/c/c/1a2eccef692c8808cf4af30268b0465f.png",
+    "audiofile": "",
+    "duration": 408
+  },
+  {
+    "id": 42399,
+    "titleExecutorFull": "James Gang",
+    "titleTrack": "Walk Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/5/c/d/4/6f5cd428d30e3f3237aba6907786954a.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 45664,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "My Eyes Have Seen You",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/4/6/3/7/e44637c27f8a02ae2c7639d689bc05fc.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 14389,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "Call Me the Breeze",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/2/3/9/7/822397aee2fee7c0cf1a0ed7e5f4b988.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 81180,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Paperback Writer",
+    "coverOriginal": "/201711/47/90099d57bc659cd119d4c1b813ab0b56.jpg",
+    "audiofile": "/201711/48/365f235da58b98482df5c2d69df35c4f.mp3",
+    "duration": 135,
+    "albumTitle": "Live In Japan",
+    "year": "1966"
+  },
+  {
+    "id": 46879,
+    "titleExecutorFull": "AMERICA",
+    "titleTrack": "Sister Golden Hair",
+    "coverOriginal": "/201409/cf80911ac172e9c4864afe9041956c87.jpg",
+    "audiofile": "/201409/f65a1b1f0b40539066978e6588d6b183.mp3",
+    "duration": 193,
+    "albumTitle": "Hearts ",
+    "year": "1975"
+  },
+  {
+    "id": 55774,
+    "titleExecutorFull": "Joe Cocker",
+    "titleTrack": "The Letter",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/6/8/3/3/8/3683387c5e7b2ced9e9134445324197d.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 25156,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "In The City",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/4/d/f/4/894df46bf91121cbf0ed196c63a64c27.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 52989,
+    "titleExecutorFull": "Crosby, Stills & Nash",
+    "titleTrack": "Wooden Ships",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/5/0/b/d/8050bd710856e9c279a6a7f376cc5159.jpg",
+    "audiofile": "",
+    "duration": 330
+  },
+  {
+    "id": 3909,
+    "titleExecutorFull": "Ted Nugent",
+    "titleTrack": "Cat Scratch Fever",
+    "coverOriginal": "/202104/17/c5d36722806d06b107216cc938265e12.jpeg",
+    "audiofile": "/202104/17/919d6ab45e3d5e4e0e301a4d75593371.mp3",
+    "duration": 216,
+    "albumTitle": "Discover Ted Nugent",
+    "year": "2007"
+  },
+  {
+    "id": 19412,
+    "titleExecutorFull": "Crosby, Stills & Nash",
+    "titleTrack": "Dear Mr. Fantasy",
+    "coverOriginal": "/202106/22/8d678279b7daaaf31707248bafacdfdd.jpeg",
+    "audiofile": "/202106/22/57cfb3255a8b970ecac4bde74396986b.mp3",
+    "duration": 410,
+    "albumTitle": "Crosby, Stills & Nash [Box Set] Cd4",
+    "year": "1991"
+  },
+  {
+    "id": 6245,
+    "titleExecutorFull": "Cream",
+    "titleTrack": "Badge",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/b/4/4/a/b8b44aab5f57bd0893df20a3d94c854c.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 55743,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "New World Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/d/f/b/b/fadfbb6603e98faa0ce4d29c5ef53b76.png",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 10675,
+    "titleExecutorFull": "Def Leppard",
+    "titleTrack": "Foolin'",
+    "coverOriginal": "/201803/12/e3aa076a73b2d95b1f16fbd0ece0a359.jpeg",
+    "audiofile": "/201803/12/35db36234e6ed27cc87fe4fa6a40e5b8.mp3",
+    "duration": 267,
+    "albumTitle": "Best Of Def Leppard (CD2)",
+    "year": "2004"
+  },
+  {
+    "id": 981130,
+    "titleExecutorFull": "Gaby Dershin",
+    "titleTrack": "Heat aka Heat of the Moment",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/5/1/3/e/7e513e58a91a1e9d52e943de3cd26719.jpg",
+    "audiofile": "",
+    "duration": 353
+  },
+  {
+    "id": 58741,
+    "titleExecutorFull": "Foreigner",
+    "titleTrack": "Starrider",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/a/5/b/8/34a5b8d42ab53a6a21d1a46c43264e26.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 39800,
+    "titleExecutorFull": "Heart",
+    "titleTrack": "Magic Man",
+    "coverOriginal": "/202104/17/f273b332b778235089aaddf3df39aebb.jpeg",
+    "audiofile": "/202104/17/cc454a5ffa26e29395151cb30da61fbc.mp3",
+    "duration": 326,
+    "albumTitle": "Dreamboat Annie",
+    "year": "1976"
+  },
+  {
+    "id": 39091,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Rock And Roll (Live)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/c/5/5/2/afc552814b5929df5d9048feef80545c.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 79727,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Our Lady",
+    "coverOriginal": "/201702/06/066816a92a416e82cd622e3878a50f28.jpg",
+    "audiofile": "/201702/06/29933a6f8d687a322a2d47c8f62f6f1c.mp3",
+    "duration": 292,
+    "albumTitle": "Who Do We Think We Are!",
+    "year": "1973"
+  },
+  {
+    "id": 33417,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Legs",
+    "coverOriginal": "/201803/12/9373ae63d69792699f6e8b673fdace58.jpeg",
+    "audiofile": "/201905/21/b725b18f0808e02f649fc10c0631858b.mp3",
+    "duration": 319,
+    "albumTitle": "Live From Texas",
+    "year": "2008"
+  },
+  {
+    "id": 19640,
+    "titleExecutorFull": "America",
+    "titleTrack": "Sandman",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/f/b/8/0/3bfb801e9d7284dc2ec58d02d8b2a57f.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 8582,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "Witchy Woman",
+    "coverOriginal": "/201307/54ec8c607d2f22680f6d9d497048d7ae.png",
+    "audiofile": "/201904/15/992f2c7281c6373920da8bfd8942ba13.mp3",
+    "duration": 251,
+    "albumTitle": "Eagles",
+    "year": "1972"
+  },
+  {
+    "id": 128071,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Highway Chile",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/d/1/b/7/84d1b7099f8648ce97f0b8a42b7448f5.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 60886,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "A Hard Day's Night",
+    "coverOriginal": "/201709/39/d0e1fdb0040ba3b3db8eab3354565b72.jpg",
+    "audiofile": "/201711/48/e3fe4fbf6fab30665307f71b64b34e4d.mp3",
+    "duration": 149,
+    "albumTitle": "Anthology 1",
+    "year": "1995"
+  },
+  {
+    "id": 72637,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "Limelight",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/c/f/6/0/fbcf602c1da21c19bab743fc8650296c.png",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 64324,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "Friends Will Be Friends Will Be Friends...",
+    "coverOriginal": "/201808/32/7b6c8b44b056fd92e9898804b8094174.jpeg",
+    "audiofile": "/201808/32/84f7f379a4368e6800618cd21d60e97b.mp3",
+    "duration": 238,
+    "albumTitle": "Friends Will Be Friends",
+    "year": "1986"
+  },
+  {
+    "id": 78766,
+    "titleExecutorFull": "Stevie Ray Vaughan",
+    "titleTrack": "Pride and joy",
+    "coverOriginal": "/201806/26/2a6822a2383fa6fcfefba010d1baf0a3.jpeg",
+    "audiofile": "/201806/26/f79fdfb8ffdd321ce95d82594273fbd8.mp3",
+    "duration": 216,
+    "albumTitle": "The Essential Stevie Ray Vaughan & Double Trouble",
+    "year": "1991"
+  },
+  {
+    "id": 13545,
+    "titleExecutorFull": "Otis Rush",
+    "titleTrack": "Working Man",
+    "coverOriginal": "/201806/26/85263c451c767f19b7697d850eda23f5.jpeg",
+    "audiofile": "/201806/26/a906c61295ee8eedaa41376549d17f3f.mp3",
+    "duration": 142,
+    "albumTitle": "Mourning In The Morning",
+    "year": "1990"
+  },
+  {
+    "id": 73461,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "Rock & Roll Band",
+    "coverOriginal": "/201808/33/8dc6cd4e7a06b1730016d210426c2f39.jpeg",
+    "audiofile": "/201808/33/828908092cae05b4194e851e26cd0185.mp3",
+    "duration": 178,
+    "albumTitle": "Boston",
+    "year": "1976"
+  },
+  {
+    "id": 73762,
+    "titleExecutorFull": "Paul Simon",
+    "titleTrack": "The Sound Of Silence",
+    "coverOriginal": "/202504/17/b31a51eb963b3b3b721584b189c231cb.png",
+    "audiofile": "/202004/15/ae0febdfaac8fb5f7afb0197f9ba827c.mp3",
+    "duration": 181,
+    "albumTitle": "The Paul Simon Songbook",
+    "year": "1965"
+  },
+  {
+    "id": 3033,
+    "titleExecutorFull": "The Doobie Brothers",
+    "titleTrack": "Black Water",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/7/6/d/e/2576de9fe5bbdfcc9223f491ec268fcd.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 44337,
+    "titleExecutorFull": "Neil Young",
+    "titleTrack": "Old Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/b/c/6/8/28bc68f5d0256a33d27e0f0fcac86d17.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 8870,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "Heartache Tonight",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/0/e/c/c/120eccdabd10b236fce0b2ce4d8540b3.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 82781,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Fingers To The Bone",
+    "coverOriginal": "/201702/06/7064ece22c81968f1f461e06c59e04a2.jpg",
+    "audiofile": "/201702/06/a5601aacffbeb4f5ee005e0d0c467f01.mp3",
+    "duration": 279,
+    "albumTitle": "Abandon",
+    "year": "1998"
+  },
+  {
+    "id": 82873,
+    "titleExecutorFull": "The Allman Brothers Band",
+    "titleTrack": "Trouble No More",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/f/b/2/b/54fb2b245b26c496c2cbad7f2e7ddcd6.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 56272,
+    "titleExecutorFull": "Paul McCartney & Wings",
+    "titleTrack": "Jet",
+    "coverOriginal": "/201711/48/09d546b5e5f1e17d3a5e3cd997687fb1.jpg",
+    "audiofile": "/201711/48/698bafe35b6f49241820029429b06e26.mp3",
+    "duration": 245,
+    "albumTitle": "Band On The Run",
+    "year": "1973"
+  },
+  {
+    "id": 596072,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "You Ain't Got A Hold On Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/1/7/f/b/b217fb0e2560594b63e18feef7f154ca.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 21119,
+    "titleExecutorFull": "Emerson, Lake and Palmer",
+    "titleTrack": "Lucky Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/7/3/e/3/1/e73e315dfca948929f96001d82239525.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 91309,
+    "titleExecutorFull": "Replicants",
+    "titleTrack": "Just What I Needed",
+    "coverOriginal": "/201903/11/291fddb4575fb90a9c151d036981cd30.jpeg",
+    "audiofile": "/201903/11/4b2ea68b8eb15e018575b1f5d79a56a1.mp3",
+    "duration": 220,
+    "albumTitle": "Replicants",
+    "year": "1995"
+  },
+  {
+    "id": 103237,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Black Mountain Side",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/b/4/1/5/eab4157a576ec54504b6be817f62dd36.jpg",
+    "audiofile": "",
+    "duration": 132
+  },
+  {
+    "id": 83828,
+    "titleExecutorFull": "Rod Stewart",
+    "titleTrack": "Sweet Little Rock 'n Roller",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/2/5/e/7/e225e773919091c3cb79271c4d274241.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 12060,
+    "titleExecutorFull": "Tom Petty & The Heartbreakers",
+    "titleTrack": "Runnin' Down A Dream",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/9/1/3/4/d791347355b91fb4ae6dec779beab46e.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 46239,
+    "titleExecutorFull": "Jethro Tull",
+    "titleTrack": "Living In The Past",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/4/4/3/5/0f443598636eed8821128ffa5edd7187.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 13925,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Gimme All Your Lovin'",
+    "coverOriginal": "/201406/c3f3dc31316836d6273baaeaad4ce340.jpg",
+    "audiofile": "/201406/c853e410f1fd4e61aceb58762d839044.mp3",
+    "duration": 236,
+    "albumTitle": "Eliminator",
+    "year": "1983"
+  },
+  {
+    "id": 21728,
+    "titleExecutorFull": "Peter Frampton",
+    "titleTrack": "Do You Feel Like We Do",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/6/8/e/f/4568ef78aeee03dd0bef8a73b772140a.jpg",
+    "audiofile": "",
+    "duration": 858
+  },
+  {
+    "id": 25773,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Ships Of Fools",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/b/6/f/7/e6b6f7de469b4c4d42481cf0b35c6290.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 71146,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Love Conquers All",
+    "coverOriginal": "/201702/06/8a5c197c1367058f065059d4f82a1bac.jpg",
+    "audiofile": "/201702/06/9a75383a34c101d8fa12b8ffae4a8dc1.mp3",
+    "duration": 221,
+    "albumTitle": "Slaves And Masters",
+    "year": "1990"
+  },
+  {
+    "id": 66993,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Remember",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/f/8/6/8/a/3f868a657e21fbf7d4308f16a2a9a614.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 7791,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Honky Tonk Woman",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/6/7/1/3/5c67134975468d2b87327914da2cc6fe.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 11467,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Squeeze Box",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/f/3/0/c/54f30c3237d597dcbda36dc98db59a82.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 32235,
+    "titleExecutorFull": "Eddie Money",
+    "titleTrack": "Two Tickets to Paradise",
+    "coverOriginal": "/202004/16/6e2ab9bffcfa30d850be5d0d6516deb8.jpeg",
+    "audiofile": "/202004/16/3bd420e9d1a2c6c60e884c800654ff8a.mp3",
+    "duration": 235,
+    "albumTitle": "Eddie Money",
+    "year": "1986"
+  },
+  {
+    "id": 691348,
+    "titleExecutorFull": "The Man Whom",
+    "titleTrack": "I'm The Face",
+    "coverOriginal": "/201806/26/109f0339c2d30ff799b6df4f28335cf9.png",
+    "audiofile": "/201806/26/ffc6327db011b0ca5d3f041b1f665e37.mp3",
+    "duration": 202,
+    "albumTitle": "The Greatest Event",
+    "year": "2011"
+  },
+  {
+    "id": 97726,
+    "titleExecutorFull": "Grand Funk Railroad",
+    "titleTrack": "Bad Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/5/2/4/d/e5524d7b735488819b52efa9955cf76e.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 31216,
+    "titleExecutorFull": "Tom Petty",
+    "titleTrack": "Feel A Whole Lot Better",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/e/3/c/c/d3e3cc579b7239a76510768bc5bc61a9.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 25706,
+    "titleExecutorFull": "Little River Band",
+    "titleTrack": "Lonesome Loser",
+    "coverOriginal": "/202005/22/ba485a7f532933a35442575ddcdb6045.jpeg",
+    "audiofile": "/202005/22/422dd44cb9eabf34b646937227db78fa.mp3",
+    "duration": 228,
+    "albumTitle": "First Under The Wire (2010 Remaster)",
+    "year": "2010"
+  },
+  {
+    "id": 34459,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Over the Hills and Far Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/3/5/3/4/bd35345c016168dc480fe91600233578.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 1794,
+    "titleExecutorFull": "The Yardbirds",
+    "titleTrack": "Heart Full Of Soul",
+    "coverOriginal": "/201901/03/0df0356906196139a5280287162e5e4c.jpeg",
+    "audiofile": "/201901/03/91df2549a22f34d81499c8db02aa9972.mp3",
+    "duration": 145,
+    "albumTitle": "Rock 'N' Roll Hall Of Fame - Volume VIII",
+    "year": "1988"
+  },
+  {
+    "id": 57321,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "(I Can't Get No) Satisfaction",
+    "coverOriginal": "/201702/06/9233abd4f495a9761b6af21905335255.jpg",
+    "audiofile": "/201702/06/abff5ccb2219e4d93ced1e235c203b7b.mp3",
+    "duration": 366,
+    "albumTitle": "Flashpoint",
+    "year": "1991"
+  },
+  {
+    "id": 19331,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Space Truckin'",
+    "coverOriginal": "/201702/06/a4be9ca9b932e0b8e81516c6ffe8f264.jpg",
+    "audiofile": "/201702/06/27d0bd8fbf69e8782e5e411785ce1d14.mp3",
+    "duration": 268,
+    "albumTitle": "Machine Head",
+    "year": "1972"
+  },
+  {
+    "id": 39421,
+    "titleExecutorFull": "David Bowie",
+    "titleTrack": "Suffragette City",
+    "coverOriginal": "/201406/127c74c74f39bc306a906331434cc7f7.jpg",
+    "audiofile": "/201406/59d7662bab076d45ac08fca92c1bd0e0.mp3",
+    "duration": 202,
+    "albumTitle": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars. CD1.",
+    "year": "1972"
+  },
+  {
+    "id": 1100,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Tumblin' Dice",
+    "coverOriginal": "/201702/06/9d78e06c2fb10801a9fc6476865bfec4.jpg",
+    "audiofile": "/201702/06/a10824e1cf84faabb1da6b59f17fed4a.mp3",
+    "duration": 219,
+    "albumTitle": "Exile On Main St.",
+    "year": "1972"
+  },
+  {
+    "id": 27540,
+    "titleExecutorFull": "The Moody Blues",
+    "titleTrack": "The Night: Nights In White Satin",
+    "coverOriginal": "/201804/15/d9036138f2a1447313d04b4dd23d2014.jpeg",
+    "audiofile": "/201804/15/55b7aeef8e804f67d15cbd7c5814ca9d.mp3",
+    "duration": 262,
+    "albumTitle": "The Great Moody Blues",
+    "year": "1970"
+  },
+  {
+    "id": 36893,
+    "titleExecutorFull": "Brownsville Station",
+    "titleTrack": "Wanted (Dead Or Alive)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/9/2/e/a/e492eae2e8d1c264f6e174e422a82bbb.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 21653,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "My Wife",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/b/1/5/f/7ab15f7beabee9bab1aa5bce360f01bd.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 48573,
+    "titleExecutorFull": "Golden Earring",
+    "titleTrack": "Radar Love",
+    "coverOriginal": "/202104/17/232c6fd031ea2b5c081c8a539e84df61.jpeg",
+    "audiofile": "/202104/17/d61ebc24fe69560cded40df82ca36b6d.mp3",
+    "duration": 380,
+    "albumTitle": "Лучшие хиты: Progressive Rock",
+    "year": "2020"
+  },
+  {
+    "id": 128539,
+    "titleExecutorFull": "David Bowie",
+    "titleTrack": "Rebel Rebel",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/e/8/f/8/47e8f8a2426f3437b807b5a696c15144.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 690917,
+    "titleExecutorFull": "Bruce Springsteen",
+    "titleTrack": "Dancing In The Dark",
+    "coverOriginal": "/201401/1bb4c6ee5669e4deeb95969480b33a2f.png",
+    "audiofile": "/201401/7af76c04dd22717ea622b034f399f2f7.mp3",
+    "duration": 234,
+    "albumTitle": "Born in the USA",
+    "year": "1984"
+  },
+  {
+    "id": 74355,
+    "titleExecutorFull": "Brian May",
+    "titleTrack": "Since You've Been Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/4/4/5/7/0a4457fff647639dca5c02583c5b6b10.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 71080,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "Keep Yourself Alive",
+    "coverOriginal": "/201608/648218439a3a2806d250657bb1d2712c.jpeg",
+    "audiofile": "/201608/4c394707604758adf31b0516b855535d.mp3",
+    "duration": 223,
+    "albumTitle": "Queen (Deluxe Edition)",
+    "year": "1973"
+  },
+  {
+    "id": 53885,
+    "titleExecutorFull": "The Allman Brothers Band",
+    "titleTrack": "Ramblin' Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/4/a/a/0/144aa018e32ee14f4d21742df48d43dd.jpg",
+    "audiofile": "",
+    "duration": 290
+  },
+  {
+    "id": 7390,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Money",
+    "coverOriginal": "/201702/06/5fa1d607e40ee63fcf0e02a414f69b40.jpeg",
+    "audiofile": "/201702/06/f35aca2c9936e5d125bbef804f5b862d.mp3",
+    "duration": 383,
+    "albumTitle": "The Dark Side Of The Moon",
+    "year": "1973"
+  },
+  {
+    "id": 114874,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "Life In The Fast Lane",
+    "coverOriginal": "/201904/15/845e07568b8d9fbc719d5bcc42cc48a1.jpeg",
+    "audiofile": "/201904/15/9894aa64e39048fa0263d098452cc4f2.mp3",
+    "duration": 281,
+    "albumTitle": "The Best Of Eagles",
+    "year": "1985"
+  },
+  {
+    "id": 297,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "Foreplay, Long Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/e/9/6/6/eee966237b4ab12b6ef03c59169440e1.jpg",
+    "audiofile": "",
+    "duration": 467
+  },
+  {
+    "id": 36292,
+    "titleExecutorFull": "Van Halen",
+    "titleTrack": "Oh Pretty Woman",
+    "coverOriginal": "/201608/f164caf34a37836e69a143375df892a3.jpg",
+    "audiofile": "/201608/b953fcd962e481acad4f502910eb08e2.mp3",
+    "duration": 172,
+    "albumTitle": "Diver Down",
+    "year": "1982"
+  },
+  {
+    "id": 10195,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "A Farewell to Kings",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/0/4/a/9/8904a999f6a419cf853cc516c05d400d.jpg",
+    "audiofile": "",
+    "duration": 355
+  },
+  {
+    "id": 36935,
+    "titleExecutorFull": "Ozzy Osbourne",
+    "titleTrack": "Sunshine Of Your Love",
+    "coverOriginal": "/201405/1361bc3e977624c29449bebea917558c.jpg",
+    "audiofile": "/201905/20/72f81359a689f7541f3d8457b916a513.mp3",
+    "duration": 309,
+    "albumTitle": "Under Cover",
+    "year": "2005"
+  },
+  {
+    "id": 92092,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Born on the Bayou",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/e/3/c/6/4ee3c675018d8458a84c5c9394f81c2a.jpg",
+    "audiofile": "",
+    "duration": 311
+  },
+  {
+    "id": 37582,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "The Spanish Archer",
+    "coverOriginal": "/201702/06/294d3a05aaf09a07f4b3f6986695b103.jpg",
+    "audiofile": "/201702/06/aed9d3e86d08c5d31a03fdc070c25ad9.mp3",
+    "duration": 291,
+    "albumTitle": "The House Of Blue Light",
+    "year": "1987"
+  },
+  {
+    "id": 691297,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Roadhouse Blues",
+    "coverOriginal": "/201411/89d3c89d79eda24f9b8cf4d22520ea97.jpg",
+    "audiofile": "/201411/738673f356f4b04e175a3ba9e11263f5.mp3",
+    "duration": 241,
+    "albumTitle": "Morrison Hotel",
+    "year": "1970"
+  },
+  {
+    "id": 59102,
+    "titleExecutorFull": "Doors",
+    "titleTrack": "Hello, I Love You",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/6/8/3/0/a/56830a4cdacaec71dab84345b81c3fb9.jpg",
+    "audiofile": "",
+    "duration": 131
+  },
+  {
+    "id": 62678,
+    "titleExecutorFull": "Galantis x David Guetta x Little Mix",
+    "titleTrack": "Anthem",
+    "coverOriginal": "/202109/39/d901b79c1c96acffad28553585678598.jpeg",
+    "audiofile": "/202109/39/b01a87cb5056b31630a5d2192d858726.mp3",
+    "duration": 123
+  },
+  {
+    "id": 31790,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Fool in the Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/f/e/e/2/28fee226233dafcda71c7f2a40e399f2.jpg",
+    "audiofile": "",
+    "duration": 372
+  },
+  {
+    "id": 11925,
+    "titleExecutorFull": "Tom Petty & The Heartbreakers",
+    "titleTrack": "Refugee",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/4/c/5/8/7/d4c58706d6e9cf853557a07f16c56c3b.png",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 14261,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Ticket To Ride",
+    "coverOriginal": "/201711/47/3a2071c43ef944511b0fd44a97629ae9.jpg",
+    "audiofile": "/201711/48/239a5fda35d0fb0c9c1dd1c5f1c63a43.mp3",
+    "duration": 165,
+    "albumTitle": "Live From Shea Stadium",
+    "year": "1965"
+  },
+  {
+    "id": 652268,
+    "titleExecutorFull": "Santana",
+    "titleTrack": "Evil Ways",
+    "coverOriginal": "/201608/276d605a11282fdd5760e44b45839849.jpg",
+    "audiofile": "/201608/cd8663c9905ac64277affdcd2919deb8.mp3",
+    "duration": 232,
+    "albumTitle": "Santana (2004. Legacy Edition) - Disc 1 of 2",
+    "year": "1969"
+  },
+  {
+    "id": 22026,
+    "titleExecutorFull": "Neil Young",
+    "titleTrack": "Heart Of Gold",
+    "coverOriginal": "/201612/51/36afbb16e50ca4b8c1cabc2f9b8f2416.jpeg",
+    "audiofile": "/201612/51/6c06780195903c98f5023f536282bbf2.mp3",
+    "duration": 181,
+    "albumTitle": "Harvest",
+    "year": "1972"
+  },
+  {
+    "id": 690962,
+    "titleExecutorFull": "Doobie Brothers",
+    "titleTrack": "Rockin' Down The Highway",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/5/2/7/1/bf5271662bab4d151f4b0369d2870e6d.jpg",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 64688,
+    "titleExecutorFull": "Kansas",
+    "titleTrack": "Play the Game Tonight",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/8/2/4/e/f0824effd3536a46582070ce0925b9a4.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 24644,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Hush",
+    "coverOriginal": "/201702/06/a0e3afbba7a608e15fb16fcff9604520.jpg",
+    "audiofile": "/201702/06/e766082e995b4f424825e1d51b61c370.mp3",
+    "duration": 257,
+    "albumTitle": "Shades Of Deep Purple",
+    "year": "1968"
+  },
+  {
+    "id": 1884,
+    "titleExecutorFull": "Paul McCartney",
+    "titleTrack": "Maybe I'm Amazed",
+    "coverOriginal": "/201411/1fbc5e29751404921d8a8a7f5d667c10.jpg",
+    "audiofile": "/201411/b63513166c7a1484da5b1a191c834b91.mp3",
+    "duration": 219,
+    "albumTitle": "McCartney",
+    "year": "1970"
+  },
+  {
+    "id": 42877,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Demon's Eye",
+    "coverOriginal": "/201702/06/9b500a43f1f91301a280a364c28674f0.jpg",
+    "audiofile": "/201702/06/a817f5829db3993d8e4baff8ffcba9e0.mp3",
+    "duration": 309,
+    "albumTitle": "Fireball",
+    "year": "1971"
+  },
+  {
+    "id": 26754,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Comfortably Numb",
+    "coverOriginal": "/201702/06/2ccd1dbfbabbe0728614f6b2feb0ecc0.jpeg",
+    "audiofile": "/201702/06/0e45f0bcaa60bf3bf7140b00006468d7.mp3",
+    "duration": 376,
+    "albumTitle": "The Wall",
+    "year": "1979"
+  },
+  {
+    "id": 73843,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Behind Blue Eyes",
+    "coverOriginal": "/201406/76357e28a49ab4091b4bec1582503381.jpg",
+    "audiofile": "/201406/5eb34945c7ef587d5b02b90de8927e51.mp3",
+    "duration": 217,
+    "albumTitle": "Who's Next",
+    "year": "1971"
+  },
+  {
+    "id": 11839,
+    "titleExecutorFull": "Larry Trider",
+    "titleTrack": "Teach Your Children",
+    "coverOriginal": "/202011/47/cfff5c2aa94f076bed3ec2eaf16efaa9.jpeg",
+    "audiofile": "/202011/47/107cc6e70ab99a94fd349426e45d547a.mp3",
+    "duration": 170,
+    "albumTitle": "Country Soul Man",
+    "year": "1974"
+  },
+  {
+    "id": 26070,
+    "titleExecutorFull": "Don McLean",
+    "titleTrack": "American Pie",
+    "coverOriginal": "/201804/15/358793c2bb045823ed1603a330977ea0.jpeg",
+    "audiofile": "/201804/15/7bb1f4ffdd97f35763bb0d02a87081d2.mp3",
+    "duration": 243,
+    "albumTitle": "American Pie",
+    "year": "1971"
+  },
+  {
+    "id": 101015,
+    "titleExecutorFull": "The Doobie Brothers",
+    "titleTrack": "Long Train Runnin'",
+    "coverOriginal": "/201804/15/7d168f0f5875e87693467a27df096b28.jpeg",
+    "audiofile": "/201804/15/ed0c68722c58aca3fdd690f7b3824243.mp3",
+    "duration": 203,
+    "albumTitle": "Long Train Runnin'",
+    "year": "1973"
+  },
+  {
+    "id": 72008,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "The Kids Are Alright",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/7/c/0/1/a/37c01a55339ac372f35469304385af65.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 29492,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Tea for One",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/b/c/1/3/5/9bc1359b15ba2787ef14c3f3245290b7.jpg",
+    "audiofile": "",
+    "duration": 566
+  },
+  {
+    "id": 35524,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Here Comes The Sun",
+    "coverOriginal": "/201709/39/e349f780da254f1e305487cbdf9172d8.jpg",
+    "audiofile": "/201506/5dc7e1448de00ec77292ed386d49311a.mp3",
+    "duration": 181,
+    "albumTitle": "Abbey Road",
+    "year": "1969"
+  },
+  {
+    "id": 62113,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Jumpin' Jack Flash",
+    "coverOriginal": "/201702/06/9233abd4f495a9761b6af21905335255.jpg",
+    "audiofile": "/201702/06/8864b5d04b050e1553da791fe1d80a5a.mp3",
+    "duration": 299,
+    "albumTitle": "Flashpoint",
+    "year": "1991"
+  },
+  {
+    "id": 53795,
+    "titleExecutorFull": "Jackson Browne",
+    "titleTrack": "Running on Empty",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/4/6/f/2/7e46f274f4c963814d8e74b7eb2bf69e.jpg",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 76142,
+    "titleExecutorFull": "Asia",
+    "titleTrack": "Only Time Will Tell",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/e/3/1/e/0/8e31e0da4b9283779c1a847884237c9b.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 34787,
+    "titleExecutorFull": "Toto",
+    "titleTrack": "Hold The Line",
+    "coverOriginal": "/201608/512f8d3346c2d486173134f9a7b7a63f.jpeg",
+    "audiofile": "/201608/e8740c128a1194dd556a42e523b7ced5.mp3",
+    "duration": 233,
+    "albumTitle": "Toto",
+    "year": "1978"
+  },
+  {
+    "id": 23893,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Run Through The Jungle",
+    "coverOriginal": "/201608/8dba971219a88b29cf928fa36df82a64.jpg",
+    "audiofile": "/201608/e163749833523aa03c611a46c5c30ddc.mp3",
+    "duration": 178,
+    "albumTitle": "Cosmo's Factory",
+    "year": "1970"
+  },
+  {
+    "id": 14321,
+    "titleExecutorFull": "Chicago",
+    "titleTrack": "25 or 6 to 4",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/3/3/b/c/a433bcf8c6ad53e42aff357ed97b5b69.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 31640,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "My Generation",
+    "coverOriginal": "/201905/21/ab2b25e2927faa6b9dd8b3f9deb856dd.jpeg",
+    "audiofile": "/201905/21/aefb4425ab96726b10cbec2ec57cec79.mp3",
+    "duration": 424,
+    "albumTitle": "Live In Boston",
+    "year": "2004"
+  },
+  {
+    "id": 29890,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Join Together",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/8/e/b/0/708eb0bb002b921fcd992b75b5cfe845.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 23205,
+    "titleExecutorFull": "Jethro Tull",
+    "titleTrack": "Locomotive Breath",
+    "coverOriginal": "/201907/30/4cb062cf899314f007e18b431b90fa34.jpeg",
+    "audiofile": "/201907/30/2b6e99cae260688d7df57260ac6d867d.mp3",
+    "duration": 259,
+    "albumTitle": "OST Fargo"
+  },
+  {
+    "id": 10838,
+    "titleExecutorFull": "Steely Dan",
+    "titleTrack": "Rikki Don't Lose That Number",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/5/d/d/b/bf5ddbb68d0540e53abb2946c3c73b2c.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 76598,
+    "titleExecutorFull": "Focus",
+    "titleTrack": "Hocus Pocus",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/1/3/b/d/6b13bdd14b7660f88d32ed6045469d2c.jpg",
+    "audiofile": "",
+    "duration": 402
+  },
+  {
+    "id": 46080,
+    "titleExecutorFull": "Jefferson Airplane",
+    "titleTrack": "Somebody to Love",
+    "coverOriginal": "/201806/26/fbb41fbce89536ca7c3fa68e51b9c6cf.jpeg",
+    "audiofile": "/201806/26/9db5f94663d8f951433f5f574a3bc284.mp3",
+    "duration": 265,
+    "albumTitle": "Somebody To Love",
+    "year": "2017"
+  },
+  {
+    "id": 35565,
+    "titleExecutorFull": "Elton John",
+    "titleTrack": "All The Young Girls Love Alice",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/9/5/8/e/f2958e67528e31ad99b3b8e4a970fe08.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 48220,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Green River",
+    "coverOriginal": "/201803/12/d88696a5a6bc1c5aafa7acfab555854c.jpeg",
+    "audiofile": "/201803/12/7b1a357f696b67287202b64d61dd9818.mp3",
+    "duration": 157,
+    "albumTitle": "Green River",
+    "year": "1969"
+  },
+  {
+    "id": 780,
+    "titleExecutorFull": "Electric Light Orchestra",
+    "titleTrack": "Turn To Stone",
+    "coverOriginal": "/201312/66dc5513e0c5eff4911a9d2fef4ccf56.png",
+    "audiofile": "/201312/60d4ef4921fdc6ab1942ccd7409df2dc.mp3",
+    "duration": 220,
+    "albumTitle": "Out Of The Blue",
+    "year": "1977"
+  },
+  {
+    "id": 64627,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Immigrant Song (Live)",
+    "coverOriginal": "/201905/21/ddfd428ddf67e841335138dd17f76fcc.jpeg",
+    "audiofile": "/201905/21/ba13c0b6c1464ae6480704699c8901cf.mp3",
+    "duration": 200,
+    "albumTitle": "BBC Sessions",
+    "year": "1997"
+  },
+  {
+    "id": 691256,
+    "titleExecutorFull": "Stephen Stills",
+    "titleTrack": "Love The One You're With",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/6/2/a/4/d/462a4d6434b1ab2105687044732f4751.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 12885,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Bold As Love",
+    "coverOriginal": "/201806/26/e87816eee1f18cfb7ca7cf266153facb.jpeg",
+    "audiofile": "/201806/26/7e264b7f00b0eb5e0076dd6eeb71ec5c.mp3",
+    "duration": 245,
+    "albumTitle": "Experience Hendrix: The Best Of Jimi Hendrix",
+    "year": "1997"
+  },
+  {
+    "id": 52739,
+    "titleExecutorFull": "Elton John",
+    "titleTrack": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+    "coverOriginal": "/202004/16/087ec7b6550080073967076b94e2e878.jpeg",
+    "audiofile": "/202004/16/eb3edc60d1701790a3a22af29d80a5c1.mp3",
+    "duration": 274,
+    "albumTitle": "Honky Chateau",
+    "year": "2010"
+  },
+  {
+    "id": 33865,
+    "titleExecutorFull": "T.Rex",
+    "titleTrack": "Bang a Gong (Get It On)",
+    "coverOriginal": "/202104/17/517cfc0e8f76495f56eaae2fce9c2df3.jpeg",
+    "audiofile": "/202104/17/1f08120d788191012d87d0fbe6248562.mp3",
+    "duration": 261,
+    "albumTitle": "Britain Rocks!",
+    "year": "2020"
+  },
+  {
+    "id": 596042,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Gimme A Bullet",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/d/a/2/f/18da2f9791193f08ca27a67a0920c834.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 70729,
+    "titleExecutorFull": "AMERICA",
+    "titleTrack": "Horse With No Name",
+    "coverOriginal": "/201409/9cc24452687879c4ce4c5a32881d148c.jpg",
+    "audiofile": "/201409/ff06e08a56b1339e1226bb8cd54eb851.mp3",
+    "duration": 243,
+    "albumTitle": "America ",
+    "year": "1971"
+  },
+  {
+    "id": 9108,
+    "titleExecutorFull": "Chicago",
+    "titleTrack": "Saturday in the Park",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/e/9/9/5/6ce99525dd505b9eace24cfd60720726.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 60651,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "The Midnight Special",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/d/c/d/7/4edcd752c18fbfea8edddfe7c252ede7.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 44605,
+    "titleExecutorFull": "Tom Petty",
+    "titleTrack": "A Face In The Crowd",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/b/b/f/d/28bbfd95cd5675571d25762b02f925c8.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 26590,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Doo Doo Doo Doo Doo (Heartbreaker)",
+    "coverOriginal": "/201702/06/5c139a2bdf6d751b0653be0faec148d7.jpg",
+    "audiofile": "/201702/06/c56ce6e0b40bfe53a9fae917300d2da4.mp3",
+    "duration": 203,
+    "albumTitle": "Goats Head Soup",
+    "year": "1973"
+  },
+  {
+    "id": 18075,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Waiting For The Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/4/e/4/e/a94e4e7322b99881506459559065a50b.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 9375,
+    "titleExecutorFull": "REO Speedwagon",
+    "titleTrack": "Take It On The Run",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/1/5/e/b/7315eb44de462595ef0530da8205deef.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 25219,
+    "titleExecutorFull": "Badfinger",
+    "titleTrack": "Baby Blue",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/e/1/0/c/a3e10cd369618afac1434823aca12a61.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 79348,
+    "titleExecutorFull": "Yes",
+    "titleTrack": "I've Seen All Good People",
+    "coverOriginal": "/202005/22/1884dd9a4ee4e17363df6532325753ec.jpeg",
+    "audiofile": "/202005/22/693d874abfca048e1603cbf716451232.mp3",
+    "duration": 394,
+    "albumTitle": "The Yes Album (Deluxe Edition)",
+    "year": "2009"
+  },
+  {
+    "id": 580,
+    "titleExecutorFull": "Great White",
+    "titleTrack": "Gimme Some Lovin'",
+    "coverOriginal": "/201805/21/587aca803ae9a7f65f14ea2b4332b00a.jpeg",
+    "audiofile": "/201805/21/3cafba9d899ca7a8bf0dc7ca5a2c96b7.mp3",
+    "duration": 222,
+    "albumTitle": "Shot In The Dark",
+    "year": "1986"
+  },
+  {
+    "id": 44700,
+    "titleExecutorFull": "Nazareth",
+    "titleTrack": "Hair Of The Dog",
+    "coverOriginal": "/201409/3103ee4a43bf577468dd89a78f917e01.jpg",
+    "audiofile": "/201409/7186accd891c1c35f684dd391f585467.mp3",
+    "duration": 244,
+    "albumTitle": "Hair Of The Dog",
+    "year": "1975"
+  },
+  {
+    "id": 97445,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Brain Damage",
+    "coverOriginal": "/201702/06/5fa1d607e40ee63fcf0e02a414f69b40.jpeg",
+    "audiofile": "/201702/06/785bbf603d862a35ca50bc69cfd15e2d.mp3",
+    "duration": 230,
+    "albumTitle": "The Dark Side Of The Moon",
+    "year": "1973"
+  },
+  {
+    "id": 1752,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Norwegian Wood (This Bird Has Flown)",
+    "coverOriginal": "/201709/39/73bc8e30deb92d16bc8b2bccc710c2c8.jpg",
+    "audiofile": "/201506/01029eec6179bbda42f6a7ebda1b38ec.mp3",
+    "duration": 122,
+    "albumTitle": "Rubber Soul",
+    "year": "1965"
+  },
+  {
+    "id": 30500,
+    "titleExecutorFull": "Cat Stevens",
+    "titleTrack": "Wild World",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/0/4/f/f/1104ffc0e6cf90c72d17feb78b94f283.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 691270,
+    "titleExecutorFull": "Stevie Ray Vaughan",
+    "titleTrack": "Pride and joy",
+    "coverOriginal": "/201806/26/2a6822a2383fa6fcfefba010d1baf0a3.jpeg",
+    "audiofile": "/201806/26/f79fdfb8ffdd321ce95d82594273fbd8.mp3",
+    "duration": 216,
+    "albumTitle": "The Essential Stevie Ray Vaughan & Double Trouble",
+    "year": "1991"
+  },
+  {
+    "id": 66285,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Babe, I'm Gonna Leave You",
+    "coverOriginal": "/201405/80592de4386c8e23fcb8446843537b9d.jpg",
+    "audiofile": "/201405/6121cc3fc2ce5762a020d9964d32aad2.mp3",
+    "duration": 400,
+    "albumTitle": "Led Zeppelin",
+    "year": "1969"
+  },
+  {
+    "id": 690999,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Rhiannon",
+    "coverOriginal": "/202006/27/740cff7a0eb826fa689d509c407b1c99.jpeg",
+    "audiofile": "/202006/27/9d533b6e62f4000f1cfc59d09158286f.mp3",
+    "duration": 243,
+    "albumTitle": "Greatest Hits",
+    "year": "1988"
+  },
+  {
+    "id": 50254,
+    "titleExecutorFull": "Rod Stewart",
+    "titleTrack": "You Wear It Well",
+    "coverOriginal": "/201905/21/f9b76d885db9209361634c218756b2a2.jpeg",
+    "audiofile": "/201905/21/b429f339e79df1d7617009cc3cb5fb6a.mp3",
+    "duration": 284,
+    "albumTitle": "One Night Only! Rod Stewart Live At The Royal Albert",
+    "year": "2004"
+  },
+  {
+    "id": 4592,
+    "titleExecutorFull": "Dire Straits",
+    "titleTrack": "Money For Nothing",
+    "coverOriginal": "/201406/9fc335d787ed0df1717b002b11edd9c2.jpg",
+    "audiofile": "/201406/a4c4d8434458a2881a9a26f8b973c021.mp3",
+    "duration": 478,
+    "albumTitle": "Brothers In Arms",
+    "year": "1985"
+  },
+  {
+    "id": 596052,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Rising Power",
+    "coverOriginal": "/201404/96b9664b2ff1a61cf12b345735a30de9.png",
+    "audiofile": "/201808/33/6ed5adb04e9710bdeb6c48addcc2e380.mp3",
+    "duration": 221,
+    "albumTitle": "Flick of the Switch",
+    "year": "1983"
+  },
+  {
+    "id": 36069,
+    "titleExecutorFull": "Styx",
+    "titleTrack": "Blue Collar Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/b/b/9/4/e0bb941b00cc7db0a23e53c33ad502a6.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 690949,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Smoke On The Water",
+    "coverOriginal": "/201702/06/a4be9ca9b932e0b8e81516c6ffe8f264.jpg",
+    "audiofile": "/201702/06/eedad04741cf8898df1922eff83fc458.mp3",
+    "duration": 334,
+    "albumTitle": "Machine Head",
+    "year": "1972"
+  },
+  {
+    "id": 24983,
+    "titleExecutorFull": "The Kinks",
+    "titleTrack": "Lola",
+    "coverOriginal": "/201408/ec93201c7fc3c714566285de72dd2459.jpg",
+    "audiofile": "/201408/20a753888c332a3b1ab50a07cf2f7628.mp3",
+    "duration": 91,
+    "albumTitle": "Everybody's In Show-Biz",
+    "year": "1972"
+  },
+  {
+    "id": 129734,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "Tie Your Mother Down",
+    "coverOriginal": "/201608/ce9cada215c8dbd8e480b51ee74c613e.jpeg",
+    "audiofile": "/201608/c9fe13a8a891ba868513188f4190d4a9.mp3",
+    "duration": 284,
+    "albumTitle": "A Day At The Races (Deluxe Edition)",
+    "year": "1976"
+  },
+  {
+    "id": 427922,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "More Than A Feeling",
+    "coverOriginal": "/201804/15/94046c2412f3adddf67c69b2c937c62e.jpeg",
+    "audiofile": "/201804/15/37afb4c10bc19a76475b932c22e698d4.mp3",
+    "duration": 274,
+    "albumTitle": "More Than A Feeling",
+    "year": "1976"
+  },
+  {
+    "id": 38622,
+    "titleExecutorFull": "Van Halen",
+    "titleTrack": "Unchained",
+    "coverOriginal": "/201803/12/9d268d0070eacf3bf294b9419808e6b4.jpeg",
+    "audiofile": "/201803/12/36ae1598c792a16f79f1e07cf5854769.mp3",
+    "duration": 205,
+    "albumTitle": "Fair Warning",
+    "year": "1981"
+  },
+  {
+    "id": 38793,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Misty Mountain Hop",
+    "coverOriginal": "/201405/1f9b86085ef793405e0172ff95d6a6fe.jpg",
+    "audiofile": "/201405/07dd9ffe1ca14115aef607839c74b24c.mp3",
+    "duration": 275,
+    "albumTitle": "Led Zeppelin IV",
+    "year": "1971"
+  },
+  {
+    "id": 7215,
+    "titleExecutorFull": "The Doobie Brothers",
+    "titleTrack": "Listen to the Music",
+    "coverOriginal": "/202005/22/3ae6ba6bd2516e4249c60af53e87da89.jpeg",
+    "audiofile": "/202005/22/78070ec112bc7d78a7403af8c772c76b.mp3",
+    "duration": 219,
+    "albumTitle": "Toulouse Street",
+    "year": "1975"
+  },
+  {
+    "id": 24126,
+    "titleExecutorFull": "Grand Funk Railroad",
+    "titleTrack": "The Loco Motion",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/c/2/f/0/74c2f06fc7ddca9dd1665dc7ae6b14a4.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 78218,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "The Long And Winding Road",
+    "coverOriginal": "/201709/39/7278f15060cf7e61ca7d2e77022e81b0.jpg",
+    "audiofile": "/201506/8c0be128e05db0a70a3e8c5ce9f73cb2.mp3",
+    "duration": 216,
+    "albumTitle": "Let It Be",
+    "year": "1970"
+  },
+  {
+    "id": 9702,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Going Mobile",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/d/e/9/8/79de98683c7440642a893dd2094676ab.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 28657,
+    "titleExecutorFull": "Yes",
+    "titleTrack": "Roundabout",
+    "coverOriginal": "/202005/22/20451e00380824277f1ed9449bdeb913.jpeg",
+    "audiofile": "/202005/22/35e9370043b33bf45845cf3a17ebd5e8.mp3",
+    "duration": 505,
+    "albumTitle": "Fragile (Deluxe Edition)",
+    "year": "2010"
+  },
+  {
+    "id": 27089,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Lover Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/5/9/5/9/ca59598c82e8349a3337d4f8272ef00f.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 50021,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "A Pillow Of Winds",
+    "coverOriginal": "/201702/06/0d593d81b85b7aeb0ec3e4a3f81ff713.jpeg",
+    "audiofile": "/201702/06/59e19df497277cd022d3da99bd89985a.mp3",
+    "duration": 296,
+    "albumTitle": "Meddle",
+    "year": "1971"
+  },
+  {
+    "id": 57902,
+    "titleExecutorFull": "Replicants",
+    "titleTrack": "Dirty Work",
+    "coverOriginal": "/201903/11/291fddb4575fb90a9c151d036981cd30.jpeg",
+    "audiofile": "/201903/11/d875199afe1dc6afb5d69192df8423c6.mp3",
+    "duration": 289,
+    "albumTitle": "Replicants",
+    "year": "1995"
+  },
+  {
+    "id": 11973,
+    "titleExecutorFull": "Jefferson Airplane",
+    "titleTrack": "White Rabbit",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/0/e/8/1/a10e81c6495d87a69894ad717915e8d0.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 3126,
+    "titleExecutorFull": "John Lennon",
+    "titleTrack": "Instant Karma!",
+    "coverOriginal": "/201711/47/f081f4dbbb68486af1f79cb27500a7f3.jpg",
+    "audiofile": "/201711/47/10f07267ca1724e76509a97003ae53c7.mp3",
+    "duration": 197,
+    "albumTitle": "Live In New York City",
+    "year": "1986"
+  },
+  {
+    "id": 37204,
+    "titleExecutorFull": "The Steve Miller Band",
+    "titleTrack": "Jungle Love",
+    "coverOriginal": "/202104/17/d955a388efe1afe6f62ec005a01f4cb8.jpeg",
+    "audiofile": "/202104/17/7fd350eee08f805b7c4f7e766546721d.mp3",
+    "duration": 185,
+    "albumTitle": "Book Of Dreams",
+    "year": "1977"
+  },
+  {
+    "id": 71980,
+    "titleExecutorFull": "Eagles",
+    "titleTrack": "The Long Run",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/3/8/3/c/0/3383c0d5c7e83ff5e373613ae4ce478f.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 13151,
+    "titleExecutorFull": "Tom Petty",
+    "titleTrack": "Free Fallin'",
+    "coverOriginal": "/202004/16/2f617f96ab6c8446d7e780d21e9d2fa8.jpeg",
+    "audiofile": "/202004/16/ed89ae3952782c4da312c04f0cad7799.mp3",
+    "duration": 247,
+    "albumTitle": "Full Moon Fever",
+    "year": "2008"
+  },
+  {
+    "id": 691249,
+    "titleExecutorFull": "Steely Dan",
+    "titleTrack": "Do It Again",
+    "coverOriginal": "/202004/16/b4de1b45aa7c34344ccffb613aed11b2.jpeg",
+    "audiofile": "/202005/22/c302a0c28c9491e548f6f2bd28449761.mp3",
+    "duration": 351,
+    "albumTitle": "A Decade Of Steely Dan",
+    "year": "1991"
+  },
+  {
+    "id": 83038,
+    "titleExecutorFull": "Ten Years After",
+    "titleTrack": "I'd Love To Change The World",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/d/4/d/a/7/ed4da7b61cecfc9d050f0c61388b3fd6.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 22956,
+    "titleExecutorFull": "The Cars",
+    "titleTrack": "My Best Friend's Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/0/4/9/1/fd0491054eb43014ab64b256e3c86794.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 65636,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Communication Breakdown",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/7/8/a/8/2978a8d805bd78cba32ae83e2470cda9.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 45115,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Rock And Roll",
+    "coverOriginal": "/201405/1f9b86085ef793405e0172ff95d6a6fe.jpg",
+    "audiofile": "/201405/8248ce262d5d50f1c01abc4aa13a503d.mp3",
+    "duration": 218,
+    "albumTitle": "Led Zeppelin IV",
+    "year": "1971"
+  },
+  {
+    "id": 31683,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Ramble On",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/c/6/c/6/27c6c6bfc0caf715ff39619818b5b0d0.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 16834,
+    "titleExecutorFull": "Heart",
+    "titleTrack": "Crazy On You",
+    "coverOriginal": "/202005/22/32bb63e05c25e8616ab829eafda8f78a.jpeg",
+    "audiofile": "/202005/22/7c43564c8b3bdff61e07e86c24d173ce.mp3",
+    "duration": 288,
+    "albumTitle": "Dreamboat Annie",
+    "year": "1987"
+  },
+  {
+    "id": 690938,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Proud Mary",
+    "coverOriginal": "/201608/270397593e61fb35dafc87ff2bf7746d.jpg",
+    "audiofile": "/201608/3d9f5bf1d092063175160814c2f69783.mp3",
+    "duration": 182,
+    "albumTitle": "Bayou Country",
+    "year": "1969"
+  },
+  {
+    "id": 37042,
+    "titleExecutorFull": "Fleetwood Mack",
+    "titleTrack": "Tusk",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/c/6/5/0/e0c6507a0ade7823ec67d7edd142bdaa.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 31440,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Won't Get Fooled Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/b/1/5/f/7ab15f7beabee9bab1aa5bce360f01bd.jpg",
+    "audiofile": "",
+    "duration": 510
+  },
+  {
+    "id": 15594,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "We Will Rock You & We Are The Champions",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/2/2/b/c/cc22bc7bda865a755302e7f6ee160198.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 691253,
+    "titleExecutorFull": "Steely Dan",
+    "titleTrack": "Reelin' In The Years",
+    "coverOriginal": "/202004/16/b4de1b45aa7c34344ccffb613aed11b2.jpeg",
+    "audiofile": "/202004/16/f59bd2ad73d7b1fb6827124b7a02b53e.mp3",
+    "duration": 261,
+    "albumTitle": "A Decade Of Steely Dan",
+    "year": "1991"
+  },
+  {
+    "id": 884,
+    "titleExecutorFull": "Robert Palmer",
+    "titleTrack": "Addicted To Love",
+    "coverOriginal": "/201608/b08a6c30662f63f71703cb2be7552807.jpeg",
+    "audiofile": "/201608/1c81d65fbeecad890df72c5ee56f3aad.mp3",
+    "duration": 352,
+    "albumTitle": "Riptide",
+    "year": "1985"
+  },
+  {
+    "id": 13031,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Empty Spaces",
+    "coverOriginal": "/201702/06/2ccd1dbfbabbe0728614f6b2feb0ecc0.jpeg",
+    "audiofile": "/201702/06/54564b5ffc7bc2f611e6a579aedaf13a.mp3",
+    "duration": 127,
+    "albumTitle": "The Wall",
+    "year": "1979"
+  },
+  {
+    "id": 1172,
+    "titleExecutorFull": "Iron Maiden",
+    "titleTrack": "Wasted Years",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/3/c/6/8/a43c68d5a51fbcaa6060ea13c8485512.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 7850,
+    "titleExecutorFull": "Procol Harum",
+    "titleTrack": "Conquistador",
+    "coverOriginal": "/201808/32/6606a6ad958890729ce000827675559b.jpeg",
+    "audiofile": "/201808/32/1459bc5f52b80ab1497c810c275980cb.mp3",
+    "duration": 250,
+    "albumTitle": "Procol Harum",
+    "year": "1967"
+  },
+  {
+    "id": 41559,
+    "titleExecutorFull": "J Geils Band",
+    "titleTrack": "Ice Breaker (For The Big 'M')",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/a/e/d/bc4aed79ae902d22e484fbb58d3e7ad0.jpg",
+    "audiofile": "",
+    "duration": 139
+  },
+  {
+    "id": 25802,
+    "titleExecutorFull": "Elton John",
+    "titleTrack": "Goodbye Yellow Brick Road",
+    "coverOriginal": "/201608/fb467cd23192e89a7c3e8449cc837b51.jpg",
+    "audiofile": "/201608/5826265196996eaa07d5b27949a73bf0.mp3",
+    "duration": 191,
+    "albumTitle": "Goodbye Yellow Brick Road(CD 1)",
+    "year": "1973"
+  },
+  {
+    "id": 20574,
+    "titleExecutorFull": "Rick Derringer",
+    "titleTrack": "Rock and Roll Hoochie Koo",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/3/6/7/9/983679b7eec43cfcac7066ffc6fcec41.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 45007,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "I Want To Hold Your Hand",
+    "coverOriginal": "/201709/39/d0e1fdb0040ba3b3db8eab3354565b72.jpg",
+    "audiofile": "/201711/48/5fd220625cf904e3e39467af40784912.mp3",
+    "duration": 144,
+    "albumTitle": "Anthology 1",
+    "year": "1995"
+  },
+  {
+    "id": 41958,
+    "titleExecutorFull": "Pat Benatar",
+    "titleTrack": "Hit Me With Your Best Shot",
+    "coverOriginal": "/202104/17/2ce0322342acc834f38b27446752b707.jpeg",
+    "audiofile": "/202205/20/2c9c5679a4deb23f55e5748621e5e71f.mp3",
+    "duration": 167,
+    "albumTitle": "Premium Gold Collection",
+    "year": "1998"
+  },
+  {
+    "id": 69941,
+    "titleExecutorFull": "Journey",
+    "titleTrack": "Feeling That Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/3/3/d/d/e433dda9c762255b5b630ee4660bec40.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 59575,
+    "titleExecutorFull": "Jethro Tull",
+    "titleTrack": "Nothing Is Easy",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/6/e/1/1/bc6e1184905d7705b0fee59db7131e61.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 77901,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "People Are Strange",
+    "coverOriginal": "/201411/aaf772075e5b5f2f32696f76795d665e.jpg",
+    "audiofile": "/201411/36c08b138c4a17e669900eba4eaf6831.mp3",
+    "duration": 127,
+    "albumTitle": "Strange Days",
+    "year": "1967"
+  },
+  {
+    "id": 33809,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Sugar Daddy",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/5/a/4/5/2f5a45eec3509c9c11ae32909df35ef7.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 69064,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "We're Ready",
+    "coverOriginal": "/201808/33/52fd02b18c571a8c27731373822dbd09.jpeg",
+    "audiofile": "/201808/33/78de26cd5eaa390a3eff5177360a1d18.mp3",
+    "duration": 230,
+    "albumTitle": "Third Stage",
+    "year": "1986"
+  },
+  {
+    "id": 54271,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "You Better You Bet",
+    "coverOriginal": "/202105/20/b399cb9cb89fb8787be5abf1f0d0db45.jpeg",
+    "audiofile": "/202105/20/892b58ad6c18b7c0751cb9cf4abf2f7e.mp3",
+    "duration": 325,
+    "albumTitle": "Best Of The Isley Brothers. CD2",
+    "year": "2007"
+  },
+  {
+    "id": 47372,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Ruby Tuesday",
+    "coverOriginal": "/201702/06/9ee5dfdd27d3e6512498acbed311d772.jpg",
+    "audiofile": "/201702/06/7b1cd1cce121952a3d9b04e2ad3a50d7.mp3",
+    "duration": 191,
+    "albumTitle": "Forty Licks",
+    "year": "2002"
+  },
+  {
+    "id": 84753,
+    "titleExecutorFull": "BTO",
+    "titleTrack": "Roll On Down The Highway",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/f/5/b/d/12f5bd5352f5d194ce2b048e26b54114.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 13691,
+    "titleExecutorFull": "The Allman Brothers Band",
+    "titleTrack": "One Way Out",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/f/e/5/4/41fe549ea2206c72b5b495b0ded6677f.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 691000,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Say You Love Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/5/a/4/5/2f5a45eec3509c9c11ae32909df35ef7.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 48091,
+    "titleExecutorFull": "BTO",
+    "titleTrack": "Mississippi Queen",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/d/a/2/e/4/3da2e47e9452d49ab6d4b7d69eb71a62.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 20900,
+    "titleExecutorFull": "The Byrds",
+    "titleTrack": "Mr. Tambourine Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/b/9/c/7/fdb9c73bf2572d28809e048b1596772c.jpg",
+    "audiofile": "",
+    "duration": 151
+  },
+  {
+    "id": 76335,
+    "titleExecutorFull": "Mott The Hoople",
+    "titleTrack": "All The Young Dudes",
+    "coverOriginal": "/201907/27/d089691a43062bc7f8a373ad5ad78060.jpeg",
+    "audiofile": "/201907/27/f384094542b61194306335777f41d580.mp3",
+    "duration": 204,
+    "albumTitle": "All The Young Dudes",
+    "year": "2006"
+  },
+  {
+    "id": 74079,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Gimme Shelter",
+    "coverOriginal": "/201702/06/cd361289b78aa4369151085c83c473c6.jpg",
+    "audiofile": "/201702/06/ada0c267ef7350dbaa3791c920675d66.mp3",
+    "duration": 382,
+    "albumTitle": "No Security",
+    "year": "1998"
+  },
+  {
+    "id": 122820,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Hey Tonight",
+    "coverOriginal": "/201608/da3aca12ef271b0e666a116e7cfe90ec.jpg",
+    "audiofile": "/201608/585a8b56572dcf816bdf1a16ed9f576d.mp3",
+    "duration": 157,
+    "albumTitle": "Pendulum",
+    "year": "1970"
+  },
+  {
+    "id": 17692,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Trampled Under Foot",
+    "coverOriginal": "/201405/811329db4ba32eb176cc57b4883e3403.jpg",
+    "audiofile": "/201405/12944245f705289ef204f683b04e72a9.mp3",
+    "duration": 332,
+    "albumTitle": "Physical Graffiti",
+    "year": "1975"
+  },
+  {
+    "id": 27498,
+    "titleExecutorFull": "Roger Waters",
+    "titleTrack": "Comfortably Numb",
+    "coverOriginal": "/201612/52/f32b40324f4179eca0317b7545f5c637.jpeg",
+    "audiofile": "/201612/52/f91a2c76e0b65897f96747d7793ef857.mp3",
+    "duration": 487,
+    "albumTitle": "In The Flesh (CD-2)",
+    "year": "2000"
+  },
+  {
+    "id": 38128,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Twentieth Century Fox",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/b/c/f/4/95bcf4087cc3493ae1bc8d31c3672c14.jpg",
+    "audiofile": "",
+    "duration": 153
+  },
+  {
+    "id": 58113,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "5:15",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/f/2/2/0/1bf2203f661f7f52cb8c1de49f400405.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 3383,
+    "titleExecutorFull": "Alice Cooper",
+    "titleTrack": "School's Out",
+    "coverOriginal": "/201405/069e0a82772ee551a8f812c331e91ca9.jpg",
+    "audiofile": "/201405/a777cc00f00d5fa8e5b9482e9a4e3fd7.mp3",
+    "duration": 206,
+    "albumTitle": "School's Out",
+    "year": "1972"
+  },
+  {
+    "id": 41666,
+    "titleExecutorFull": "The Band",
+    "titleTrack": "Mannish Boy",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/6/a/2/9/ca6a299787f47196844666b74c8b5fa0.jpg",
+    "audiofile": "",
+    "duration": 400
+  },
+  {
+    "id": 37991,
+    "titleExecutorFull": "Kiss",
+    "titleTrack": "Rock And Roll All Nite",
+    "coverOriginal": "/201410/76c9865c2c76273878048d499b91f096.jpg",
+    "audiofile": "/201410/752d5624673359cb4d7716935109d7ac.mp3",
+    "duration": 159,
+    "albumTitle": "Dressed To Kill",
+    "year": "1975"
+  },
+  {
+    "id": 43329,
+    "titleExecutorFull": "Rush",
+    "titleTrack": "Tom Sawyer",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/f/7/1/1/b2f711a32e233bb8d6fdfcd781ef880b.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 13790,
+    "titleExecutorFull": "Animals",
+    "titleTrack": "Don't Let Me Be Misunderstood",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/2/f/a/4/d02fa41268e528bf1d2183fc4c780ba5.jpg",
+    "audiofile": "",
+    "duration": 148
+  },
+  {
+    "id": 596096,
+    "titleExecutorFull": "Bachman-Turner Overdrive",
+    "titleTrack": "Let It Ride",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/d/4/6/6/cfd4669410df228bf598a9f3f4110086.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 64253,
+    "titleExecutorFull": "Rainbow",
+    "titleTrack": "Since You've Been Gone",
+    "coverOriginal": "/201905/21/6373bcd83708a1e2c27c176283dce251.jpeg",
+    "audiofile": "/201905/21/071e798ab1c74ad598fc581dbae9727a.mp3",
+    "duration": 107,
+    "albumTitle": "Live At Budokan, Tokyo",
+    "year": "2006"
+  },
+  {
+    "id": 103704,
+    "titleExecutorFull": "Electric Light Orchestra",
+    "titleTrack": "Strange Magic",
+    "coverOriginal": "/201312/25aeadfff674c69489b8ad71da11e908.jpg",
+    "audiofile": "/201312/42f6445910c2e8720d6b5889c49267ef.mp3",
+    "duration": 268,
+    "albumTitle": "Face The Music",
+    "year": "1975"
+  },
+  {
+    "id": 24063,
+    "titleExecutorFull": "Peter Gabriel",
+    "titleTrack": "Sledgehammer",
+    "coverOriginal": "/201809/39/e6d96b5bfdbb7fac74a4d93235505612.jpeg",
+    "audiofile": "/201809/39/07f38be8814028bf01df23b7e08b9dd8.mp3",
+    "duration": 295,
+    "albumTitle": "So",
+    "year": "1986"
+  },
+  {
+    "id": 42627,
+    "titleExecutorFull": "THIN LIZZY",
+    "titleTrack": "The Boys Are Back In Town",
+    "coverOriginal": "/202004/16/2d15f3780ca514ed654c5e433d498509.jpeg",
+    "audiofile": "/202004/16/a6105bd1b6cfe0dd288d859c94df1e94.mp3",
+    "duration": 262,
+    "albumTitle": "Jailbreak",
+    "year": "2014"
+  },
+  {
+    "id": 1517,
+    "titleExecutorFull": "The Kinks",
+    "titleTrack": "All Day And All Of The Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/8/c/1/f/9d8c1f0df95493b9e6814dcabe077359.jpg",
+    "audiofile": "",
+    "duration": 145
+  },
+  {
+    "id": 25116,
+    "titleExecutorFull": "Yes",
+    "titleTrack": "Owner Of A Lonely Heart",
+    "coverOriginal": "/201803/12/a35bde288233fdd6a64208218567515b.jpg",
+    "audiofile": "/201803/12/88833632ab04780891671a9dd73f7c18.mp3",
+    "duration": 261
+  },
+  {
+    "id": 13494,
+    "titleExecutorFull": "Bob Dylan",
+    "titleTrack": "Knockin' On Heaven's Door",
+    "coverOriginal": "/201407/447371712ef1b0061dfa22ad1599cc2a.png",
+    "audiofile": "/201407/b3796a07cc6dcdc2d79d37ccbc025d62.mp3",
+    "duration": 152,
+    "albumTitle": "Pat Garrett & Billy The Kid",
+    "year": "1973"
+  },
+  {
+    "id": 690950,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Son Of Alerik",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/0/6/f/8/a106f82fef5656751c8d62ce648854e3.jpg",
+    "audiofile": "",
+    "duration": 599
+  },
+  {
+    "id": 21007,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "I Can't Explain",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/a/6/f/9/9da6f9c36b5e595d8e7f8d89e98aa27f.jpg",
+    "audiofile": "",
+    "duration": 125
+  },
+  {
+    "id": 15943,
+    "titleExecutorFull": "Van Halen",
+    "titleTrack": "Running With The Devil",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/d/3/b/e/aad3beae71611108f7c2f622b955f7ec.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 64564,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Us And Them",
+    "coverOriginal": "/201702/06/5fa1d607e40ee63fcf0e02a414f69b40.jpeg",
+    "audiofile": "/201702/06/0fb1805cb99f2a6e00ed50ec356845ec.mp3",
+    "duration": 469,
+    "albumTitle": "The Dark Side Of The Moon",
+    "year": "1973"
+  },
+  {
+    "id": 57263,
+    "titleExecutorFull": "Foreigner",
+    "titleTrack": "Long Long Way From Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/1/f/6/d/641f6d0ab90c04a801fea3937cb89de2.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 21295,
+    "titleExecutorFull": "Emerson, Lake and Palmer",
+    "titleTrack": "From The Beginning",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/c/8/c/b/bac8cb9e637fb96bba15014b4697db92.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 63794,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Beer Drinkers & Hell Raisers",
+    "coverOriginal": "/201406/b3dc922e75e4ecaa65694709d934f545.jpg",
+    "audiofile": "/201406/9a231dcdfb7cb46ea8e633b79182598b.mp3",
+    "duration": 196,
+    "albumTitle": "Tres Hombres",
+    "year": "1973"
+  },
+  {
+    "id": 34401,
+    "titleExecutorFull": "Simon & Garfunkel",
+    "titleTrack": "Mrs. Robinson",
+    "coverOriginal": "/201804/15/22784fb92725ac11d810aa3a2f3485a4.jpeg",
+    "audiofile": "/201903/12/129c3a8b7f845ffee8aa8aa1fe03bb90.mp3",
+    "duration": 226,
+    "albumTitle": "Simon And Garfunkel's Greatest Hits",
+    "year": "1972"
+  },
+  {
+    "id": 73114,
+    "titleExecutorFull": "Queen",
+    "titleTrack": "Fat Bottomed Girls",
+    "coverOriginal": "/201608/55e454970df1a1e70cd59f343055ae98.jpeg",
+    "audiofile": "/201608/80f6c2df32be2fbc7c4076dc933a29b4.mp3",
+    "duration": 254,
+    "albumTitle": "Jazz  (Deluxe Edition)",
+    "year": "1978"
+  },
+  {
+    "id": 21045,
+    "titleExecutorFull": "Bad Company",
+    "titleTrack": "Can't Get Enough",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/7/b/8/a/da7b8a2f6488abf3cee4e89085ba68af.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 17891,
+    "titleExecutorFull": "Lou Reed",
+    "titleTrack": "Solsbury Hill",
+    "coverOriginal": "/202106/22/03233b55dee9223072bdc028685efcee.jpeg",
+    "audiofile": "/202106/22/7313a5485cf29583ec9aaecd1bba90d0.mp3",
+    "duration": 318
+  },
+  {
+    "id": 39001,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "You Can't Always Get What You Want",
+    "coverOriginal": "/201702/07/10c95c3d12f93de2dbc9bf7dd8cd6657.jpg",
+    "audiofile": "/201702/07/72ac5cbdfbf1423e9775cf6f0b7b51fd.mp3",
+    "duration": 439,
+    "albumTitle": "Let It Bleed",
+    "year": "2002"
+  },
+  {
+    "id": 29256,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Day Tripper",
+    "coverOriginal": "/201711/47/90099d57bc659cd119d4c1b813ab0b56.jpg",
+    "audiofile": "/201711/48/5ef3f0ef3b77beda95d5bd6282fee32b.mp3",
+    "duration": 165,
+    "albumTitle": "Live In Japan",
+    "year": "1966"
+  },
+  {
+    "id": 71890,
+    "titleExecutorFull": "Uriah Heep",
+    "titleTrack": "Easy Livin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/3/9/a/d/1/f39ad121bcf842627217c6b2f22ed185.jpg",
+    "audiofile": "",
+    "duration": 159
+  },
+  {
+    "id": 28445,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Golden Slumbers",
+    "coverOriginal": "/201910/42/f8708476bb259da5eb0b5fa7102c64e0.jpg",
+    "audiofile": "/201910/42/4846d689b149fe2f5f2f1c9f4044eb81.mp3",
+    "duration": 198,
+    "albumTitle": "Abbey Road (Disc 2: Sessions) [Super Deluxe Edition]",
+    "year": "2019"
+  },
+  {
+    "id": 45154,
+    "titleExecutorFull": "Lynyrd Skynyrd",
+    "titleTrack": "Simple Man",
+    "coverOriginal": "/201803/12/c8dfc88969960ef21ff0d761d3c65706.jpeg",
+    "audiofile": "/201803/12/7c63858b342c010c9b1dbf68408b2536.mp3",
+    "duration": 350,
+    "albumTitle": "Almost Famous",
+    "year": "2000"
+  },
+  {
+    "id": 65185,
+    "titleExecutorFull": "Van Morrison",
+    "titleTrack": "Domino",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/d/2/7/f/fad27f036bc296d29545768d687ca162.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 66590,
+    "titleExecutorFull": "Triumph",
+    "titleTrack": "Lay It On The Line",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/b/7/c/8/3eb7c8f808ff359b0be945451fdf3b77.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 68910,
+    "titleExecutorFull": "Seals & Crofts",
+    "titleTrack": "Summer Breeze",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/4/a/9/e/6b4a9ec7040ffb3458de9c0bf348a572.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 25297,
+    "titleExecutorFull": "The Kinks",
+    "titleTrack": "Tired Of Waiting For You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/f/9/b/7/45f9b7fffce545a58320061bcc03eaa5.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 12544,
+    "titleExecutorFull": "Cathy Rich",
+    "titleTrack": "Wild Thing",
+    "coverOriginal": "/202011/47/2e5b39be8e073bf113c3fd186329ec34.jpeg",
+    "audiofile": "/202011/47/73c8bb6004346e5383fd04565ce61a1b.mp3",
+    "duration": 148,
+    "albumTitle": "Darkest Before Dawn",
+    "year": "1969"
+  },
+  {
+    "id": 8170,
+    "titleExecutorFull": "Pink Floyd",
+    "titleTrack": "Another Brick in the Wall, Part 2",
+    "coverOriginal": "/201803/12/9a82755008a288664db01e858edc17b2.jpeg",
+    "audiofile": "/201808/32/e20fbcbbf2db90ca6466b588410a4246.mp3",
+    "duration": 234,
+    "albumTitle": "Echoes (The Best Of Pink Floyd)",
+    "year": "2001"
+  },
+  {
+    "id": 33150,
+    "titleExecutorFull": "Van Morrison",
+    "titleTrack": "Wild Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/1/4/0/5/c/d1405c0166d1575aab23bd980ab2376f.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 690959,
+    "titleExecutorFull": "Dire Straits",
+    "titleTrack": "Sultans Of Swing",
+    "coverOriginal": "/201406/f51f6684385c2ed4e86951325da16f21.jpg",
+    "audiofile": "/201406/ccf4ab4b5623e24adeef770f86c2311a.mp3",
+    "duration": 328,
+    "albumTitle": "Dire Straits",
+    "year": "1978"
+  },
+  {
+    "id": 66624,
+    "titleExecutorFull": "Kiss",
+    "titleTrack": "Detroit Rock City",
+    "coverOriginal": "/201410/6765d20e194c527549a94f21e280c70b.jpg",
+    "audiofile": "/201410/a94537bf50c80f88944f1a8659775e03.mp3",
+    "duration": 314,
+    "albumTitle": "Destroyer",
+    "year": "1976"
+  },
+  {
+    "id": 38567,
+    "titleExecutorFull": "ZZ Top",
+    "titleTrack": "Sharp Dressed Man",
+    "coverOriginal": "/201406/c3f3dc31316836d6273baaeaad4ce340.jpg",
+    "audiofile": "/201406/e52d4d8b7d0c41782cff0034a5fcc3ad.mp3",
+    "duration": 251,
+    "albumTitle": "Eliminator",
+    "year": "1983"
+  },
+  {
+    "id": 58923,
+    "titleExecutorFull": "Heart",
+    "titleTrack": "Barracuda",
+    "coverOriginal": "/202004/16/b8cb14ad16716d62640ca9b156cdddd1.jpeg",
+    "audiofile": "/202004/16/d1380bd51214d9e1268828ac4721f4e2.mp3",
+    "duration": 260,
+    "albumTitle": "Little Queen",
+    "year": "1977"
+  },
+  {
+    "id": 122786,
+    "titleExecutorFull": "ARGENT",
+    "titleTrack": "Time Of The Season",
+    "coverOriginal": "/202106/22/b9a5cde4e4f19bcb6492916ecf2a5c28.jpeg",
+    "audiofile": "/202106/22/599d079cf57eaf7acd11ac9fcdd8021d.mp3",
+    "duration": 390,
+    "albumTitle": "Encore",
+    "year": "1974"
+  },
+  {
+    "id": 25421,
+    "titleExecutorFull": "John Lennon",
+    "titleTrack": "Imagine",
+    "coverOriginal": "/201506/455c2ba564a57048644f17c6c013a777.jpg",
+    "audiofile": "/201506/ab7742bc956f41e3c88fb8d45aebd81b.mp3",
+    "duration": 179,
+    "albumTitle": "Imagine",
+    "year": "1971"
+  },
+  {
+    "id": 18152,
+    "titleExecutorFull": "John Cougar Mellencamp",
+    "titleTrack": "Authority Song",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/a/5/d/a/65a5da14528d53b7c98579f365c5680a.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 690973,
+    "titleExecutorFull": "Electric Light Orchestra",
+    "titleTrack": "Telephone Line",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/8/d/a/3/d78da3940256a60aae636c51569c928e.jpg",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 584463,
+    "titleExecutorFull": "Steppenwolf",
+    "titleTrack": "Born To Be Wild",
+    "coverOriginal": "/202107/28/4d4db7c8afc0c2a44d72818dd43e9bd6.jpeg",
+    "audiofile": "/202107/28/439c9028235601aa0c2576224962f939.mp3",
+    "duration": 212,
+    "albumTitle": "Steppenwolf",
+    "year": "1968"
+  },
+  {
+    "id": 51033,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Foxy Lady",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/a/3/5/3/d7a353d1fa1dbb295e2d0b1ecc20221b.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 64991,
+    "titleExecutorFull": "Deitra Farr",
+    "titleTrack": "Bad Company",
+    "coverOriginal": "/201806/26/b00bb652c331d392061b8460b4d80540.jpeg",
+    "audiofile": "/201806/26/dc6f112a39e9a2d2bb9d304199f92ff5.mp3",
+    "duration": 304,
+    "albumTitle": "The Search is Over",
+    "year": "2005"
+  },
+  {
+    "id": 98241,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Street Fighting Man",
+    "coverOriginal": "/201702/06/9ee5dfdd27d3e6512498acbed311d772.jpg",
+    "audiofile": "/201702/06/48911a0b2a53becbe6183a055f600bde.mp3",
+    "duration": 187,
+    "albumTitle": "Forty Licks",
+    "year": "2002"
+  },
+  {
+    "id": 79941,
+    "titleExecutorFull": "The Allman Brothers Band",
+    "titleTrack": "Midnight Rider",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/4/2/0/a/42420aa0a1abceaa0d06673474ab9656.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 52292,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Get Off Of My Cloud",
+    "coverOriginal": "/201702/07/a17344a0bada337a64b836a46401b489.jpg",
+    "audiofile": "/201702/07/1268aa33b23f25d3a17024f7592ae648.mp3",
+    "duration": 171,
+    "albumTitle": "December's Children (CD7)",
+    "year": "1965"
+  },
+  {
+    "id": 13860,
+    "titleExecutorFull": "The Byrds",
+    "titleTrack": "Eight Miles High",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/a/8/2/c/07a82ce81aa57256b1183c14633080ca.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 76021,
+    "titleExecutorFull": "Brownsville Station",
+    "titleTrack": "Smokin' In The Boys Room",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/c/9/4/6/1cc946fca62fe04f6e49d4092813410c.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 41547,
+    "titleExecutorFull": "Electric Light Orchestra",
+    "titleTrack": "Evil Woman",
+    "coverOriginal": "/201905/21/79ea0876fcf00669d1b31eb1880154e8.jpeg",
+    "audiofile": "/201905/21/de9c7ff7da78d5c879a8f77761c6b7e7.mp3",
+    "duration": 267,
+    "albumTitle": "ZOOM Tour Live"
+  },
+  {
+    "id": 596046,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Go Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/3/a/1/0/c63a10b301e5356229c4d953c76bf10c.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 21982,
+    "titleExecutorFull": "Bad Company",
+    "titleTrack": "Movin' On",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/6/0/8/e/63608e30889d8c1355118c50842002e3.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 15021,
+    "titleExecutorFull": "Crosby, Stills, Nash & Young",
+    "titleTrack": "Woodstock",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/a/c/1/f/baac1f7f182f1a2acd07d086f64a3e3b.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 33351,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Black Dog",
+    "coverOriginal": "/201405/1f9b86085ef793405e0172ff95d6a6fe.jpg",
+    "audiofile": "/201405/32faca1541b6115c0028910dae32fbec.mp3",
+    "duration": 287,
+    "albumTitle": "Led Zeppelin IV",
+    "year": "1971"
+  },
+  {
+    "id": 18215,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Hey Jude",
+    "coverOriginal": "/201709/39/e6adba02b02bdb99f0b49b86689b3a90.jpg",
+    "audiofile": "/201709/39/400a32ceddd8df7effdcbc53cc0d8395.mp3",
+    "duration": 346,
+    "albumTitle": "Past Masters, Vol. 2",
+    "year": "1988"
+  },
+  {
+    "id": 41468,
+    "titleExecutorFull": "Foreigner",
+    "titleTrack": "Double Vision",
+    "coverOriginal": "/201809/37/16c0d178bc580a6b52d11f8e80b6b31d.jpeg",
+    "audiofile": "/201809/37/def1ae33736e615b25e002875c6fa073.mp3",
+    "duration": 217,
+    "albumTitle": "Double Vision",
+    "year": "1978"
+  },
+  {
+    "id": 103742,
+    "titleExecutorFull": "Supertramp",
+    "titleTrack": "Give A Little Bit",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/9/2/a/9/0b92a95dbdce3992edc8cdfad38ce892.png",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 76480,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "While My Guitar Gently Weeps",
+    "coverOriginal": "/201709/39/39a787935f3185d922714682adcec212.png",
+    "audiofile": "/201506/f0b3a0b4e1262c6405fec2435f7553de.mp3",
+    "duration": 270,
+    "albumTitle": "The Beatles. White Disc 1.",
+    "year": "1968"
+  },
+  {
+    "id": 4103,
+    "titleExecutorFull": "Def Leppard",
+    "titleTrack": "Too Late For Love",
+    "coverOriginal": "/201407/c72a6116d0051b69b90108cbbed0e449.jpg",
+    "audiofile": "/201407/0995eae6460b387bc45f3ae3eef21d26.mp3",
+    "duration": 258,
+    "albumTitle": "Pyromania ",
+    "year": "1983"
+  },
+  {
+    "id": 67444,
+    "titleExecutorFull": "Boston",
+    "titleTrack": "Cool The Engines",
+    "coverOriginal": "/201808/33/52fd02b18c571a8c27731373822dbd09.jpeg",
+    "audiofile": "/201808/33/be7f88f39b90dc75c63a0b205c3fa3b2.mp3",
+    "duration": 260,
+    "albumTitle": "Third Stage",
+    "year": "1986"
+  },
+  {
+    "id": 18575,
+    "titleExecutorFull": "John Cougar Mellencamp",
+    "titleTrack": "Small Town",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/5/f/4/3/f65f43df753769db33ecbabec1934499.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 85205,
+    "titleExecutorFull": "The Doors",
+    "titleTrack": "Love Me Two Times",
+    "coverOriginal": "/201411/aaf772075e5b5f2f32696f76795d665e.jpg",
+    "audiofile": "/201411/8930dbd3d138a01d74ce7c8f1584771b.mp3",
+    "duration": 192,
+    "albumTitle": "Strange Days",
+    "year": "1967"
+  },
+  {
+    "id": 13401,
+    "titleExecutorFull": "Blue Oyster Cult",
+    "titleTrack": "Burnin' for You",
+    "coverOriginal": "/202004/16/fdaecd12fb37ce05534ddfc10ed6bd4c.jpeg",
+    "audiofile": "/202004/16/320f04c959552d17b90de614b0acd62b.mp3",
+    "duration": 266,
+    "albumTitle": "80s 100 Hits - Volume 2",
+    "year": "2011"
+  },
+  {
+    "id": 21924,
+    "titleExecutorFull": "Creedence Clearwater Revival",
+    "titleTrack": "Susie Q",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/5/a/a/1/965aa103e5acbae0501be0d8632ecdc5.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 48661,
+    "titleExecutorFull": "Crosby, Stills & Nash",
+    "titleTrack": "Long Time Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/5/0/b/d/8050bd710856e9c279a6a7f376cc5159.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 3785,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Woman From Tokyo",
+    "coverOriginal": "/201702/06/066816a92a416e82cd622e3878a50f28.jpg",
+    "audiofile": "/201702/06/8e080cf8447e2de77e97693c9c0bc477.mp3",
+    "duration": 343,
+    "albumTitle": "Who Do We Think We Are!",
+    "year": "1973"
+  },
+  {
+    "id": 18545,
+    "titleExecutorFull": "Bob Dylan",
+    "titleTrack": "Lay Lady Lay",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/e/d/c/4/6aedc4b09452648a8a7db359d7072689.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 690996,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Dreams",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/6/c/3/8/286c382f32bb46c336d12e0467388a7a.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 429003,
+    "titleExecutorFull": "Ozzy Osbourne",
+    "titleTrack": "Crazy Train",
+    "coverOriginal": "/201405/ea6e428213905a9d407409019202c81f.jpg",
+    "audiofile": "/201405/980c8746821df9f4817f1d443954528a.mp3",
+    "duration": 283,
+    "albumTitle": "Blizzard Of Ozz",
+    "year": "1980"
+  },
+  {
+    "id": 61233,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "In My Life",
+    "coverOriginal": "/201709/39/73bc8e30deb92d16bc8b2bccc710c2c8.jpg",
+    "audiofile": "/201506/2bb2ce7fbd321e647bc76ea56bffa97e.mp3",
+    "duration": 143,
+    "albumTitle": "Rubber Soul",
+    "year": "1965"
+  },
+  {
+    "id": 46778,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Twist And Shout",
+    "coverOriginal": "/201709/39/6c131d124122ff829814c81ae2f75058.jpg",
+    "audiofile": "/201506/7ef09131066ae4df65521e57afda14e8.mp3",
+    "duration": 151,
+    "albumTitle": "Please Please Me",
+    "year": "1963"
+  },
+  {
+    "id": 62291,
+    "titleExecutorFull": "Ram Jam",
+    "titleTrack": "Black Betty",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/9/c/0/c/e99c0c843bfc19aa55529963e475bab0.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 582953,
+    "titleExecutorFull": "The Moody Blues",
+    "titleTrack": "Ride My See-Saw",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/8/d/d/5/e38dd5ea7f93bc02e05e7cca611b77a8.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 78451,
+    "titleExecutorFull": "The Edgar Winter Group",
+    "titleTrack": "Frankenstein",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/6/a/2/7/5/16a2756a31120bf742ddd1d3556f0f0e.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 79597,
+    "titleExecutorFull": "Jimi Hendrix",
+    "titleTrack": "Love Or Confusion",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/f/b/9/3/43fb93b4eedbd2a6b1e65e1aac994b07.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 27000,
+    "titleExecutorFull": "Joe Cocker",
+    "titleTrack": "With A Little Help From My Friends",
+    "coverOriginal": "/201408/0084aa40e4417b6fe1d8189a4be74787.png",
+    "audiofile": "/201408/744874f8f64721e558e130ea541053e5.mp3",
+    "duration": 282,
+    "albumTitle": "With A Little Help From My Friends",
+    "year": "1969"
+  },
+  {
+    "id": 34577,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Eminence Front",
+    "coverOriginal": "/201406/38a8c847b476dcaf98c3541878ad6d32.jpg",
+    "audiofile": "/201406/e910ae0aecb5ef43bbb4fb8a4b8bd742.mp3",
+    "duration": 336,
+    "albumTitle": "It's Hard",
+    "year": "1982"
+  },
+  {
+    "id": 55858,
+    "titleExecutorFull": "Doobie Brothers",
+    "titleTrack": "China Grove",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/d/0/1/a/6ad01af536e2caccbb923656230fe6d0.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 41301,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "Mother's Little Helper",
+    "coverOriginal": "/201702/07/bdf778ff59921a4868a9dd8a65409134.jpg",
+    "audiofile": "/201702/07/ae74e21a07cc72eff062086b073a30c3.mp3",
+    "duration": 163,
+    "albumTitle": "Aftermath US (CD11)",
+    "year": "1966"
+  },
+  {
+    "id": 80356,
+    "titleExecutorFull": "Led Zeppelin",
+    "titleTrack": "Whole Lotta Love",
+    "coverOriginal": "/201405/1a1b9c81169913feee29dd381ab6b60c.jpg",
+    "audiofile": "/201405/5a567f61a1a16ac01ba912d495d4dc0b.mp3",
+    "duration": 326,
+    "albumTitle": "Led Zeppelin II",
+    "year": "1969"
+  },
+  {
+    "id": 40888,
+    "titleExecutorFull": "The Rolling Stones",
+    "titleTrack": "It's Only Rock 'N' Roll (But I Like It)",
+    "coverOriginal": "/201702/06/6c5de9e277fa742d74fceca57dc108e3.jpg",
+    "audiofile": "/201702/06/016b5afd1550455ee0166f938015579c.mp3",
+    "duration": 303,
+    "albumTitle": "It's Only Rock 'N Roll",
+    "year": "1974"
+  },
+  {
+    "id": 691269,
+    "titleExecutorFull": "Stevie Ray Vaughan",
+    "titleTrack": "Couldn't Stand The Weather",
+    "coverOriginal": "/201806/26/27cb0d2bf0273ac47e5732b9b1bb0b28.jpeg",
+    "audiofile": "/201806/26/f52c81f33520c817843a2e199ec424bb.mp3",
+    "duration": 351,
+    "albumTitle": "Scuttle Buttin '75",
+    "year": "1991"
+  },
+  {
+    "id": 10260,
+    "titleExecutorFull": "Asia",
+    "titleTrack": "Heat Of The Moment",
+    "coverOriginal": "/201905/21/2508d60aec60e895b95e5249793bf5d9.jpeg",
+    "audiofile": "/201905/21/b12bcc54170329225feae6ff66f6f57d.mp3",
+    "duration": 530,
+    "albumTitle": "Fantasia (Live In Tokyo)",
+    "year": "2007"
+  },
+  {
+    "id": 2756,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "All You Need Is Love",
+    "coverOriginal": "/201709/39/cd7fd31884ee64f0bebf20a9d8cc072a.jpg",
+    "audiofile": "/201506/092c818f9683156ca6cf5f82d92fa2c6.mp3",
+    "duration": 227,
+    "albumTitle": "Magical Mystery Tour",
+    "year": "1967"
+  },
+  {
+    "id": 596039,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Down Payment Blues",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/d/a/2/f/18da2f9791193f08ca27a67a0920c834.jpg",
+    "audiofile": "",
+    "duration": 366
+  },
+  {
+    "id": 15366,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "Lucy In The Sky With Diamonds",
+    "coverOriginal": "/201709/39/2c1782ad91f3182fa398963a915739b2.jpg",
+    "audiofile": "/201711/48/7b4ac1d30fdf246cd414b75964fea683.mp3",
+    "duration": 199,
+    "albumTitle": "Anthology 2",
+    "year": "1995"
+  },
+  {
+    "id": 9645,
+    "titleExecutorFull": "Joe Cocker",
+    "titleTrack": "She Came In Through The Bathroom Window",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/0/b/0/2/cc0b0256abb33802921ea9f610b0d08c.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 14569,
+    "titleExecutorFull": "The Beatles",
+    "titleTrack": "She Loves You",
+    "coverOriginal": "/201709/39/cd5f2cbaab91a5489d142ecc788e8a5d.jpg",
+    "audiofile": "/201709/39/9f4a65feebb79cd9f5cbff9003b97440.mp3",
+    "duration": 138,
+    "albumTitle": "Past Masters, Vol. 1",
+    "year": "1988"
+  },
+  {
+    "id": 75041,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Magic Bus",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/a/6/f/9/9da6f9c36b5e595d8e7f8d89e98aa27f.jpg",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 690994,
+    "titleExecutorFull": "Fleetwood Mac",
+    "titleTrack": "Don't Stop",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/1/c/4/a/e01c4a016d1d661825ca12ae960e8eff.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 63510,
+    "titleExecutorFull": "Tom Petty & The Heartbreakers",
+    "titleTrack": "Breakdown",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/a/9/3/b/95a93b44927af4f7b8d8c9217770dd38.png",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 32772,
+    "titleExecutorFull": "Tom Petty",
+    "titleTrack": "Yer So Bad",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/9/1/3/4/d791347355b91fb4ae6dec779beab46e.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 39197,
+    "titleExecutorFull": "The Who",
+    "titleTrack": "Substitute",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/7/4/b/3/5774b3bc48483bb17fb4018616d5cdcd.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 59159,
+    "titleExecutorFull": "Dire Straits",
+    "titleTrack": "So Far Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/f/5/e/4/97f5e4f9349dd17a4ce24d825be620ca.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 21469,
+    "titleExecutorFull": "Deep Purple",
+    "titleTrack": "Bad Attitude",
+    "coverOriginal": "/201702/06/b2458eaa9cf791071d4559021822d0e9.jpg",
+    "audiofile": "/201702/06/80deaaa0bd1f2e4c87d07e067b6c6ec1.mp3",
+    "duration": 289,
+    "albumTitle": "The House Of Blue Light",
+    "year": "1987"
+  }
+]

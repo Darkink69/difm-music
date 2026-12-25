@@ -1,0 +1,4885 @@
+[
+  {
+    "id": 2969726,
+    "titleExecutorFull": "James Hersey",
+    "titleTrack": "Miss You",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/a/a/a/8/1/5aaa810684e2ebb2620576c9c43bd28b.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 2960670,
+    "titleExecutorFull": "Kaskade, Meghan Trainor & LöKii",
+    "titleTrack": "With You (LöKii Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/9/b/c/a/f29bca2ae818b5083bbff0b98730ffa9.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1241529,
+    "titleExecutorFull": "Coldplay",
+    "titleTrack": "Adventure Of A Lifetime (Matoma Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/a/2/f/e/a1a2fea2839944ec4c4ad1e8fec24e59.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 2989059,
+    "titleExecutorFull": "Phantoms feat. Anna Clendening",
+    "titleTrack": "Say It (feat. Anna Clendening)",
+    "coverOriginal": "/201907/31/b5951e9eaab568740684e81dc17137c7.jpeg",
+    "audiofile": "/201907/31/79dab0bd69696e50cb4359aa12cc1d94.mp3",
+    "duration": 181
+  },
+  {
+    "id": 2951591,
+    "titleExecutorFull": "Madism & Felix Samuel",
+    "titleTrack": "Tried to Love (feat. Felix Samuel)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/c/3/8/a/78c38a5727010cbe2d7f964d30094aae.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 2966456,
+    "titleExecutorFull": "Sole Sole",
+    "titleTrack": "Summer Love",
+    "coverOriginal": "/202005/22/da2d131422f4b395086136c480dcf35c.jpeg",
+    "audiofile": "/202005/22/a52a447fbb510088ffee293b98bad6df.mp3",
+    "duration": 176,
+    "albumTitle": "Summer Love",
+    "year": "2019"
+  },
+  {
+    "id": 2901223,
+    "titleExecutorFull": "Claptone feat. Nathan Nicholson",
+    "titleTrack": "Under The Moon",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/f/b/f/c/bdfbfc389691c17b613f4074c3ddfeb3.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 2978240,
+    "titleExecutorFull": "Chris Lago",
+    "titleTrack": "Seasons (Radio Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/f/8/7/f/c0f87f6a00739ffd736e2fed0d5f1785.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 2996071,
+    "titleExecutorFull": "Black Coffee",
+    "titleTrack": "Ready for You (feat. Celeste)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/1/b/d/2/411bd29e117dd9e6e769569027073d40.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 2951609,
+    "titleExecutorFull": "Vandelux",
+    "titleTrack": "Bright Lights",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/5/0/2/f/3a502f243b72ce595db603c31aead0d2.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 2947736,
+    "titleExecutorFull": "GATTÜSO & Damon Sharpe",
+    "titleTrack": "When In Rome",
+    "coverOriginal": "/201907/27/3a2a4380d2534bb0545cb04886ad10ce.jpeg",
+    "audiofile": "/201907/27/df3444aff56578f6ecea264b02efc513.mp3",
+    "duration": 193
+  },
+  {
+    "id": 1068186,
+    "titleExecutorFull": "The Same",
+    "titleTrack": "Soul Calling",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/3/8/6/b/ea386b64592e71dcaa53ac8be858cf84.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 2966372,
+    "titleExecutorFull": "Bernardo Díaz García",
+    "titleTrack": "Sunrise",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/3/6/d/5/ca36d58cc87e8c7ac3cb0587993b5c9e.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 2979536,
+    "titleExecutorFull": "Klingande",
+    "titleTrack": "RIVA (Restart the Game) [feat. Broken Back] [Krono Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/c/1/0/3/82c103d2123b8430bd2a75509e041342.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 3099592,
+    "titleExecutorFull": "Klingande & Broken Back",
+    "titleTrack": "Wonders (Monte Fino Chill Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/0/9/7/f/b5097ffec394d4acbcca560556c2fb9c.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 2969743,
+    "titleExecutorFull": "Redondo & Bolier",
+    "titleTrack": "Every Single Piece (feat. She Keeps Bees)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/b/c/8/8/babc883dc4a6ac37a9054b79a3a13503.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 2967354,
+    "titleExecutorFull": "GOLDROOM feat. Nikki Segal",
+    "titleTrack": "Just Like a Dream (feat. Nikki Segal)",
+    "coverOriginal": "/201911/48/c4e47a133a64d4d073f91799b28b65ad.jpeg",
+    "audiofile": "/201911/48/b3a4c63c6572a3199823a6b53c9832b4.mp3",
+    "duration": 192,
+    "albumTitle": "Plunge /\\ Surface",
+    "year": "2019"
+  },
+  {
+    "id": 1026075,
+    "titleExecutorFull": "Danny Darko feat. Hannah Young",
+    "titleTrack": "Los Angeles",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/d/9/4/3/29d943d8776fc762c12a9154d3163032.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 3099619,
+    "titleExecutorFull": "MVCA",
+    "titleTrack": "Stay on the Ground (feat. Rin McArdle)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/6/b/e/5/1/36be5135b640cb2e52fd07d292d4e685.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 2951585,
+    "titleExecutorFull": "Limelight",
+    "titleTrack": "Alone with You (feat. Alexis)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/9/4/2/4/6/c9424687e99b35cf6e21868f83db99ae.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 2972764,
+    "titleExecutorFull": "Fabbrix",
+    "titleTrack": "Don't Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/5/a/2/a/b95a2ae42c0b5a17454787b8081b91b5.png",
+    "audiofile": "",
+    "duration": 144
+  },
+  {
+    "id": 3038724,
+    "titleExecutorFull": "Curdz & Dallien",
+    "titleTrack": "No Sweat",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/d/6/a/8/f4d6a83761bf65ac41cd5e6b9c4f890b.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 3109100,
+    "titleExecutorFull": "Sons Of Maria",
+    "titleTrack": "We Are Young",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/8/c/6/3/508c638da80dd419ebfeeb7c6c6a27d1.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 2967370,
+    "titleExecutorFull": "Aerotique",
+    "titleTrack": "Summer on You",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/b/2/1/3/3/9b213342d32377843fffba928f43b591.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 2969707,
+    "titleExecutorFull": "Alok & Bruno Martini & Zeeba",
+    "titleTrack": "Hear Me Now",
+    "coverOriginal": "/202205/21/ee18c4e18e66f62689b613f3490305b9.jpeg",
+    "audiofile": "/202205/21/3c4e000521c3865373e5c48097e8e9aa.mp3",
+    "duration": 156,
+    "albumTitle": "Hear Me Now (Ayur Tsyrenov DFM Remix)",
+    "year": "2022"
+  },
+  {
+    "id": 1412929,
+    "titleExecutorFull": "Janieck",
+    "titleTrack": "Feel The Love",
+    "coverOriginal": "/201803/10/7103c385706a78646dae58fcbd939397.jpeg",
+    "audiofile": "/201803/10/24f6634ea798d65595e9eab661523d49.mp3",
+    "duration": 228,
+    "albumTitle": "Feel The Love (Mike Williams Remix)",
+    "year": "2016"
+  },
+  {
+    "id": 2967358,
+    "titleExecutorFull": "Keys & Copper",
+    "titleTrack": "Never Alone (feat. Ravenna Moscoso)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/1/d/a/c/7/91dac7c5f3c92d33085ce461b30d032c.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 2969600,
+    "titleExecutorFull": "Jubel",
+    "titleTrack": "Dancing in the Moonlight (feat. NEIMY)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/c/7/a/e/72c7aee97ad4fa949e140436fc24acaf.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 2974370,
+    "titleExecutorFull": "Shallou",
+    "titleTrack": "Endless (feat. The Knocks)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/0/1/6/e/2/1016e25f2a183d88f26cb83e8a0ab0f1.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 2943238,
+    "titleExecutorFull": "LVNDSCAPE & Rat City",
+    "titleTrack": "Down Under",
+    "coverOriginal": "/202003/13/1e6deaaa35429e48cf6d60239ba6a59f.jpeg",
+    "audiofile": "/202003/13/3cc5596e03b612f61ee98215f7b96285.mp3",
+    "duration": 198
+  },
+  {
+    "id": 2966441,
+    "titleExecutorFull": "Patrick Lite",
+    "titleTrack": "Come Back to Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/5/a/c/1/bf5ac1bfc9598588ebb975acc93d6b75.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 2969728,
+    "titleExecutorFull": "Jay Arrow",
+    "titleTrack": "All I Want Is You",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/2/b/0/c/322b0ccb3f3e980778768de13bc75467.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 2966379,
+    "titleExecutorFull": "Campsite Dream",
+    "titleTrack": "Don't Worry (Radio Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/6/5/e/0/8265e03ccaee4b556398992055c2ef83.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 2952409,
+    "titleExecutorFull": "Fullife",
+    "titleTrack": "Nowhere (feat. Kirrah Amosa)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/5/b/c/a/7c5bca060d97d70498c56c198811f4c8.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 2952775,
+    "titleExecutorFull": "MaUVe",
+    "titleTrack": "Slow Me Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/2/b/8/4/a82b8422badfeeb8d62e73361f372d9c.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 2956192,
+    "titleExecutorFull": "Jose Lucas",
+    "titleTrack": "Close to You (Radio Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/f/3/d/7/12f3d78cda588901388b2557b6a96497.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 3050834,
+    "titleExecutorFull": "Charlie Brennan",
+    "titleTrack": "Comfortable (EMCY Remix) [feat. Rachel Enriquez]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/f/8/4/b/8/5f84b8427eef243304f8929655d128d6.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 2953638,
+    "titleExecutorFull": "Spirit of the Wood",
+    "titleTrack": "Dusk",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/3/1/c/8/4531c82d3d4779d844886d17364b6cf3.jpg",
+    "audiofile": "",
+    "duration": 321
+  },
+  {
+    "id": 2900144,
+    "titleExecutorFull": "Sam Feldt & Alex Schulz",
+    "titleTrack": "Be My Lover",
+    "coverOriginal": "/201803/13/3e935160e3ef9f39a1b77cc19500f694.jpeg",
+    "audiofile": "/201803/13/eddc899bb1f6ed1c53295f29328d4321.mp3",
+    "duration": 123,
+    "albumTitle": "Be My Lover (Toby Green Remix)"
+  },
+  {
+    "id": 1452240,
+    "titleExecutorFull": "On June",
+    "titleTrack": "Stuck On You",
+    "coverOriginal": "/202006/23/59a7195df43a9f016c8c7e07b1ad585e.jpeg",
+    "audiofile": "/202006/23/102c4f7168f1829f47f6855fef000209.mp3",
+    "duration": 208,
+    "albumTitle": "Stuck On You",
+    "year": "2016"
+  },
+  {
+    "id": 3106889,
+    "titleExecutorFull": "Eneko Artola & Dizaro",
+    "titleTrack": "Spirit Up",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/0/5/d/c/6c05dcaead78377732db61d8c5f3fea6.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 2974369,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "Skyforest",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/b/0/2/a/14b02a7aeee470357dae20c891dbbaa6.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 2950515,
+    "titleExecutorFull": "Factuel & Provi",
+    "titleTrack": "Wild Heart (feat. Desirée Dawson)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/3/7/3/9/b0373970e4535f9128e62a3c63290731.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 2952776,
+    "titleExecutorFull": "Roosevelt",
+    "titleTrack": "Shadows (Midnight Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/b/7/4/f/2cb74f27eb5709b0d138d4bd0830e2f5.jpg",
+    "audiofile": "",
+    "duration": 445
+  },
+  {
+    "id": 2969746,
+    "titleExecutorFull": "Sam Feldt feat. Kimberly Anne",
+    "titleTrack": "Show Me Love (feat. Kimberly Anne)",
+    "coverOriginal": "/201805/20/8e6ac04b98ed630d5ab0f1c0c98245e9.jpeg",
+    "audiofile": "/201805/20/0aa62d00e3a22b12e7b3d02ef93f359b.mp3",
+    "duration": 396,
+    "albumTitle": "Show Me Love (EDX Remix)",
+    "year": "2015"
+  },
+  {
+    "id": 2966396,
+    "titleExecutorFull": "Foxa & Lewka",
+    "titleTrack": "Tell Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/3/a/a/9/493aa9fd6e9804008beefc7eb6a7e49c.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 2966382,
+    "titleExecutorFull": "Conro",
+    "titleTrack": "Without Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/0/3/c/5/ca03c588ffea07b227120032045cba4d.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 2954769,
+    "titleExecutorFull": "Fella Sleep",
+    "titleTrack": "Petó",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/7/2/c/c/e072ccccbf5976a215205c7d82101604.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 3109101,
+    "titleExecutorFull": "Zextone",
+    "titleTrack": "Never Runaway",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/6/4/6/5/b/d6465bdab1a49ab854405578f58f8508.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 2967352,
+    "titleExecutorFull": "EC Twins & Mina Tobias",
+    "titleTrack": "Smooth Operator",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/c/c/f/b/f8ccfbdb1a9a84ec1e079d04c59ee1ad.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 3069504,
+    "titleExecutorFull": "Thunder",
+    "titleTrack": "The Only",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/5/0/2/2/2850228dfd32fdde29461ce90cd5b69d.jpg",
+    "audiofile": "",
+    "duration": 123
+  },
+  {
+    "id": 2960139,
+    "titleExecutorFull": "Horn & Bermann",
+    "titleTrack": "My Way",
+    "coverOriginal": "/202003/13/a7bc87a4e0e7c9461c4d3211cf7ff6b7.jpeg",
+    "audiofile": "/202003/13/93816e375315f8da1d7d6567335facdd.mp3",
+    "duration": 270
+  },
+  {
+    "id": 2982888,
+    "titleExecutorFull": "Solven & Hysaze",
+    "titleTrack": "Summer Wave",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/1/d/1/2/b11d1228eb68b2648d1cf70c818706a1.jpg",
+    "audiofile": "",
+    "duration": 204
+  },
+  {
+    "id": 3014692,
+    "titleExecutorFull": "Luca & NVRT",
+    "titleTrack": "Twilight",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/5/0/1/c/e5501c9e5d214199834f95fd049983a7.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 2969075,
+    "titleExecutorFull": "Y.V.E. 48 & Tom Ferry",
+    "titleTrack": "Alone with You (feat. Loé) [Tom Ferry Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/f/9/a/7/0/9f9a701c9de5dbe06f67151fb61228b6.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 2976038,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "Tribe",
+    "coverOriginal": "/202005/22/1665a07d1b5ad639c63c433732985f0a.jpeg",
+    "audiofile": "/202005/22/67ee5cc0c1113847f2e03b1f627d57dc.mp3",
+    "duration": 170,
+    "albumTitle": "Tribe",
+    "year": "2020"
+  },
+  {
+    "id": 2966461,
+    "titleExecutorFull": "Tez Cadey",
+    "titleTrack": "Walls (feat. Julia Church)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/4/f/2/1/c04f215defa2014926ca0fcd6714684a.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 2994207,
+    "titleExecutorFull": "Stacey Lee May",
+    "titleTrack": "Can't Live Without You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/a/8/9/7/49a897f23ab9c0a5ae94d1d7e04b50b6.jpg",
+    "audiofile": "",
+    "duration": 130
+  },
+  {
+    "id": 2950505,
+    "titleExecutorFull": "Merrick Lowell",
+    "titleTrack": "Groovejet (feat. Anja Maverick)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/3/4/a/3/0/f34a30c81d947bdc7bf7199e5495a607.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 2953622,
+    "titleExecutorFull": "Aradon",
+    "titleTrack": "Show Me (feat. Anna Cordy)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/7/0/a/d/bd70ad94764f11c1c226cd52e23e17fb.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 3069505,
+    "titleExecutorFull": "Vanilla Sky",
+    "titleTrack": "Not Sorry",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/e/e/e/f/9/beeef90e9d91ea3cdeac68c56086bf7f.jpg",
+    "audiofile": "",
+    "duration": 140
+  },
+  {
+    "id": 2966376,
+    "titleExecutorFull": "Boonz",
+    "titleTrack": "Where's My Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/3/7/6/c/39376c226f09534effe4c2e1fcd0f025.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 2850614,
+    "titleExecutorFull": "Wolves By Night",
+    "titleTrack": "I Wanna Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/d/2/0/5/59d205045b8369edf798c5d7d7b058ef.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 2978247,
+    "titleExecutorFull": "Roxy Tones",
+    "titleTrack": "Dancing in the Corner (feat. Dominic Neill)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/0/7/c/0/7307c04ca9e2b99d3b229e550f6f827a.jpg",
+    "audiofile": "",
+    "duration": 165
+  },
+  {
+    "id": 2957107,
+    "titleExecutorFull": "Foxa & David Shane",
+    "titleTrack": "Your Everything (Camero Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/e/d/b/7/b2edb72cc530667a5a4c55e5c4b89430.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 2978246,
+    "titleExecutorFull": "Roman Müller & Matt Wills",
+    "titleTrack": "Blame (feat. Matt Wills)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/d/a/1/c/85da1cd3f657c05dcbb4dd3ffcf4bc56.jpg",
+    "audiofile": "",
+    "duration": 159
+  },
+  {
+    "id": 2969759,
+    "titleExecutorFull": "Twocolors",
+    "titleTrack": "Follow You (feat. Muringa)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/2/c/d/c/a82cdc8e648e7ba76acbed2bbcc572bf.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 3054370,
+    "titleExecutorFull": "Funky Fruit",
+    "titleTrack": "Gimme",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/8/9/b/d/bd89bd119961ee7e5cfb87fb570d580f.jpg",
+    "audiofile": "",
+    "duration": 150
+  },
+  {
+    "id": 3110446,
+    "titleExecutorFull": "Fella Sleep",
+    "titleTrack": "Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/b/d/c/a/43bdca6ebb79e76a006a6e7f23a11d8b.jpg",
+    "audiofile": "",
+    "duration": 118
+  },
+  {
+    "id": 1215316,
+    "titleExecutorFull": "Sam Feldt",
+    "titleTrack": "Been A While",
+    "coverOriginal": "/201603/4c941b9dfb0aaa11f825059d6d0bc5e6.jpg",
+    "audiofile": "/201602/545e4c4ccb4a46b55950d17ab82eef4b.mp3",
+    "duration": 161
+  },
+  {
+    "id": 2978245,
+    "titleExecutorFull": "Quentyn",
+    "titleTrack": "Machine",
+    "coverOriginal": "/202006/24/826769e0da4f51ee4d911939b9e2b77c.jpeg",
+    "audiofile": "/202006/24/df53eb695e985ed49f65afb05c9c38ee.mp3",
+    "duration": 280,
+    "albumTitle": "Enroute",
+    "year": "2021"
+  },
+  {
+    "id": 2978239,
+    "titleExecutorFull": "Broken Back",
+    "titleTrack": "Halcyon Birds",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/d/b/8/5/a/adb85a5179476997abf67e7cfa252a06.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 2976042,
+    "titleExecutorFull": "Yann Muller",
+    "titleTrack": "San Francisco",
+    "coverOriginal": "/202005/22/454fec3a16b5ef91142e5ec1f0dfe5aa.jpeg",
+    "audiofile": "/202005/22/891bbfdce9caf093259fefab614c926c.mp3",
+    "duration": 233,
+    "albumTitle": "San Francisco",
+    "year": "2019"
+  },
+  {
+    "id": 2966405,
+    "titleExecutorFull": "Jay Aliyev",
+    "titleTrack": "Move On",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/e/b/4/3/8/8eb4389d5d407c13017436ba1158f2b2.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 2981805,
+    "titleExecutorFull": "Teemid",
+    "titleTrack": "Wonderwall",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/0/5/d/b/b805db0068f53c93a64d56389efb19d5.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 2969729,
+    "titleExecutorFull": "Jonasu & Jantine",
+    "titleTrack": "Thinkin Bout You",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/9/f/5/4/c19f542e0b049e7780b4356aa35314ef.jpg",
+    "audiofile": "",
+    "duration": 151
+  },
+  {
+    "id": 2950517,
+    "titleExecutorFull": "Genevieve Somers",
+    "titleTrack": "Moon in the Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/4/0/9/3/32409307ae975cfa607a9bd9557a5b80.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 2967374,
+    "titleExecutorFull": "Basixx",
+    "titleTrack": "I Can't Help That I Miss You Now (Instrumental Version)",
+    "coverOriginal": "/202005/22/19aef87f3344b46a12595f188091049c.jpeg",
+    "audiofile": "/202005/22/b0dd3d596bfdeff71f563b431e753625.mp3",
+    "duration": 212,
+    "albumTitle": "I Can't Help That I Miss You Now",
+    "year": "2019"
+  },
+  {
+    "id": 3067479,
+    "titleExecutorFull": "Chullo & Alena Kita",
+    "titleTrack": "Promises",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/7/a/e/8/687ae8c1919a1827de2f18054ef875c2.jpg",
+    "audiofile": "",
+    "duration": 143
+  },
+  {
+    "id": 2969748,
+    "titleExecutorFull": "Sebastien",
+    "titleTrack": "Gold (feat. Bright Sparks)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/3/c/b/e/cb3cbec678d8076036706d9da1f82fc2.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 3102879,
+    "titleExecutorFull": "NSH",
+    "titleTrack": "I Miss You",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/b/0/a/1/a2b0a1949007a7fa912cc4396c36e99a.jpg",
+    "audiofile": "",
+    "duration": 151
+  },
+  {
+    "id": 2900876,
+    "titleExecutorFull": "Fakear",
+    "titleTrack": "Give Me a Sign (feat. Dana Williams)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/4/8/3/1/3/448313a903353073a7f43796a2068619.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 2954774,
+    "titleExecutorFull": "Kedam",
+    "titleTrack": "Jaded Boy",
+    "coverOriginal": "/202003/13/9c712246292b136c55c795f82428851e.jpeg",
+    "audiofile": "/202003/13/524d4c6490b3805ca44fc57675fee457.mp3",
+    "duration": 163
+  },
+  {
+    "id": 2966470,
+    "titleExecutorFull": "Wusa",
+    "titleTrack": "Lay It on the Line (feat. IIVES)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/1/5/7/5/e21575f18b46f0a93548039474426b86.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 2950569,
+    "titleExecutorFull": "Y.V.E. 48",
+    "titleTrack": "Waiting for You",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/e/a/b/f/8/deabf816d7039c6a00d972c2c780be7f.jpg",
+    "audiofile": "",
+    "duration": 152
+  },
+  {
+    "id": 2950502,
+    "titleExecutorFull": "Kandi & Fitch",
+    "titleTrack": "The World Is Yours (LVD Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/7/0/2/d/63702d639b11b780574438a5b47b452f.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 2966401,
+    "titleExecutorFull": "Ilkay Sencan",
+    "titleTrack": "No Sweat",
+    "coverOriginal": "/202004/15/639469865ef6e67975ecf077007ddf8c.jpg",
+    "audiofile": "/201911/46/4d168f604a1a01d9fbf1a7c636908a79.mp3",
+    "duration": 208
+  },
+  {
+    "id": 2952772,
+    "titleExecutorFull": "Fabich & Ferdinand Weber",
+    "titleTrack": "Somewhere",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/7/6/2/5/94762522c85ce62f034107c550f51ffc.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 2951592,
+    "titleExecutorFull": "Matt Palmer",
+    "titleTrack": "Inevitably (Punga Remix)",
+    "coverOriginal": "/202003/13/3caed7f02601bcd38999edeb6bc77d60.jpeg",
+    "audiofile": "/202003/13/cdca1127ed06456f5983e1e31b0f7c66.mp3",
+    "duration": 244
+  },
+  {
+    "id": 2971854,
+    "titleExecutorFull": "Madism & Felix Samuel",
+    "titleTrack": "Tried to Love (Tom Ferry Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/1/2/5/6/fb12564b916036264b79ffafa447b458.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 2951594,
+    "titleExecutorFull": "Oxen Butcher",
+    "titleTrack": "Nobody Dreams (feat. Syon) [Five Days Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/0/e/6/f/830e6f723ef31ed0ec0b7df91566cb3e.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 2962839,
+    "titleExecutorFull": "Vintage Culture & Rooftime",
+    "titleTrack": "I Will Find",
+    "coverOriginal": "/201903/12/c1c65f0b4e26f94f26091abf9030cd65.jpeg",
+    "audiofile": "/201903/12/834faa1cae98b77da537abad26317bbf.mp3",
+    "duration": 193
+  },
+  {
+    "id": 2950494,
+    "titleExecutorFull": "Alex Parker & Olivia Addams",
+    "titleTrack": "Love Games",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/b/e/8/b/77be8b8f1f5ec1fb249b983ebb8306db.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 2962835,
+    "titleExecutorFull": "Roxy Tones",
+    "titleTrack": "Takeaways (feat. Luli)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/d/d/5/0/77dd5027bae581841f5b67546a5a6626.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 2969727,
+    "titleExecutorFull": "Jay Aliyev",
+    "titleTrack": "Together",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/1/1/3/e/7a113edcf6ecf4e7e7e64677abb94fd0.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 2967401,
+    "titleExecutorFull": "Parachute",
+    "titleTrack": "Ocean",
+    "coverOriginal": "/201904/16/9ba8c119b005d1368680e15484a1d79b.jpeg",
+    "audiofile": "/201904/16/83ba9bab5a63f0fadbfb2faa950b3a5c.mp3",
+    "duration": 217
+  },
+  {
+    "id": 2957110,
+    "titleExecutorFull": "Klingande & Bright Sparks",
+    "titleTrack": "Amsterdam",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/7/0/f/e/5/e70fe526daeab79b038a330d2a5eafb0.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 1839905,
+    "titleExecutorFull": "Nicolas Haelg",
+    "titleTrack": "Seduction Magnet",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/3/9/4/8/3c3948dbb7608aeed5c3ee30ad450abb.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 2956207,
+    "titleExecutorFull": "Trial & Error",
+    "titleTrack": "Cried Wolf (feat. Katie Laffan)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/9/6/6/c/4/c966c4c7d0d336fa93f417e518f32c8e.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 2024014,
+    "titleExecutorFull": "Simon Field & Maye",
+    "titleTrack": "Fade",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/5/0/6/3/2c5063842aab8309ef5ffe15daaa4208.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 3110450,
+    "titleExecutorFull": "POURI X",
+    "titleTrack": "Won't Let You Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/8/c/9/4/738c94196fc5ca3437ca94c26872de03.jpg",
+    "audiofile": "",
+    "duration": 113
+  },
+  {
+    "id": 1900010,
+    "titleExecutorFull": "Felix Jaehn",
+    "titleTrack": "Ain't Nobody",
+    "coverOriginal": "/201508/8f124d8341a4b4aa8a0e5622bd61e3bb.jpg",
+    "audiofile": "/201508/363611181c10120a0e579adf1a18391e.mp3",
+    "duration": 181
+  },
+  {
+    "id": 2966460,
+    "titleExecutorFull": "Tep No",
+    "titleTrack": "Fighting",
+    "coverOriginal": "/202003/13/5305ecea529e08d2876d7b108c1882a2.jpeg",
+    "audiofile": "/202003/13/e2384395856930c281cf837998f78526.mp3",
+    "duration": 197
+  },
+  {
+    "id": 2980985,
+    "titleExecutorFull": "Nicolas Haelg & Adon",
+    "titleTrack": "Small Things",
+    "coverOriginal": "/202006/26/ae788d00f9e4837f4ddcf674a8fdd68c.jpeg",
+    "audiofile": "/202006/26/411d47323ced08b049627982cf8480fe.mp3",
+    "duration": 170,
+    "albumTitle": "Small Things",
+    "year": "2020"
+  },
+  {
+    "id": 3022058,
+    "titleExecutorFull": "Tullio",
+    "titleTrack": "Over and Over (feat. Lola Rhodes)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/3/b/1/8/753b1853309f0ec4efb0f94940c56cd1.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 2950506,
+    "titleExecutorFull": "Nikolas Miyakis",
+    "titleTrack": "Miss You When You’re Gone (feat. Anja)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/8/2/9/1/0782911876fd2079e17f534058a72a0f.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 2969742,
+    "titleExecutorFull": "Rufus Du Sol",
+    "titleTrack": "Until the Sun Needs to Rise",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/8/7/a/6/e087a64160eda2fa4cfd31dcdf7843d7.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 2962095,
+    "titleExecutorFull": "Embody feat. Jack Hawitt",
+    "titleTrack": "Without You (Feat. Jack Hawitt)",
+    "coverOriginal": "/201805/20/e030983184409f1d224d75a13c803588.jpeg",
+    "audiofile": "/201809/39/85a03e9e6d8b457ee8222493e52cc4d2.mp3",
+    "duration": 178,
+    "albumTitle": "Lost & Found - EP",
+    "year": "2017"
+  },
+  {
+    "id": 2976041,
+    "titleExecutorFull": "Y.V.E. 48",
+    "titleTrack": "Holding On",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/d/b/5/5/a2db55539bcb43da567bf062e763f66c.jpg",
+    "audiofile": "",
+    "duration": 158
+  },
+  {
+    "id": 2969714,
+    "titleExecutorFull": "Campsite Dream",
+    "titleTrack": "Lean On",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/8/f/a/8/008fa8da34cab9727430797a20b67712.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 2979541,
+    "titleExecutorFull": "Seinabo Sey",
+    "titleTrack": "Younger (Kygo Remix / Bonus Track)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/2/7/2/5/49272524eae240686e78d954e6a36b51.jpg",
+    "audiofile": "",
+    "duration": 351
+  },
+  {
+    "id": 2960676,
+    "titleExecutorFull": "Pillows & Ez Quew",
+    "titleTrack": "Taped Up Pieces",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/5/4/4/3/515443419f965d48f5fc7dfa54158fd1.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 2950563,
+    "titleExecutorFull": "Trial & Error & Kate Grimes",
+    "titleTrack": "To the Sea",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/b/6/b/8/00b6b866a980b4a8400c9d0de0297ecd.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 3002961,
+    "titleExecutorFull": "Ninski, COOL KICKS & Nino Lucarelli",
+    "titleTrack": "Speeding",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/d/8/6/f/f/2d86ff171d9a2c33132894ce16f56bca.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 2952404,
+    "titleExecutorFull": "Y.V.E. 48 feat. Hier",
+    "titleTrack": "Better Off Alone (feat. Hier)",
+    "coverOriginal": "/202001/02/cb7c39e7f21ce9b4c3e232d9f460074f.jpeg",
+    "audiofile": "/202001/02/aa8608281c44fff2fdf2a94a44871f64.mp3",
+    "duration": 170
+  },
+  {
+    "id": 2960666,
+    "titleExecutorFull": "Diviners",
+    "titleTrack": "Don't Blame (feat. NO.Stalg1a)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/6/9/9/6/016996fa838af16d3491a90df3afd4aa.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 3102878,
+    "titleExecutorFull": "MVCA",
+    "titleTrack": "Sweet Young Love (feat. Sleo)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/2/b/b/7/a22bb70415910968d662776b2554fbaf.jpg",
+    "audiofile": "",
+    "duration": 151
+  },
+  {
+    "id": 2967405,
+    "titleExecutorFull": "Satin Jackets & Panama",
+    "titleTrack": "Electric Blue",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/3/8/4/e/6b384e278d8eff4ad58f567687020a13.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 2954783,
+    "titleExecutorFull": "Wusa",
+    "titleTrack": "Safe and Sound (feat. IIVES)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/0/8/1/a/7c081a0c9133508867927b526cb34b5b.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 2950495,
+    "titleExecutorFull": "Alexis Mayer",
+    "titleTrack": "Through the Barricades (Highpass Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/4/b/1/6/eb4b16b58250e23e9067ebb464bbc235.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 2969739,
+    "titleExecutorFull": "Max Joni & Dayne S",
+    "titleTrack": "A Friend",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/d/6/b/a/9dd6ba903d74d74dcd06922f4f6dff96.jpg",
+    "audiofile": "",
+    "duration": 352
+  },
+  {
+    "id": 2904597,
+    "titleExecutorFull": "Shy Martin",
+    "titleTrack": "Forget To Forget",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/8/2/e/a/db82ea936156c7a917c2cb08ff826a23.png",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 2998985,
+    "titleExecutorFull": "Gianni Blu",
+    "titleTrack": "What It Feels Like (feat. Mingue)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/7/5/2/9/ee7529a09932964049235331624a79cf.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 2950522,
+    "titleExecutorFull": "Henri Purnell & Nathan Croma",
+    "titleTrack": "True Lover (Revelries Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/a/9/6/9/dfa969f82a04216e56920552b02383be.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 1973580,
+    "titleExecutorFull": "Tourist",
+    "titleTrack": "We Stayed Up All Night (feat. Ardyn)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/5/9/8/a/9/3598a90cb8409a5bf80660f6c9c9dcd0.png",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 2957438,
+    "titleExecutorFull": "Jack Trades & Kayrae",
+    "titleTrack": "Sideways",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/f/f/e/2/5/9ffe2585d86aa0a4b935b3259987c457.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 2965530,
+    "titleExecutorFull": "Kygo & Avicii & Sandro Cavazza",
+    "titleTrack": "Forever Yours (Avicii Tribute)",
+    "coverOriginal": "/202008/34/e993cc7b0ed54dbdfe8a4d89e713c0d8.jpeg",
+    "audiofile": "/202008/34/42c03d5a7c4599ce968d10130b41581d.mp3",
+    "duration": 189,
+    "albumTitle": "Forever Yours (Avicii Tribute)",
+    "year": "2020"
+  },
+  {
+    "id": 2961555,
+    "titleExecutorFull": "Mika Olson",
+    "titleTrack": "Drift Away (Alex Hook Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/e/8/b/7/d9e8b7914feae832481d98e11e4a4acc.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 2966105,
+    "titleExecutorFull": "Lonely in the Rain",
+    "titleTrack": "Stronger (feat. Feather/Feather)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/6/f/1/6/ee6f16666489629c3dfd4a2c4a417f61.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 2966466,
+    "titleExecutorFull": "Vijay & Sofia & Notte",
+    "titleTrack": "Sunshine (feat. Josefyn)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/f/0/9/6/c/ef096cccd0223dcb705ba495d5312a27.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 1818968,
+    "titleExecutorFull": "Klingande",
+    "titleTrack": "Jubel",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/5/1/4/5/0451454e269e16a2fda3cf22fd1b8164.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 2997617,
+    "titleExecutorFull": "Brendan Mills",
+    "titleTrack": "Over (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/4/9/2/c/e2492c8a81f9612178a4d451170f21dd.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 2950551,
+    "titleExecutorFull": "Patrick Lite",
+    "titleTrack": "Big Five",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/0/9/4/3/1c0943dbceee02296563e6a1526abf94.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 2966411,
+    "titleExecutorFull": "Lonely in the Rain & Dovicente",
+    "titleTrack": "On & On (feat. EST)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/f/8/9/0/30f8903499078f7820c39f1bc3cedfe7.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 2966404,
+    "titleExecutorFull": "Jamie Brown",
+    "titleTrack": "Follow You (Tep No Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/1/8/1/1/6e1811db08a1c042c783433670ced119.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 2960674,
+    "titleExecutorFull": "Navara",
+    "titleTrack": "Porque Te Vas (Highpass Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/9/5/0/e/74950e2d0257fa3b5eac600a1d240a8d.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 2970659,
+    "titleExecutorFull": "Jubel",
+    "titleTrack": "Teenage Minds",
+    "coverOriginal": "/201902/08/de9780b0b112291a1e0cbdf2470e01f8.jpeg",
+    "audiofile": "/201902/08/5672482bda6f8e102aed04d250198f8e.mp3",
+    "duration": 185
+  },
+  {
+    "id": 1026089,
+    "titleExecutorFull": "Ryan Stapleton",
+    "titleTrack": "Vibrate Your Body (Bergs Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/4/0/f/b/c340fbdef7b2435efd6289d01b0603bd.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 971605,
+    "titleExecutorFull": "Deep Chills",
+    "titleTrack": "Lighthearted",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/5/f/f/d/785ffd5de402154d05f0ea3d717af499.png",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 2966392,
+    "titleExecutorFull": "Elderbrook",
+    "titleTrack": "Bird Song",
+    "coverOriginal": "/201812/52/a1474d95c8e4a7dd445ac3019c91a49e.jpeg",
+    "audiofile": "/201812/52/30519f70181a29f98321459bca2fa295.mp3",
+    "duration": 179
+  },
+  {
+    "id": 3071355,
+    "titleExecutorFull": "Wavey",
+    "titleTrack": "Keep Lovin You",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/3/0/1/1/d5301117fa261ce5264c84e19a978d31.jpg",
+    "audiofile": "",
+    "duration": 135
+  },
+  {
+    "id": 2950549,
+    "titleExecutorFull": "Odd Riddance",
+    "titleTrack": "Siloh",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/b/c/4/8/80bc48d44dee63ffef9dbc88ebb9fcbf.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 2972763,
+    "titleExecutorFull": "Illenium & Ekali feat. Chloe Angelides",
+    "titleTrack": "Hard To Say Goodbye (feat. Chloe Angelides) [Tep No Remix]",
+    "coverOriginal": "/202003/13/b2bbc0664322974d3494de831d279a32.jpeg",
+    "audiofile": "/202003/13/5569e4a2df92ea748e4499b627324af2.mp3",
+    "duration": 252
+  },
+  {
+    "id": 3073635,
+    "titleExecutorFull": "Wavey",
+    "titleTrack": "Sunshine",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/d/b/1/f/b/cdb1fba01a2c49d0cd46d3bee1ef4c9c.jpg",
+    "audiofile": "",
+    "duration": 137
+  },
+  {
+    "id": 2960610,
+    "titleExecutorFull": "Tiesto feat. Stevie Appleton",
+    "titleTrack": "BLUE (feat. Stevie Appleton)",
+    "coverOriginal": "/202002/09/5a62625b2647a80e7d6940f23839f136.jpeg",
+    "audiofile": "/202002/09/6451c96c5658ee1d048f84d0b98a9f27.mp3",
+    "duration": 165,
+    "albumTitle": "BLUE",
+    "year": "2020"
+  },
+  {
+    "id": 2967372,
+    "titleExecutorFull": "Alex Schulz",
+    "titleTrack": "We Could Be Anything",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/f/8/8/0/a1f880cf49929d66afcb46461cf42497.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 3084641,
+    "titleExecutorFull": "Mako & Rat City",
+    "titleTrack": "Run for Your Life (feat. Natalola) [Attom Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/8/f/2/f/2a8f2f0b7448b9db0f6fe998e4a4cf67.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 2966436,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "Find You (Adon Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/f/0/2/b/c/3f02bc48c5c24a2226dd237d75d6b790.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 2950323,
+    "titleExecutorFull": "Adon",
+    "titleTrack": "About Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/f/b/1/5/9/9fb159cbbb0ac8c1dfbf2699a5e56ad5.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 3109098,
+    "titleExecutorFull": "Bolier feat. Will Church",
+    "titleTrack": "Messed Up (feat. Will Church)",
+    "coverOriginal": "/202007/30/4d630cdc3ff44dc5b5b33bff76042dd0.jpeg",
+    "audiofile": "/202007/30/67a905ae7bdc232e3cd706ff76cb6261.mp3",
+    "duration": 154,
+    "albumTitle": "Messed Up - Single",
+    "year": "2020"
+  },
+  {
+    "id": 2952774,
+    "titleExecutorFull": "Mowe",
+    "titleTrack": "Skyline",
+    "coverOriginal": "/202006/23/1f426da655952c41728f5564778f6c39.jpeg",
+    "audiofile": "/202006/23/e173e7ddccc69897a7278f5c0cfc02c1.mp3",
+    "duration": 162,
+    "albumTitle": "Skyline",
+    "year": "2017"
+  },
+  {
+    "id": 2966431,
+    "titleExecutorFull": "Nlsn",
+    "titleTrack": "Like Lovers Do (feat. Bonny Lauren)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/2/3/5/c/13235ce957cfdc70de713a53cd87684e.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 2943239,
+    "titleExecutorFull": "Marcus James & Xysm",
+    "titleTrack": "Ghosts (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/8/4/e/b/ba84eb12e8cac719eaf0523bbc21ce94.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 2994204,
+    "titleExecutorFull": "SAVI MINDS",
+    "titleTrack": "Lazy",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/e/c/a/0/26eca0de158cc455d89c61b4931b11f7.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 2952408,
+    "titleExecutorFull": "Erlando",
+    "titleTrack": "Monday",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/0/8/7/c/11087cb31fc37b37c72ee43b8c0a825a.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 3014556,
+    "titleExecutorFull": "Jubel",
+    "titleTrack": "Weekend Vibe (Alle Farben Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/a/3/f/2/00a3f2d2e973a7c6badab5a09bb8ce6f.jpg",
+    "audiofile": "",
+    "duration": 159
+  },
+  {
+    "id": 2992202,
+    "titleExecutorFull": "Lost Frequencies & Mathieu Koss",
+    "titleTrack": "Don't Leave Me Now",
+    "coverOriginal": "/202008/33/26e3c2e6868b1de0c0bbcabc4ecb4841.png",
+    "audiofile": "/202008/33/4026d92ad1b91541e5fb0e849485b77e.mp3",
+    "duration": 193,
+    "albumTitle": "Cup Of Beats",
+    "year": "2020"
+  },
+  {
+    "id": 2950567,
+    "titleExecutorFull": "Wave Wave",
+    "titleTrack": "Into the Sea (feat. HILLA)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/e/e/d/0/c3eed0ab7179df1ed3f0ed36844af8e3.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 2969741,
+    "titleExecutorFull": "Nathan Goshen",
+    "titleTrack": "Thinking About It (Let It Go) [KVR Remix]",
+    "coverOriginal": "/201811/46/2137831fe615c0d2ddfaad4713417578.jpeg",
+    "audiofile": "/201811/46/2e657d68c9ec90ee9a502f96ae8d071f.mp3",
+    "duration": 181,
+    "albumTitle": "Thinking About It (Let It Go) [KVR Remix] - Single",
+    "year": "2016"
+  },
+  {
+    "id": 2945386,
+    "titleExecutorFull": "Nexeri, November Lights",
+    "titleTrack": "You & I",
+    "coverOriginal": "/202005/22/d4f0e93cc8df213b25f6c800b3614d94.jpeg",
+    "audiofile": "/202005/22/3a7b5ed5d914da4580f0e9435a6a5daa.mp3",
+    "duration": 207,
+    "albumTitle": "You & I (feat. November Lights) [Remixes]",
+    "year": "2019"
+  },
+  {
+    "id": 2972903,
+    "titleExecutorFull": "Deepend",
+    "titleTrack": "Desire (feat. She Keeps Bees)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/4/6/d/1/8746d1f4a69b8f1bf10c29e962148b7b.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 2956183,
+    "titleExecutorFull": "BRÅVO & Willemijn May",
+    "titleTrack": "Perfect Pretenders",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/9/5/9/6/0/f95960b3bd523a43c987488e86526542.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 2962829,
+    "titleExecutorFull": "LeXxìv & Trosk",
+    "titleTrack": "Late Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/6/c/9/d/776c9d42a533650aae00be7b569c03b2.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 2971851,
+    "titleExecutorFull": "nourii",
+    "titleTrack": "Traffic (feat. Axel Ehnström)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/7/8/8/7/2478874585380935f3e3f1755b43c97e.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 3020282,
+    "titleExecutorFull": "Super-Hi & Neeka",
+    "titleTrack": "Following The Sun",
+    "coverOriginal": "/202101/04/ce2c94825d4224ff59d9302963dd4a89.png",
+    "audiofile": "/202101/04/294b2bd15a615a06c79482cc18a0bb58.mp3",
+    "duration": 203
+  },
+  {
+    "id": 2936387,
+    "titleExecutorFull": "Satin Jackets",
+    "titleTrack": "Just Like You (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/d/b/4/2/40db42fd76c6a264866232087bffb933.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2950498,
+    "titleExecutorFull": "Avicii",
+    "titleTrack": "Heaven",
+    "coverOriginal": "/201908/35/fd66a5464eb7c780a1452c5887390ea4.jpeg",
+    "audiofile": "/201908/35/ed83dbce107ed2184eda107ebec6751e.mp3",
+    "duration": 129
+  },
+  {
+    "id": 3016854,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "I Don't Need You",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/1/8/5/9/6c1859240aa6c276b543169198d46202.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 2979540,
+    "titleExecutorFull": "Saco",
+    "titleTrack": "Take Me Home (feat. Sebastiën)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/f/a/e/9/5/8fae9597b778faef44020651f273e1e6.jpg",
+    "audiofile": "",
+    "duration": 171
+  },
+  {
+    "id": 1403908,
+    "titleExecutorFull": "A R I Z O N A",
+    "titleTrack": "I Was Wrong (Robin Schulz Remix)",
+    "coverOriginal": "/201607/ce2939c17618329db59d5da7ae2cdff3.jpg",
+    "audiofile": "/201607/a1ce7bebf09cc118aeafc38054c3ee93.mp3",
+    "duration": 211
+  },
+  {
+    "id": 3004692,
+    "titleExecutorFull": "Lulleaux",
+    "titleTrack": "Fade Into the Sun (Radio Edit) [feat. Duncan de Moor]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/e/9/0/2/7de902f8e795944ecf202f35b3c617ad.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 2951587,
+    "titleExecutorFull": "Lost Frequencies",
+    "titleTrack": "Beat of My Heart (feat. Love Harder)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/c/5/b/a/d9c5ba1f19b46b96e5744957ba72c1a8.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 2978242,
+    "titleExecutorFull": "Magic Wand",
+    "titleTrack": "Sunset (feat. Emma Carn)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/4/7/b/0/5547b0ca43c9bce0431f38904fb041c7.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 3101357,
+    "titleExecutorFull": "Sylow & Pierre Leck",
+    "titleTrack": "Your Life (feat. Dean Robert)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/c/6/1/5/02c61536815aff1812c226550331cc50.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 2953635,
+    "titleExecutorFull": "Robbie Koex & Michel Fannoun",
+    "titleTrack": "Summer Forever",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/4/3/e/9/4743e9c6af4b9643a6e5ae05e1bfe044.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 2957433,
+    "titleExecutorFull": "Eric-e",
+    "titleTrack": "Follow Me (feat. Pousette & Anja Lee)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/b/2/4/c/40b24c22130d5070d9cfc5201b64e36d.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 2976035,
+    "titleExecutorFull": "Lucas Estrada & Henri Purnell & NEIMY",
+    "titleTrack": "In My Fantasy",
+    "coverOriginal": "/202006/26/4d965833d4df3307b2491638f7ca5bef.jpeg",
+    "audiofile": "/202006/26/b9dcc5c11bb3b4424d2afd89dff5818a.mp3",
+    "duration": 168,
+    "albumTitle": "In My Fantasy",
+    "year": "2020"
+  },
+  {
+    "id": 2969732,
+    "titleExecutorFull": "Klangkarussell",
+    "titleTrack": "Moments (feat. Will Heard)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/0/c/9/8/7d0c9809c42bba06e90443026be3c78d.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 2914623,
+    "titleExecutorFull": "Deepend",
+    "titleTrack": "Only Love",
+    "coverOriginal": "/201812/51/770787fd387ae5df2b4a8e37708c9edb.jpeg",
+    "audiofile": "/201812/51/9efbc6165248f5457f3a23deda9d5062.mp3",
+    "duration": 169
+  },
+  {
+    "id": 1030154,
+    "titleExecutorFull": "Charming Horses",
+    "titleTrack": "One Step Ahead (ft Jona Bird)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/9/f/1/2/129f12395cc513022a4eb0073d1a39fa.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 2967361,
+    "titleExecutorFull": "Midi Matilda",
+    "titleTrack": "Killer You Want",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/b/7/2/3/66b7230149dec43ece68721d73c6c7f1.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 2969725,
+    "titleExecutorFull": "Gamper & Dadoni",
+    "titleTrack": "Here to Love You",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/a/d/3/7/f4ad378d5c583c3ad40c3555cf5811b3.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 2950504,
+    "titleExecutorFull": "Mary Bonfanti",
+    "titleTrack": "Things We Could Do (Daydream Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/c/1/9/3/42c19336fdfbb315969254796ecded25.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 2936063,
+    "titleExecutorFull": "Revelries & Sam Smyers & Oktavian",
+    "titleTrack": "Don't Think Twice",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/2/4/0/f/54240f8a722e4ffc64e7d11de777aac8.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 2986111,
+    "titleExecutorFull": "MaUVe",
+    "titleTrack": "1984",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/c/4/4/3/2ec443932c8a9e36137d62d4fff168f4.jpg",
+    "audiofile": "",
+    "duration": 157
+  },
+  {
+    "id": 2901057,
+    "titleExecutorFull": "NoMBe vs Sonny Alven",
+    "titleTrack": "California Girls (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/0/e/3/7/a90e37a031d524ef677e7aff5632646a.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 2969721,
+    "titleExecutorFull": "Embody feat. Camden Cox",
+    "titleTrack": "Dreamin' (feat. Camden Cox)",
+    "coverOriginal": "/201805/20/b464bb24fd2ddb644f31760671986a45.jpeg",
+    "audiofile": "/201805/20/d96e458c84021d6148ac4321c5412d84.mp3",
+    "duration": 208,
+    "albumTitle": "Dreamin' (feat. Camden Cox) - Single",
+    "year": "2016"
+  },
+  {
+    "id": 2994195,
+    "titleExecutorFull": "M A I S Ø N & CILVR",
+    "titleTrack": "Moon & Back",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/3/7/7/2/3937723a58765f988956aa59c27912f7.jpg",
+    "audiofile": "",
+    "duration": 158
+  },
+  {
+    "id": 3110451,
+    "titleExecutorFull": "Thom Merlin & Andrea Hamilton",
+    "titleTrack": "No One Hurries Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/a/e/7/a/a/5ae7aa8f7a14f0f453e757addaa726bd.jpg",
+    "audiofile": "",
+    "duration": 156
+  },
+  {
+    "id": 2956185,
+    "titleExecutorFull": "Daniel Glaven",
+    "titleTrack": "One Day (feat. Eredaze)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/a/9/1/6/b4a9160c59e4f1cf5873917ddba7e738.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 2950503,
+    "titleExecutorFull": "LUXXURY, Scavenger Hunt & Future Disco",
+    "titleTrack": "Another Lifetime (Future Disco Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/d/1/a/3/4/2d1a34fc379f6352bc2c0c83f7f1ee49.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 2951589,
+    "titleExecutorFull": "LU2VYK",
+    "titleTrack": "Save Me (feat. Abi F Jones)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/3/1/4/1/0131410b0dd9e85fcf2097477adf679f.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 2906915,
+    "titleExecutorFull": "Blue Azul",
+    "titleTrack": "Ain't Show Your Love (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/a/7/1/5/b2a715bb711ab06822bcaf07fde74d51.png",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 2966416,
+    "titleExecutorFull": "Lu2vyk & Madison Gold",
+    "titleTrack": "Take Me Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/3/1/4/1/0131410b0dd9e85fcf2097477adf679f.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 2951606,
+    "titleExecutorFull": "Sylvain Armand",
+    "titleTrack": "Silence",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/2/7/7/a/8c277af9081a74c83df934c0058b6598.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 2966414,
+    "titleExecutorFull": "Lovers & Poets",
+    "titleTrack": "Nevergonnastop",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/4/6/5/2/2646525ab8d5131b0866e69307084ad7.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 2972766,
+    "titleExecutorFull": "Sander W.",
+    "titleTrack": "So Down (feat. Coline)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/3/4/e/e/8b34eec38b25c0061e053e69bde1a870.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 3086221,
+    "titleExecutorFull": "Wavey",
+    "titleTrack": "Days",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/a/8/9/e/e3a89e9bd1bae976266aa1d8fd3e6e83.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 2950529,
+    "titleExecutorFull": "Kygo & Rita Ora",
+    "titleTrack": "Carry On (From “POKÉMON Detective Pikachu”)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/e/4/f/d/72e4fd714ff70e20689598eb0d91a29e.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 2954773,
+    "titleExecutorFull": "Joachim Pastor",
+    "titleTrack": "Wayfaring Stranger (AKA AKA & Thalstroem Remix) [feat. Florence Bird]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/c/5/b/0/97c5b0549ca9024b198b0cb9c23a68cd.jpg",
+    "audiofile": "",
+    "duration": 393
+  },
+  {
+    "id": 2958526,
+    "titleExecutorFull": "Nexeri & Max Oazo feat. Lola Rhodes",
+    "titleTrack": "Good Time (feat. Lola Rhodes)",
+    "coverOriginal": "/201906/26/8ba50e2f05da4b6d67a283b7488e7e81.jpeg",
+    "audiofile": "/201906/26/9a06021801ac2a5fc7d94d239a0f6e6d.mp3",
+    "duration": 204
+  },
+  {
+    "id": 3094518,
+    "titleExecutorFull": "Anthony Keyrouz, Sax & Elsy",
+    "titleTrack": "Aestas",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/2/c/4/5/6a2c45ed9f0c46a0c5b2f32ed74fcac5.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 2966138,
+    "titleExecutorFull": "Refeci & Lucas Marx",
+    "titleTrack": "There For You",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/0/e/8/b/bf0e8b846f2fd0b075519c74f70882ea.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 3104888,
+    "titleExecutorFull": "Regard",
+    "titleTrack": "No One Like You (feat. Scarlett Quinn)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/1/1/1/0/6f11107713498a91fbb16edf89733c46.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 2906583,
+    "titleExecutorFull": "Lu2Vyk & JeX",
+    "titleTrack": "Fantasy (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/9/3/3/0/60933007c92aa5697922da2070d63313.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 2996073,
+    "titleExecutorFull": "Felix Cartal & Lights",
+    "titleTrack": "Love Me (Felix Cartal's Chill Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/f/b/1/7/0efb1758601f1eb620f98a42083e91f6.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 2951582,
+    "titleExecutorFull": "Hilow",
+    "titleTrack": "Safe (feat. Zekt)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/f/3/7/a/2/3f37a2dc9ca9f23856166cd9feda3c7f.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 2969737,
+    "titleExecutorFull": "Lost Frequencies feat. Sandro Cavazza",
+    "titleTrack": "Beautiful Life (feat. Sandro Cavazza)",
+    "coverOriginal": "/201610/40/3bd0e1677d16e819a0721284ef9be7e3.jpeg",
+    "audiofile": "/201610/40/9329961b3937f80ee4e6f66cd75c47ed.mp3",
+    "duration": 244
+  },
+  {
+    "id": 2958521,
+    "titleExecutorFull": "Jealous Friend",
+    "titleTrack": "Who's Gonna Love You (feat. Zagata)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/a/3/9/2/0ea3921c2c42b7c2954c7a73c61a381e.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 2950558,
+    "titleExecutorFull": "Sam Feldt & Deepend feat. Teemu",
+    "titleTrack": "Runaways (feat. Teemu)",
+    "coverOriginal": "/201802/06/6be3d0c5590846f68dc8c0ce08ca6d4f.jpeg",
+    "audiofile": "/201802/06/3a3705136548f9afb214fa1701673ff7.mp3",
+    "duration": 174,
+    "albumTitle": "Runaways",
+    "year": "2016"
+  },
+  {
+    "id": 2950554,
+    "titleExecutorFull": "Lstn & Rohn Dahlberg",
+    "titleTrack": "Away from There",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/8/4/a/6/6584a6a9d66e8329199801a65fc35924.jpg",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 3079283,
+    "titleExecutorFull": "MaUVe",
+    "titleTrack": "Travel",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/7/6/2/6/f276264c168736215eb55fc5202f0093.jpg",
+    "audiofile": "",
+    "duration": 143
+  },
+  {
+    "id": 2950512,
+    "titleExecutorFull": "DLMT",
+    "titleTrack": "Younger (feat. Kopa)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/a/8/8/6/60a88604411eecc2bc5fcd8f3dd3a552.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 3035452,
+    "titleExecutorFull": "Gamper & Dadoni",
+    "titleTrack": "Heavy Heart (feat. Mark Wilkinson)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/4/4/c/0/8/d44c08e7df0e997ed491892d4b793a30.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 1247332,
+    "titleExecutorFull": "Redondo & Boiler Feat. She Keeps Bees",
+    "titleTrack": "Every Single Piece (Original)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/d/6/9/7/15d697325992e63dda34023200cf1592.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 3109099,
+    "titleExecutorFull": "Sistek",
+    "titleTrack": "Combine (feat. TDOR)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/3/5/3/9/4b353917e3fbf677fe5d0e130277f843.jpg",
+    "audiofile": "",
+    "duration": 156
+  },
+  {
+    "id": 2966452,
+    "titleExecutorFull": "Shavi",
+    "titleTrack": "We Were Young",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/c/7/3/d/7cc73d0281855df3420b1cf91eac6a11.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 2957407,
+    "titleExecutorFull": "Adon, Together Alone & Emilia Sonate",
+    "titleTrack": "Tell Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/5/f/c/c/2e5fcca3943db1a65a629159cca4c5aa.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 2966378,
+    "titleExecutorFull": "Bruno Martini, New Hope Club",
+    "titleTrack": "Somebody That You Loved (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/7/b/2/3/5/c7b235ac691ba4a79cf8e09349d8ba96.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 2966475,
+    "titleExecutorFull": "Dvine",
+    "titleTrack": "Ever After",
+    "coverOriginal": "/202005/22/7be1777647f5f5545fab0a89d69b1897.jpeg",
+    "audiofile": "/202005/22/02d331d04c212b2cf93c2d9ff804a2d5.mp3",
+    "duration": 225,
+    "albumTitle": "Confessions",
+    "year": "2019"
+  },
+  {
+    "id": 2950539,
+    "titleExecutorFull": "MVCA",
+    "titleTrack": "Make You Stay (feat. Nothing In Common)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/d/3/7/a/7cd37a50a1b6a929fef6de76ad6b4f29.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 2966473,
+    "titleExecutorFull": "Yann Muller",
+    "titleTrack": "California Dreamin'",
+    "coverOriginal": "/201910/42/d40a246ed287f90c1a47fb7c53d84832.jpeg",
+    "audiofile": "/201910/42/93866fbae35febc966c7640936782580.mp3",
+    "duration": 252
+  },
+  {
+    "id": 2954770,
+    "titleExecutorFull": "Forester & MADELINE",
+    "titleTrack": "Neon Lights",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/2/8/d/4/a828d4929347fe29c57ff1e5888e24f3.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 2775014,
+    "titleExecutorFull": "Sébastien, Boy Tedson",
+    "titleTrack": "Music in You",
+    "coverOriginal": "/202006/23/eb2fa58e789f1cd5095cc553678da345.jpeg",
+    "audiofile": "/202006/23/eb9e91fb886641704dd4927aa7f6d1ab.mp3",
+    "duration": 182,
+    "albumTitle": "Music in You",
+    "year": "2016"
+  },
+  {
+    "id": 2951601,
+    "titleExecutorFull": "Sean Blanc",
+    "titleTrack": "Deeper Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/c/7/7/f/0fc77fdb1fdec0d62e1dfdbcad295bb2.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 2996075,
+    "titleExecutorFull": "Lstn & Lust",
+    "titleTrack": "Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/7/9/2/c/bd792cb658dd1859365b08690d699f02.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 956184,
+    "titleExecutorFull": "Nicolas Haelg",
+    "titleTrack": "Seduction Magnet (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/d/2/8/5/28d285120773373f14424feca0c10692.jpg",
+    "audiofile": "",
+    "duration": 279
+  },
+  {
+    "id": 2967296,
+    "titleExecutorFull": "George FitzGerald & Lil Silva",
+    "titleTrack": "Roll Back (Tokimonsta Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/c/8/a/6/bcc8a658dafcb80ecb96a1f3e0e70adf.jpg",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 2980982,
+    "titleExecutorFull": "Kanita",
+    "titleTrack": "Don't Let Me Go (Gon Haziri Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/1/c/2/e/971c2eab9c1e50959d83393ce4392f81.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 2966398,
+    "titleExecutorFull": "Giants' Nest",
+    "titleTrack": "Violet Breeze",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/e/3/4/9/c1e349f9dd5e55341da1db6cfcaa35fc.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 2979535,
+    "titleExecutorFull": "Cape Cub",
+    "titleTrack": "Swim (Rami Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/c/8/5/5/01c855b6b3f7d97124ba31141ac8464f.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 3029415,
+    "titleExecutorFull": "UNDRESSD & Ellie May",
+    "titleTrack": "Forever Young",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/4/3/0/8/2943084f0b3fa323e5e858b174e4e3c7.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 3067478,
+    "titleExecutorFull": "Cal1 & L'essay",
+    "titleTrack": "Someday We'll Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/f/5/5/a/8/ef55a890bc870d37084c07edb8311510.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 2967368,
+    "titleExecutorFull": "iamnotshane",
+    "titleTrack": "Back To You",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/1/5/7/0/a41570025930d5d47e6ba02f861bda2a.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 2960664,
+    "titleExecutorFull": "Avicii feat. Joe Janiak",
+    "titleTrack": "Bad Reputation (feat. Joe Janiak)",
+    "coverOriginal": "/201906/24/539b164067de81464b9de9681985550a.jpeg",
+    "audiofile": "/201906/24/5d59fed69ff1f62c4b858b9519bbdeee.mp3",
+    "duration": 200,
+    "albumTitle": "TIM",
+    "year": "2019"
+  },
+  {
+    "id": 2969713,
+    "titleExecutorFull": "Bolier & Mingue",
+    "titleTrack": "Riverbank",
+    "coverOriginal": "/201806/23/34044f1aac367bc95f5548f433e63983.jpeg",
+    "audiofile": "/201806/23/211ec983785b3bb613ca88d82bcc6f89.mp3",
+    "duration": 265,
+    "albumTitle": "Riverbank",
+    "year": "2016"
+  },
+  {
+    "id": 2966386,
+    "titleExecutorFull": "Deep Chills",
+    "titleTrack": "Blinded (feat. Emma Carn)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/d/6/d/2/3ed6d261908ab77f8c64436a52b750fb.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 957330,
+    "titleExecutorFull": "RaeVE",
+    "titleTrack": "The Sweetest Sin (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/d/c/5/0/f7dc50ceb000e3e99c94979e6c1dc4f0.jpg",
+    "audiofile": "",
+    "duration": 337
+  },
+  {
+    "id": 3067481,
+    "titleExecutorFull": "Teemid & LissA",
+    "titleTrack": "Somewhere Only We Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/b/3/0/e/3cb30e2b2215005c1faf2c9d111052f1.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 3029403,
+    "titleExecutorFull": "Brieuc & Gregor Potter feat. Maline",
+    "titleTrack": "Dive (feat. Maline)",
+    "coverOriginal": "/202003/13/e655a8f92f3b622e7a820a6d18a85a39.jpeg",
+    "audiofile": "/202003/13/056cda4ca635f161a856b82ef0e406fe.mp3",
+    "duration": 257
+  },
+  {
+    "id": 2969708,
+    "titleExecutorFull": "Angara",
+    "titleTrack": "Side Roads",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/a/e/1/d/1dae1d2c573547deaffeba4b64e73cd5.jpg",
+    "audiofile": "",
+    "duration": 332
+  },
+  {
+    "id": 2950553,
+    "titleExecutorFull": "longstoryshort",
+    "titleTrack": "Both Sides (feat. Xavier White)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/c/0/6/9/3/0c0693402a0a70580593d095f4f627a5.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 3086220,
+    "titleExecutorFull": "Nimus",
+    "titleTrack": "Who You Are (feat. Toonice)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/d/c/9/a/d3dc9ae42e2576e91672684753715695.jpg",
+    "audiofile": "",
+    "duration": 139
+  },
+  {
+    "id": 2966437,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "Sequoia",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/b/0/2/a/14b02a7aeee470357dae20c891dbbaa6.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 3106890,
+    "titleExecutorFull": "Wusa",
+    "titleTrack": "Fling Me to the Moon",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/4/b/7/d/0/d4b7d06fbb1d6daaf99bdce7ae45283d.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 3075343,
+    "titleExecutorFull": "Lilly Bay",
+    "titleTrack": "Turn Back The Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/d/9/9/9/39d999078b7c4fb14a2128c50a601d2b.jpg",
+    "audiofile": "",
+    "duration": 140
+  },
+  {
+    "id": 2974367,
+    "titleExecutorFull": "Marphil feat. Yann Muller & Sylow",
+    "titleTrack": "Lie To Me",
+    "coverOriginal": "/202003/13/7b42370bc90955cd3a1d0afa1bd161e9.jpeg",
+    "audiofile": "/202003/13/d42d5d583dbf62f7cd5afcd3cbade77a.mp3",
+    "duration": 178,
+    "albumTitle": "Lie To Me - Single",
+    "year": "2020"
+  },
+  {
+    "id": 2974364,
+    "titleExecutorFull": "Little Giants",
+    "titleTrack": "We Start Fires",
+    "coverOriginal": "/202006/23/9e8b45969ebbf1bdad990cbe7c3b22a9.jpeg",
+    "audiofile": "/202006/23/376348b2954f786a88e93fc36fcf6937.mp3",
+    "duration": 218,
+    "albumTitle": "We Start Fires",
+    "year": "2016"
+  },
+  {
+    "id": 3009324,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "Just a Dream",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/8/4/3/7/d/38437d6684a8a56b9adb0c134a65ef0a.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 2974361,
+    "titleExecutorFull": "Ella Vos",
+    "titleTrack": "Burning Bridges",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/5/e/d/7/d05ed79e45e74ff7d0075f41f684a533.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 2969619,
+    "titleExecutorFull": "Robin Schulz feat. Akon",
+    "titleTrack": "Heatwave (feat. Akon)",
+    "coverOriginal": "/201606/3a9d843e84adbab80605fb75761c991d.jpg",
+    "audiofile": "/201606/fec0a0608a18383cf2fd3bb6860755f8.mp3",
+    "duration": 186
+  },
+  {
+    "id": 3060252,
+    "titleExecutorFull": "Beyond Sunset",
+    "titleTrack": "Paradise",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/6/5/2/d/4c652d64873fe34e5ad17fdc82ab2a03.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 3067484,
+    "titleExecutorFull": "midkeys",
+    "titleTrack": "Another Life (feat. Nokyo)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/2/6/2/3/8c26234855d95a34cad152cc565a923f.jpg",
+    "audiofile": "",
+    "duration": 133
+  },
+  {
+    "id": 2958524,
+    "titleExecutorFull": "Ludvigsson & Jorm",
+    "titleTrack": "Turn the Tide",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/f/b/2/f/66fb2f632687e710ab68d2ecaed4918f.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 2957427,
+    "titleExecutorFull": "4th Dimension",
+    "titleTrack": "Moon",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/7/2/1/5/b27215fa2967799dc86e2740d88d4d82.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 2960678,
+    "titleExecutorFull": "Wallaby",
+    "titleTrack": "Where Did We Go Wrong (feat. Cali & PaperShapes)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/0/c/d/2/890cd2e5d753d8517c7fb0daf31e400e.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 2998989,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "Mount Fuji",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/b/a/f/2/7cbaf2dea3270a6f59d0c29d9050cdc6.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 2959113,
+    "titleExecutorFull": "Paige & Colton Avery",
+    "titleTrack": "Always On Your Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/7/4/b/5/aa74b591ca1de91c6d1140c725a37e3a.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 2957448,
+    "titleExecutorFull": "Thastor",
+    "titleTrack": "No Sweat",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/6/c/2/c/6/46c2c69c98283387b477a788769c27ed.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 2953623,
+    "titleExecutorFull": "Davai",
+    "titleTrack": "Tear Me Down (feat. Philip Rustad)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/9/a/a/9/b59aa96dbf853c4ae41f2292da686ebd.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 2951612,
+    "titleExecutorFull": "Willy Beaman",
+    "titleTrack": "Fire in Your Eyes (feat. Brittany Foster)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/7/a/5/a/ac7a5aa555dadf75deb840e2f333b32a.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 2969735,
+    "titleExecutorFull": "LVNDSCAPE",
+    "titleTrack": "Himalaya",
+    "coverOriginal": "/202006/23/301a134d443974184b1a460a061e42aa.jpeg",
+    "audiofile": "/202006/23/0507945bf5cd7b9d3c8c1dad3dad287b.mp3",
+    "duration": 256,
+    "albumTitle": "V - EP",
+    "year": "2016"
+  },
+  {
+    "id": 2966384,
+    "titleExecutorFull": "Damaui",
+    "titleTrack": "All My Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/d/6/c/0/bad6c0f6cc7a2fdac23cfa781e7b075d.jpg",
+    "audiofile": "",
+    "duration": 163
+  },
+  {
+    "id": 2953639,
+    "titleExecutorFull": "Sugar Blizz",
+    "titleTrack": "Dear Friend (feat. Vicki Vox)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/a/d/e/7/22ade7dd3101e696c4067b55ad82ed93.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 2974366,
+    "titleExecutorFull": "Mako & Rat City",
+    "titleTrack": "Run for Your Life (feat. Natalola) [Attom Chill Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/6/3/1/c/c/1631cc04a2aa56e69c4879b00e1440c1.jpg",
+    "audiofile": "",
+    "duration": 204
+  },
+  {
+    "id": 2966371,
+    "titleExecutorFull": "Attom",
+    "titleTrack": "Fingertips (feat. Jason Walker)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/5/6/a/2/9556a2a2fa8e7684e7c9a808dca3ef89.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 2966158,
+    "titleExecutorFull": "Viva La Panda",
+    "titleTrack": "Beach Day",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/d/7/9/0/a7d7909618133623c2dd4a6f920ee38e.jpg",
+    "audiofile": "",
+    "duration": 143
+  },
+  {
+    "id": 2958518,
+    "titleExecutorFull": "Deepend & YOUNOTUS",
+    "titleTrack": "Woke up in Bangkok (feat. Martin Gallop)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/c/9/f/4/30c9f44b8a5a8ed73fbaf75a1b73bb60.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 2951615,
+    "titleExecutorFull": "Dye O",
+    "titleTrack": "Midnight Waves",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/1/f/4/e/031f4e15e9d49da93298a4b091744bca.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 3078895,
+    "titleExecutorFull": "Ross Quinn",
+    "titleTrack": "Mine to Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/7/a/1/9/b/c7a19b0d16f34432bd511f9c15ced098.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 2957449,
+    "titleExecutorFull": "Vebby",
+    "titleTrack": "Kind of Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/c/b/2/5/55cb25fc02ac3d012c0c21bec301a566.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 2953621,
+    "titleExecutorFull": "Aint",
+    "titleTrack": "Illuminate",
+    "coverOriginal": "/202006/23/4a6bf63de45d9a1e49ea62bba94a9455.jpeg",
+    "audiofile": "/202006/23/e3efa6a337b78c52c69f009051a694e3.mp3",
+    "duration": 134,
+    "albumTitle": "Illuminate",
+    "year": "2019"
+  },
+  {
+    "id": 2966417,
+    "titleExecutorFull": "LU2VYK",
+    "titleTrack": "We Can Try (feat. Boone Williams)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/3/1/4/1/0131410b0dd9e85fcf2097477adf679f.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 2954781,
+    "titleExecutorFull": "Tullio",
+    "titleTrack": "Summer Fling (feat. Tullio Piancaldini)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/3/9/8/8/6e39886c4b31c0bfb5cf8a3f522b0425.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 2966427,
+    "titleExecutorFull": "Michel Fannoun",
+    "titleTrack": "Worse",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/e/8/4/5/85e845b19361b7a79e983c683b022d15.jpg",
+    "audiofile": "",
+    "duration": 148
+  },
+  {
+    "id": 2950499,
+    "titleExecutorFull": "Bob Marley & The Wailers",
+    "titleTrack": "Is This Love (feat. LVNDSCAPE & Bolier) [Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/1/7/a/1/0/d17a1079f5e08bedbd0767a6e34da242.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 2951593,
+    "titleExecutorFull": "Nlsn",
+    "titleTrack": "Turn You Down (feat. Dominic Neill)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/4/6/e/8/a946e8875532e772d2f728194a17a1db.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 2957447,
+    "titleExecutorFull": "Shy Martin",
+    "titleTrack": "Make Us Never Happen",
+    "coverOriginal": "/201911/47/70ea0685a09818dcf7fc3ec21bedcd42.jpeg",
+    "audiofile": "/201911/47/7aef9c1d91053fcae1dae7c99781e3c6.mp3",
+    "duration": 167,
+    "albumTitle": "Make Us Never Happen - Single",
+    "year": "2019"
+  },
+  {
+    "id": 2950496,
+    "titleExecutorFull": "Andres Newman",
+    "titleTrack": "I Will Find You (feat. Mandalay) [Deep Club Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/b/7/5/e/2bb75e2d2e1e96d74f32be153da57e33.jpg",
+    "audiofile": "",
+    "duration": 326
+  },
+  {
+    "id": 2951588,
+    "titleExecutorFull": "Louis la roche",
+    "titleTrack": "Back to You (Luxar Brooklyn Dub)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/6/9/8/1/956981af7616a49de88edabe0a867945.jpg",
+    "audiofile": "",
+    "duration": 393
+  },
+  {
+    "id": 2966373,
+    "titleExecutorFull": "Blewbird",
+    "titleTrack": "Miss You (feat. Carmen Rose)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/d/4/3/b/1cd43b847949f6c15d2a7323760a0a92.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 2966388,
+    "titleExecutorFull": "Diviners & Tom Bailey",
+    "titleTrack": "I Can Believe",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/5/d/8/f/a05d8fe275540b88484cb31dc6c9794b.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 2895597,
+    "titleExecutorFull": "Max Oazo feat. CAMI",
+    "titleTrack": "What Is Love (Feat. Cami)",
+    "coverOriginal": "/201803/12/70b61d24f792bb41451b53efdb124e8b.jpg",
+    "audiofile": "/201803/12/0d9a45fbcb0a11752a6762b86eeb1e50.mp3",
+    "duration": 182
+  },
+  {
+    "id": 2853809,
+    "titleExecutorFull": "AmPm, Michael Kaneko",
+    "titleTrack": "Best Part Of Us",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/8/7/4/0/b587408060c6e938a6c835e41bad6788.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 2969745,
+    "titleExecutorFull": "Sam Feldt x Lucas & Steve feat. Wulf",
+    "titleTrack": "Summer On You (feat. Wulf)",
+    "coverOriginal": "/201609/38/acbbc74576af37070c11025b67545f1b.jpg",
+    "audiofile": "/201609/38/941e7091e2b2a776a45fc1fd76b4e7a0.mp3",
+    "duration": 155,
+    "albumTitle": "Summer On You",
+    "year": "2016"
+  },
+  {
+    "id": 2981806,
+    "titleExecutorFull": "Y.V.E. 48",
+    "titleTrack": "Let You Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/1/6/8/0/2616801253c7c0fc1e4f7d02beaac8a5.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 2966418,
+    "titleExecutorFull": "Lucas Estrada & Alex Alexander",
+    "titleTrack": "Mexico",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/8/9/b/c/0a89bc5b12cfdcbc4c1a6cbed8b29a27.jpg",
+    "audiofile": "",
+    "duration": 165
+  },
+  {
+    "id": 2966435,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "All Night Long (Y.V.E. 48 Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/0/8/9/f/5/1089f5485d4d72ffd99fa027aaa136c0.jpg",
+    "audiofile": "",
+    "duration": 157
+  },
+  {
+    "id": 3099593,
+    "titleExecutorFull": "New Youth",
+    "titleTrack": "La La Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/5/7/9/4/c457942f7f8a23715794b974e88cf839.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 3082722,
+    "titleExecutorFull": "DJ Leao & Jingo",
+    "titleTrack": "Love Tonight",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/0/d/7/e/760d7ee526140847cc139672518f9293.jpg",
+    "audiofile": "",
+    "duration": 128
+  },
+  {
+    "id": 2950538,
+    "titleExecutorFull": "MADAAI",
+    "titleTrack": "Lie To Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/e/0/c/c/7/be0cc7f90b81eda2549d2b4ce79f11ce.jpg",
+    "audiofile": "",
+    "duration": 165
+  },
+  {
+    "id": 2951579,
+    "titleExecutorFull": "Anevo",
+    "titleTrack": "Our Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/2/f/8/2/222f8244e9f0f385dae9f2eeb3eae2ed.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 2956180,
+    "titleExecutorFull": "Adon & Emilia Sonate",
+    "titleTrack": "Castle in the Sky",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/6/0/a/4/7b60a4fb7d156abb38499ac95ba21e20.jpg",
+    "audiofile": "",
+    "duration": 171
+  },
+  {
+    "id": 2969734,
+    "titleExecutorFull": "Kygo feat. Miguel",
+    "titleTrack": "Remind Me To Forget",
+    "coverOriginal": "/201803/12/901b4866696700fa8a3a3cd6121a437d.jpg",
+    "audiofile": "/201803/12/bd0510500e75855cb74bca262fa847e9.mp3",
+    "duration": 213,
+    "albumTitle": "Kids in Love",
+    "year": "2017"
+  },
+  {
+    "id": 2950525,
+    "titleExecutorFull": "Jerro",
+    "titleTrack": "Lake Nivu",
+    "coverOriginal": "/201905/19/5c4311a55c6f0ed754cfffc7cc799651.jpeg",
+    "audiofile": "/201905/19/f5d504307fa83e4a315deae0692e2d1a.mp3",
+    "duration": 271,
+    "albumTitle": "Lake Nivu",
+    "year": "2019"
+  },
+  {
+    "id": 2950561,
+    "titleExecutorFull": "Tlove",
+    "titleTrack": "Married to the Beat (Shakespeare Cut) [feat. Lilo]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/7/a/b/7/157ab7bb748e6c00d1b487ed00e70d7f.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 2969715,
+    "titleExecutorFull": "Campsite Dream",
+    "titleTrack": "September",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/b/1/6/f/5/ab16f51974210582b89cd41fbcc8b09a.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 1270858,
+    "titleExecutorFull": "Tez Cadey feat. Julia Church",
+    "titleTrack": "Walls (Summer Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/4/8/9/b/82489ba2ccc4fdb1d3c85252a5e27f2c.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 2967386,
+    "titleExecutorFull": "Kungs",
+    "titleTrack": "Trust (feat. Rae Morris)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/6/f/d/6/4b6fd66a35aefd3418bf2eb10725a784.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 2969738,
+    "titleExecutorFull": "Møme",
+    "titleTrack": "Playground",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/a/3/2/2/e5a322f3bad9c8687c369383cf8348eb.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 954103,
+    "titleExecutorFull": "Tove Lo",
+    "titleTrack": "Talking Body (Gryffin Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/6/d/1/0/1/36d101ea891839fb7bc2245153168e88.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 2966474,
+    "titleExecutorFull": "Zeni N & Erdit Mertiri",
+    "titleTrack": "Still Together (Radio Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/e/2/0/1/1/ae20117354972f02c9daaf0c8a831f65.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 2956206,
+    "titleExecutorFull": "Syn Cole & Dakota",
+    "titleTrack": "Lights Go Down",
+    "coverOriginal": "/201905/22/ab05882745811b72f19a757ff153beb6.jpeg",
+    "audiofile": "/201905/22/f11bceaf65d5aa3a8f17464377abfa9d.mp3",
+    "duration": 174
+  },
+  {
+    "id": 2967385,
+    "titleExecutorFull": "JYYE",
+    "titleTrack": "Reason (feat. Kelly Boek)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/2/0/4/0/5d2040a69c4a50d810ce3625b4fec1f3.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 1267143,
+    "titleExecutorFull": "Klangkarussell",
+    "titleTrack": "Sonnentanz (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/a/7/9/9/a6a799bd8230c71fc4a27bf504d0b26a.jpg",
+    "audiofile": "",
+    "duration": 362
+  },
+  {
+    "id": 2950546,
+    "titleExecutorFull": "Nexeri",
+    "titleTrack": "Ocean (feat. Yvette Adams)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/8/d/8/2/398d82fd559ecd844cd48337df59df90.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 2961550,
+    "titleExecutorFull": "Keys & Copper",
+    "titleTrack": "You Can't Change Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/9/b/1/1/419b119da2f11ea4f070287d1f24c098.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 2958528,
+    "titleExecutorFull": "Viva La Panda",
+    "titleTrack": "Cool (feat. Ess Bogale)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/b/9/1/8/c8b9189a08e37b5d1fa52d45779a4109.jpg",
+    "audiofile": "",
+    "duration": 150
+  },
+  {
+    "id": 2924614,
+    "titleExecutorFull": "Eklo",
+    "titleTrack": "Spark (Feat. Jordinlaine)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/e/2/2/e/7ae22ed53dae70ceef635228848e1f07.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 2951608,
+    "titleExecutorFull": "The Chainsmokers",
+    "titleTrack": "Hope (feat. Winona Oak)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/6/a/6/8/8/36a68873477bb4957ade4494463a9f63.jpg",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 2953626,
+    "titleExecutorFull": "Henri Purnell",
+    "titleTrack": "Run This Town (feat. Adam Wendler)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/5/7/e/0/a757e0b8c17364fcbd651b435d8a6e07.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 3006349,
+    "titleExecutorFull": "Dada Life",
+    "titleTrack": "One Last Night On Earth (Speaker of the House Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/3/c/9/7/643c97a032e6f93ca986bd2b708d79ac.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 2967407,
+    "titleExecutorFull": "Spada",
+    "titleTrack": "You're Not Alone (10am Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/2/3/9/b/97239b22d5b4ae476fe9602b5f9488a6.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2966402,
+    "titleExecutorFull": "Illumia",
+    "titleTrack": "I Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/f/c/6/1/40fc61c0af5d3dd90ee722bde18665ae.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 2950501,
+    "titleExecutorFull": "KTB",
+    "titleTrack": "Another Day in Paradise (feat. Ray Sun) [Highpass Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/7/0/2/d/63702d639b11b780574438a5b47b452f.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 2966459,
+    "titleExecutorFull": "Taladego",
+    "titleTrack": "La Isla Bonita",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/3/3/7/0/e6337034cf20ee3d5e4682e1d467c56a.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 3084640,
+    "titleExecutorFull": "Chullo",
+    "titleTrack": "Afraid",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/a/4/8/4/a9a484c660f5aa6993fef9da918a35d0.jpg",
+    "audiofile": "",
+    "duration": 141
+  },
+  {
+    "id": 3067480,
+    "titleExecutorFull": "Lonely in the Rain & LissA",
+    "titleTrack": "High On You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/f/e/9/c/49fe9c09ddc35a327de841f573c9bee6.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 2970661,
+    "titleExecutorFull": "Tiësto",
+    "titleTrack": "Summer Nights (feat. John Legend) [Tiësto's Deep House Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/e/a/8/7/06ea874b420f3e5fde10db23a8caadba.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 2950547,
+    "titleExecutorFull": "Nexeri",
+    "titleTrack": "You & I (feat. November Lights) [Henri Purnell Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/7/e/4/7/2b7e47d1594a8ffda5ad0014921b7940.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 3110449,
+    "titleExecutorFull": "OJAX",
+    "titleTrack": "Broken Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/0/b/1/6/520b1696246d0790877c11ec13eb4588.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 2967396,
+    "titleExecutorFull": "Meynberg",
+    "titleTrack": "Sanity",
+    "coverOriginal": "/202005/22/5f00fa38a5e0e73cdf932615fa4a8b45.jpeg",
+    "audiofile": "/202005/22/0dfa0fb4c58b488ed767b2e12d18ceb8.mp3",
+    "duration": 194,
+    "albumTitle": "Sanity",
+    "year": "2020"
+  },
+  {
+    "id": 1150827,
+    "titleExecutorFull": "Alex Adair",
+    "titleTrack": "Make Me Feel Better",
+    "coverOriginal": "/201804/17/eb84572aed2285fe0ee7c8aa302fcdae.jpg",
+    "audiofile": "/201804/17/8abe84280e2109a219aee4515798fa18.mp3",
+    "duration": 274
+  },
+  {
+    "id": 2956203,
+    "titleExecutorFull": "Roman Muller",
+    "titleTrack": "Cut to the Chase",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/8/7/2/f/80872f1d4491c0de55185a6804d61602.jpg",
+    "audiofile": "",
+    "duration": 153
+  },
+  {
+    "id": 2950540,
+    "titleExecutorFull": "Madism",
+    "titleTrack": "Bleeding Out (feat. Felix Samuel)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/e/d/4/f/7ced4f389b8c17b1d58b186d6522c9ac.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 2940919,
+    "titleExecutorFull": "Black Coffee & David Guetta feat Delilah Montagu",
+    "titleTrack": "Drive (edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/7/f/0/1/f87f01d6fd776c691d5817dcc4cd1d04.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 2962825,
+    "titleExecutorFull": "Hot Shade & Mike Perry",
+    "titleTrack": "Dive (feat. Chris James)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/6/f/9/e/8/86f9e8e2b870bdeaeac47c18235eb59e.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 2950565,
+    "titleExecutorFull": "Vanja Cleef",
+    "titleTrack": "Easy Come Easy Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/e/3/7/4/8ae374c0072b68cf31e8b7a8c87ed0cb.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 976918,
+    "titleExecutorFull": "Horn & Bermann",
+    "titleTrack": "My Way",
+    "coverOriginal": "/202003/13/a7bc87a4e0e7c9461c4d3211cf7ff6b7.jpeg",
+    "audiofile": "/202003/13/93816e375315f8da1d7d6567335facdd.mp3",
+    "duration": 270
+  },
+  {
+    "id": 3101353,
+    "titleExecutorFull": "Goldbird",
+    "titleTrack": "Can You Hear Me (Sander W. Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/4/9/a/4/f649a461d038fdd0adf8caec8f3895d5.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 1019555,
+    "titleExecutorFull": "Tep No",
+    "titleTrack": "The Last Ones Standing",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/1/e/6/8/611e6876a3f6e5f86cecea474ce5724e.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 2966419,
+    "titleExecutorFull": "Lucas Estrada",
+    "titleTrack": "Somewhere",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/f/f/f/9/89fff93632d4c8048dba9ba576cd1fa6.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 2952413,
+    "titleExecutorFull": "MaUVe",
+    "titleTrack": "By My Side",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/2/1/d/b/fb21db21b78a046d9f965c5bbe8ffcef.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 3101356,
+    "titleExecutorFull": "Saimöö",
+    "titleTrack": "I Am Yours",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/f/c/e/6/72fce611bcc7c2dd9aa8415c35b1278a.jpg",
+    "audiofile": "",
+    "duration": 118
+  },
+  {
+    "id": 2996079,
+    "titleExecutorFull": "Vin Diesel",
+    "titleTrack": "Feel Like I Do",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/c/7/c/5/47c7c5f1cff23259fb53b6227e21130b.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 2954385,
+    "titleExecutorFull": "Martin Garrix & Dean Lewis",
+    "titleTrack": "Used To Love",
+    "coverOriginal": "/202002/09/e779f84016d7a6faca637931467c3db9.jpeg",
+    "audiofile": "/202002/09/bfcecc25b175d8fb769e52e81ddb6aa7.mp3",
+    "duration": 204
+  },
+  {
+    "id": 2979542,
+    "titleExecutorFull": "Shake Shake Go",
+    "titleTrack": "England Skies (Anaa Bondi Beach Remix)",
+    "coverOriginal": "/202003/13/36a9e82d520ca5f1bd811e01e8933bc2.jpeg",
+    "audiofile": "/202003/13/bbdcdf0dcaa33b82091559f6b33fd8f0.mp3",
+    "duration": 226
+  },
+  {
+    "id": 2966369,
+    "titleExecutorFull": "Ash",
+    "titleTrack": "Shores (feat. Moonessa)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/d/a/0/9/ffda09f76cd1aa0391dc4faab525c9c7.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 2978238,
+    "titleExecutorFull": "Blewbird",
+    "titleTrack": "Let Someone Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/8/8/6/f/bf886f5a5621aa2e04e75726be7f4eb6.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 3012107,
+    "titleExecutorFull": "Pang!",
+    "titleTrack": "Like a Kid (feat. Mags Duval)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/9/d/d/b/909ddba202e9b7b218cf3e01acaa441f.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 2961556,
+    "titleExecutorFull": "Tep No",
+    "titleTrack": "Who We Are",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/1/4/3/1/a01431cf7f7bd41467f4b22aa36edfa2.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 1241545,
+    "titleExecutorFull": "The Police feat. Jess Smyth",
+    "titleTrack": "Imkk",
+    "coverOriginal": "/202003/13/c134869cf8fa3d6c74cd20353cc5f6fc.jpeg",
+    "audiofile": "/202003/13/0e9b580dbcf6ae8165b640bf521a0373.mp3",
+    "duration": 241
+  },
+  {
+    "id": 2966439,
+    "titleExecutorFull": "Oliver Jass feat. Ricky Rhino",
+    "titleTrack": "Hopeless Case",
+    "coverOriginal": "/202002/06/6d4ec513156e22eb5182cce7e920f309.jpeg",
+    "audiofile": "/202002/06/0f781e128b634ab432dc240b2c693adb.mp3",
+    "duration": 261
+  },
+  {
+    "id": 2979537,
+    "titleExecutorFull": "Ocean Ave",
+    "titleTrack": "Come Away with Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/0/a/b/2/850ab258f28c42ca17d94a6ddfb16d8d.jpg",
+    "audiofile": "",
+    "duration": 153
+  },
+  {
+    "id": 2962833,
+    "titleExecutorFull": "Madism & Felix Samuel",
+    "titleTrack": "Like Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/f/c/8/1/95fc8158187160b639ad2f867da18ec0.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 2967347,
+    "titleExecutorFull": "A R I Z O N A",
+    "titleTrack": "Summer Days",
+    "coverOriginal": "/201807/28/b1d685067584126522a2af5230826dc3.jpeg",
+    "audiofile": "/201807/28/bc4ca1f4ee3f8760bc712576627e5868.mp3",
+    "duration": 215,
+    "albumTitle": "Cold Nights / Summer Days"
+  },
+  {
+    "id": 2951604,
+    "titleExecutorFull": "Skyfall 5",
+    "titleTrack": "Wonderful Life (feat. Sarah Carlsson) [Acoustic & Deep Mix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/a/0/e/5/e3a0e5d148179ef0f477cd5bff1a7d87.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 2950326,
+    "titleExecutorFull": "Adon, Nicolas Haelg & Sam Halabi",
+    "titleTrack": "Coming Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/2/2/e/a/a122ea66569b423013fbf21e7c6ed05d.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 3092088,
+    "titleExecutorFull": "We Are Friends",
+    "titleTrack": "Silhouette (feat. The Beamish Boys)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/4/2/9/6/1/442961fe7d7df682920f66649b24f532.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 3112217,
+    "titleExecutorFull": "Rolih & Conor Robertson",
+    "titleTrack": "Use Him",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/0/a/5/1/780a5116aca2b62ba2dd2bbea2ef4efd.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 2962831,
+    "titleExecutorFull": "Lucas Estrada Twan Ray",
+    "titleTrack": "Nothing Like You",
+    "coverOriginal": "/202003/13/45dbb78d8f8a21742b8e42bc560afa00.jpeg",
+    "audiofile": "/202003/13/79890f6267f12b377a70afdc8da43670.mp3",
+    "duration": 137
+  },
+  {
+    "id": 2974368,
+    "titleExecutorFull": "Nlsn",
+    "titleTrack": "Like We Used To (feat. Nokyo)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/8/f/c/6/b48fc6593910b8d5363433a4eac53e04.jpg",
+    "audiofile": "",
+    "duration": 126
+  },
+  {
+    "id": 2961549,
+    "titleExecutorFull": "Just Chillax & Erlando",
+    "titleTrack": "Pennies (feat. Julie Elody)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/9/0/3/7/e5903708bb495d2323b317fc2cc577c6.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 2998990,
+    "titleExecutorFull": "Phzes & Gabby Patrice",
+    "titleTrack": "Time Zones",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/7/c/6/6/747c668bea95cb714bdc923c6fba22a4.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 3052801,
+    "titleExecutorFull": "Y.V.E. 48",
+    "titleTrack": "Let You Know (Summer Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/2/e/1/7/9a2e17c5a11ba420927a6f63cc964524.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 3104885,
+    "titleExecutorFull": "Lu & Sowlmate",
+    "titleTrack": "Runaway Life (Sylow Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/9/c/1/a/b69c1ab0d9f95f4f1d599b21e79de08b.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 2951578,
+    "titleExecutorFull": "Alesso",
+    "titleTrack": "Heroes (We Could Be) [feat. Tove Lo] [Amtrac Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/2/e/7/2/b52e725742a3a30bac3db5b10ec5d5e1.jpg",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 3092086,
+    "titleExecutorFull": "Meynberg",
+    "titleTrack": "The Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/4/8/0/9/854809aca8f02590a586ffdd85bd1ef6.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 948668,
+    "titleExecutorFull": "Duke Dumont feat. Jax Jones",
+    "titleTrack": "I Got U (Original Mix)",
+    "coverOriginal": "/201802/06/3217adf4ef8e0312324862a0c74f0306.jpeg",
+    "audiofile": "/201802/06/d2daac3e77a55ee23850db6757655065.mp3",
+    "duration": 283,
+    "albumTitle": "I Got U",
+    "year": "2014"
+  },
+  {
+    "id": 2976033,
+    "titleExecutorFull": "Daniel Glaven & Will Church",
+    "titleTrack": "Riverside",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/0/9/8/6/8709862e5eb09a3a066d46b2adf386c5.jpg",
+    "audiofile": "",
+    "duration": 136
+  },
+  {
+    "id": 2954777,
+    "titleExecutorFull": "Morgin Madison",
+    "titleTrack": "Sensational Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/b/9/4/8/84b948b2f5c1a18bef74ba59b553704b.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 2967356,
+    "titleExecutorFull": "Gostan",
+    "titleTrack": "Big Jet Plane (feat. RIIVER)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/3/5/0/5/233505785d5c7d6a6bb3411c28a04379.png",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 2991544,
+    "titleExecutorFull": "Elderbrook",
+    "titleTrack": "My House (VIP Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/8/2/6/3/0/082630aa8dbf9b5bbb502c5799923150.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 2950324,
+    "titleExecutorFull": "Adon",
+    "titleTrack": "Love Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/a/5/7/9/b9a5798b605ee9df9a66eae504552611.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2954776,
+    "titleExecutorFull": "Max Oazo",
+    "titleTrack": "Would You Wait for Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/7/4/3/f/1a743fef502eebf537f1d20af72ebff8.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 2967371,
+    "titleExecutorFull": "Albin Nordh",
+    "titleTrack": "Dreams Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/0/7/f/4/cc07f42058804d6fa134c1f87d6428c5.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 2969710,
+    "titleExecutorFull": "Avicii feat. A R I Z O N A",
+    "titleTrack": "Hold The Line (feat. A R I Z O N A)",
+    "coverOriginal": "/201906/26/098287fa2feef79dffb16ad672883051.jpeg",
+    "audiofile": "/201906/26/6c59c3682624382d3ac3933e7fa704c8.mp3",
+    "duration": 192
+  },
+  {
+    "id": 2967355,
+    "titleExecutorFull": "Goldroom",
+    "titleTrack": "Yellow Flowers (feat. Mereki)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/7/a/f/3/6e7af3a0e09e1a743dd6dc0343c1a07f.jpg",
+    "audiofile": "",
+    "duration": 326
+  },
+  {
+    "id": 2966385,
+    "titleExecutorFull": "Daniel Liebt",
+    "titleTrack": "Cruel Summer",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/e/1/5/3/cbe153aaadc589763621e0524f2048a7.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 2967380,
+    "titleExecutorFull": "Chris Malinchak & Kiesza",
+    "titleTrack": "No Way Back",
+    "coverOriginal": "/201810/41/912b4e3eb1529665b0126cb5dbcabb92.jpeg",
+    "audiofile": "/201810/41/10fd8d7733b8392bbdd75f597073a2d9.mp3",
+    "duration": 196,
+    "albumTitle": "Weird Kid",
+    "year": "2018"
+  },
+  {
+    "id": 2950552,
+    "titleExecutorFull": "Revelries & M F L R",
+    "titleTrack": "Handle",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/d/a/5/b/fdda5ba336407fac745e62ff90bb14ff.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 2956198,
+    "titleExecutorFull": "Ludvigsson",
+    "titleTrack": "Globetrotter (feat. Jobe)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/a/f/c/a/bbafca2fe184c3493614cef9ef0c7fdc.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 2996078,
+    "titleExecutorFull": "Rowald Steyn",
+    "titleTrack": "Perfect",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/5/5/6/f/62556f3f883fa9a0488c9a73d1d81c8b.jpg",
+    "audiofile": "",
+    "duration": 156
+  },
+  {
+    "id": 2906732,
+    "titleExecutorFull": "Daniele Baldi",
+    "titleTrack": "J'Adore (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/2/b/a/6/e62ba6623578359a3c911b4d99bf3605.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 3029406,
+    "titleExecutorFull": "Forester",
+    "titleTrack": "The Flood",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/e/9/7/5/96e975de22cc37438474b5f8033b458f.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 2966367,
+    "titleExecutorFull": "Arman Cekin",
+    "titleTrack": "California Dreaming (feat. Paul Rey)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/a/2/c/3/26a2c38728bbe4db5b0f325b53d29a5d.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 3079282,
+    "titleExecutorFull": "Forester & Madeline Megery",
+    "titleTrack": "Heart",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/e/7/e/b/8de7ebaa09cb248e4accebbee6e91575.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 2274635,
+    "titleExecutorFull": "Filous",
+    "titleTrack": "Feel Good Inc (feat. Lissa)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/8/4/0/4/6684047fcd7b78c643cbade27be47caf.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 3035453,
+    "titleExecutorFull": "Patrick Baker",
+    "titleTrack": "Call Me Up (Sebastien Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/4/3/b/d/cb43bd05a3993144b19b111afb04752e.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 2966380,
+    "titleExecutorFull": "Chris Malinchak & Kiesza",
+    "titleTrack": "Our Love Is Our Love",
+    "coverOriginal": "/201810/41/912b4e3eb1529665b0126cb5dbcabb92.jpeg",
+    "audiofile": "/201810/41/4787990a6f9c535899c350f2bc9a9841.mp3",
+    "duration": 178,
+    "albumTitle": "Weird Kid",
+    "year": "2018"
+  },
+  {
+    "id": 2947740,
+    "titleExecutorFull": "Lucas Estrada & Twan Ray",
+    "titleTrack": "Blinding Lights",
+    "coverOriginal": "/201908/35/ad09b95803d15a671ff22e7c08924e3b.jpeg",
+    "audiofile": "/201908/35/3060afa717aca7c885d55e5ff0d1e92b.mp3",
+    "duration": 120,
+    "albumTitle": "Blinding Lights",
+    "year": "2019"
+  },
+  {
+    "id": 2956194,
+    "titleExecutorFull": "Just Chillax",
+    "titleTrack": "Enjoy the Flight (feat. Fréd)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/1/b/1/8/751b1802c340a1fbfcac737561199390.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 2966468,
+    "titleExecutorFull": "Wildefjord",
+    "titleTrack": "Don't Leave",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/1/e/2/f/3a1e2fd6ef9fb7c99d19568da3942e5b.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 1240692,
+    "titleExecutorFull": "Redondo, Bolier, She Keeps Bees",
+    "titleTrack": "Every Single Piece",
+    "coverOriginal": "/202006/23/54807e3690cf8c3c783c3740f7621a58.jpeg",
+    "audiofile": "/202006/23/a1cfe4437eec2939ff38258b0a874dd9.mp3",
+    "duration": 227,
+    "albumTitle": "Every Single Piece (feat. She Keeps Bees) (LVNDSCAPE Remix)",
+    "year": "2015"
+  },
+  {
+    "id": 2950493,
+    "titleExecutorFull": "Agatino Romero",
+    "titleTrack": "Catania (feat. Conrow)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/6/4/e/7/6964e79dc0f51ebbe9961900adaff172.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 2969740,
+    "titleExecutorFull": "Michael Brun x Shirazee",
+    "titleTrack": "Soweto",
+    "coverOriginal": "/201809/39/063911b1994e22d73b73c23f20a9c98a.jpeg",
+    "audiofile": "/201809/39/b7eba032cc67193b22f5b2dbee230a72.mp3",
+    "duration": 182
+  },
+  {
+    "id": 2950543,
+    "titleExecutorFull": "Mauve",
+    "titleTrack": "Just Stay",
+    "coverOriginal": "/202006/26/9988ccf6a1311fcd62c7fd9150e71d1f.jpeg",
+    "audiofile": "/202006/26/833ed3862af3b3a47a0b29289470aac0.mp3",
+    "duration": 151,
+    "albumTitle": "Just Stay",
+    "year": "2019"
+  },
+  {
+    "id": 2976034,
+    "titleExecutorFull": "French Braids",
+    "titleTrack": "Take Me to the River",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/8/2/d/3/2282d30dc2da7eccce06a120ea71b05b.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 2009438,
+    "titleExecutorFull": "Nofilter feat. Furns",
+    "titleTrack": "Just A Fling (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/9/5/f/f/5/f95ff564b0e0a2060b843eab46de8d4a.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 2950524,
+    "titleExecutorFull": "Jad Alexander",
+    "titleTrack": "Not Alone",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/e/3/6/a/b9e36ad9062d25926dc3f1c96cef864b.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 2997601,
+    "titleExecutorFull": "Jonathan Cain",
+    "titleTrack": "Crying",
+    "coverOriginal": "/201708/31/df84998cddef4cb050a36caab8cb9605.jpg",
+    "audiofile": "/201708/31/1edf6780982dfdf00d8aa07cfe198b49.mp3",
+    "duration": 310,
+    "albumTitle": "Bare Bones",
+    "year": "2004"
+  },
+  {
+    "id": 2950528,
+    "titleExecutorFull": "Kygo feat. Chelsea Cutler",
+    "titleTrack": "Not Ok",
+    "coverOriginal": "/201907/28/9ed63d0e5cad15017869e9c98a9d5b56.jpeg",
+    "audiofile": "/201907/28/54d72ea7f49e5776ffc846a6c1b4e5d8.mp3",
+    "duration": 183
+  },
+  {
+    "id": 2974362,
+    "titleExecutorFull": "Gorgon City & Drama",
+    "titleTrack": "Nobody",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/4/2/0/e/97420e740d82a5437264c201af883bfe.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 2974371,
+    "titleExecutorFull": "Twocolors",
+    "titleTrack": "Chasing Waves (feat. Sofia Dragt)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/5/2/0/e/14520eb4bf34bddf5fe0fda7d4e221e0.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 2966458,
+    "titleExecutorFull": "Syn Cole feat. Victor Crone",
+    "titleTrack": "Discovery (Sunrise Mix)",
+    "coverOriginal": "/201908/35/d79c6f25c6dd875187df3a0e489a217c.jpeg",
+    "audiofile": "/201908/35/956628f7dd7eb8ddfdf8fa43ffdacf28.mp3",
+    "duration": 179
+  },
+  {
+    "id": 2962827,
+    "titleExecutorFull": "Junge Junge",
+    "titleTrack": "Make You Feel Like (feat. Redward Martin)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/2/6/b/a/9626bad02ef21379a136c63f53b1e56d.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 2950523,
+    "titleExecutorFull": "Henri Purnell Steve Reece feat. Youkii",
+    "titleTrack": "Orange Juice (feat. Youkii)",
+    "coverOriginal": "/202003/13/10da04618ae1edfefbaf01c0b1cbf52d.jpeg",
+    "audiofile": "/202003/13/92b8c90b502c8e9cbc7a5ee9e61e2ed7.mp3",
+    "duration": 167
+  },
+  {
+    "id": 2994206,
+    "titleExecutorFull": "Stacey Lee May",
+    "titleTrack": "Beautiful People",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/9/8/0/9/1/f98091bf1877616834b98e9d05c73c82.jpg",
+    "audiofile": "",
+    "duration": 137
+  },
+  {
+    "id": 2953632,
+    "titleExecutorFull": "Nephaim",
+    "titleTrack": "Don't Forget",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/8/5/6/a/76856a08be7a1f25d9c039533d55bfcd.jpg",
+    "audiofile": "",
+    "duration": 140
+  },
+  {
+    "id": 2939504,
+    "titleExecutorFull": "Tomas Skyldeberg",
+    "titleTrack": "Sun Is Shining",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/0/4/f/6/c004f6eab804684b47d9392a714946b7.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 2953627,
+    "titleExecutorFull": "James Carter",
+    "titleTrack": "Lose It All (feat. Dominic Neill)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/e/d/c/2/39edc259741dba1b3c3ab13a0856e410.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2924625,
+    "titleExecutorFull": "Pang!",
+    "titleTrack": "Don't Speak",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/8/9/7/7/fb89776461f520ecad5363330bcc7ef8.jpg",
+    "audiofile": "",
+    "duration": 204
+  },
+  {
+    "id": 2936045,
+    "titleExecutorFull": "Viva La Panda",
+    "titleTrack": "Amaze",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/8/b/9/9/1/38b991a2f8c128748bb34814df05a0bb.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2952416,
+    "titleExecutorFull": "Sean Blanc",
+    "titleTrack": "I'll Be There",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/4/f/8/f/4e4f8f8fc938aaea1e8cbd5f9eec2c2f.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 2970658,
+    "titleExecutorFull": "Jubel",
+    "titleTrack": "On The Beach",
+    "coverOriginal": "/201905/21/e21fd09f66d63983853275b51561dae6.jpeg",
+    "audiofile": "/201905/21/4588c5ad018227d429d6f1118cebc835.mp3",
+    "duration": 184
+  },
+  {
+    "id": 2960672,
+    "titleExecutorFull": "MaUVe",
+    "titleTrack": "Easy to Adore You",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/5/8/1/6/6f5816c53a63d0da212d43c69be1d7a1.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 2950537,
+    "titleExecutorFull": "Lucas Estrada feat. NEIMY & Pawl",
+    "titleTrack": "Radio Love",
+    "coverOriginal": "/201910/44/e1b9d20e7ff9d2fedbbf71652619d414.jpeg",
+    "audiofile": "/201910/44/812eec4e578bd4e9bccea5e5b9f01138.mp3",
+    "duration": 175
+  },
+  {
+    "id": 2972767,
+    "titleExecutorFull": "Surf Mesa",
+    "titleTrack": "ily (i love you baby) [feat. Emilee]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/e/7/e/5/a/8e7e5ad4e91f87909d4fe35ee5281e82.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 3104883,
+    "titleExecutorFull": "James Carter",
+    "titleTrack": "We're Done (feat. Zoe Maxwell)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/3/f/0/7/c13f073d1afe75f9daf2cac80a24b919.jpg",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 2969736,
+    "titleExecutorFull": "Lesko Cerf",
+    "titleTrack": "Breathe (feat. Dave Thomas Junior)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/0/c/4/2/b10c425cb7a73367efda52923c4b36a1.jpg",
+    "audiofile": "",
+    "duration": 156
+  },
+  {
+    "id": 3044837,
+    "titleExecutorFull": "Josef Salvat",
+    "titleTrack": "Paradise (Boehm Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/0/6/e/7/fa06e77e30d4f650d616e24c8ff9041e.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 2969723,
+    "titleExecutorFull": "FDVM",
+    "titleTrack": "Brightest Light (feat. Josh Wantie) [Montis Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/7/1/7/3/3/e7173314144a87add58de8428ce7564b.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 3112216,
+    "titleExecutorFull": "Kastelo & Nev",
+    "titleTrack": "Paradise",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/1/8/1/0/c/f1810c23c7a5dd98e8f8a1b76369ed8f.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 2967388,
+    "titleExecutorFull": "LVNDSCAPE",
+    "titleTrack": "Home (feat. Jae Hall)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/c/2/d/b/74c2db57827104df26793bad365143f8.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 2981800,
+    "titleExecutorFull": "Silience",
+    "titleTrack": "I Don't Wanna Know (feat. Brenda Mullen)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/6/9/6/8/d269685e05e85297fe30cfca2695e62e.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 3004404,
+    "titleExecutorFull": "Mario Chris",
+    "titleTrack": "Summer Days",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/d/3/c/1/cbd3c165e5b7bf995c9f71c164281ca1.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 3101355,
+    "titleExecutorFull": "J. Lisk",
+    "titleTrack": "Hold Me (feat. Hannah Young)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/b/7/1/7/20b7170b7515a1c955d5d3ad3bf67633.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 3101354,
+    "titleExecutorFull": "Goldbird",
+    "titleTrack": "Cheater (feat. November Lights)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/1/4/3/b/4a143bf43c50bef6ceac01f2bda7bae3.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 2954784,
+    "titleExecutorFull": "nourii & Little Venice",
+    "titleTrack": "Insomnia (feat. Axel Ehnström)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/d/8/1/a/ead81a4691b2ceb9b6e95fa59ce3f740.jpg",
+    "audiofile": "",
+    "duration": 150
+  },
+  {
+    "id": 2996070,
+    "titleExecutorFull": "Bastiqe & Tony Vida",
+    "titleTrack": "Back To You",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/8/0/6/1/248061e4f7aa601d55597c4c2ff0a8c3.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 2967366,
+    "titleExecutorFull": "Satin Jackets",
+    "titleTrack": "Mirage (Anoraak Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/a/3/f/2/aaa3f2ec48ddd9ff5123008c88bd912c.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 1412351,
+    "titleExecutorFull": "Cargo",
+    "titleTrack": "Day For Us",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/7/5/4/e/79754ea97a255ddfe26768b1d1b0ab30.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 2952423,
+    "titleExecutorFull": "The Sunnefield & Michel Fannoun",
+    "titleTrack": "Paradise",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/3/7/3/1/ee3731ec77c8e9c8735c9d7217ef6ff2.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 2962836,
+    "titleExecutorFull": "Saco",
+    "titleTrack": "Stranger In Paradise (feat. Bram Bos) [Alex Cruz Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/4/f/0/d/184f0ddcefa16fbe7b348214340dd3b6.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 2918850,
+    "titleExecutorFull": "Recable",
+    "titleTrack": "Big Jet Plane (Recable Remix) [feat. Angus and Julia Stone]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/5/8/6/f/7/3586f7d1617931254ba8467c2af781b6.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 2855780,
+    "titleExecutorFull": "Sam Feldt",
+    "titleTrack": "Save Tonight",
+    "coverOriginal": "/201710/42/d6eec28a6f27073c7f18ee0fe59d1f4d.jpeg",
+    "audiofile": "/202006/23/60024c1890d4038842495e9a5f09c9ad.mp3",
+    "duration": 160,
+    "albumTitle": "Sunrise",
+    "year": "2017"
+  },
+  {
+    "id": 2971852,
+    "titleExecutorFull": "Attom",
+    "titleTrack": "Discovery",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/f/d/f/b/13fdfba7c5a0554ba734111f57e296d1.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 2965545,
+    "titleExecutorFull": "Topic, A7S",
+    "titleTrack": "Breaking Me (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/6/5/0/9/156509d3e96d89294e75625b33c27e32.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 3104886,
+    "titleExecutorFull": "Lu2vyk, we love sunset & colormeblue.",
+    "titleTrack": "Training Season",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/e/4/4/2/28e442eace900e978188fd960ae64615.jpg",
+    "audiofile": "",
+    "duration": 140
+  },
+  {
+    "id": 2967375,
+    "titleExecutorFull": "Bhaskar & Kiko Franco",
+    "titleTrack": "Vicious",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/f/9/7/f/e/1f97fe583755258120bcc2c7aead4090.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 3097802,
+    "titleExecutorFull": "Nexeri",
+    "titleTrack": "Moving On (feat. Sachi Holla)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/a/f/5/c/39af5cb67b00d81c228289d4e84cb6af.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 2967360,
+    "titleExecutorFull": "Lucas Estrada & Tyler Sjöström",
+    "titleTrack": "New Name",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/5/9/1/f/84591f9ac3ff5b71629eb4c1533d3bce.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 2960665,
+    "titleExecutorFull": "Bolier feat. Tiggi Hawke",
+    "titleTrack": "White Rabbit (feat. Tiggi Hawke)",
+    "coverOriginal": "/202001/04/8f9165b30d4c20a57bc4857ab342da25.jpeg",
+    "audiofile": "/202001/04/9e5a9c920102b08c0437df54ce39837a.mp3",
+    "duration": 175
+  },
+  {
+    "id": 2989061,
+    "titleExecutorFull": "Vizual & Chupapi",
+    "titleTrack": "Everlasting",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/3/8/8/7/a43887e61411d74e43d7c922314e44b8.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 2969718,
+    "titleExecutorFull": "Cupido",
+    "titleTrack": "Crazy",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/6/b/2/0/236b20772f53072cd728449f4cabeaa5.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 2950550,
+    "titleExecutorFull": "PASCAL JUNIOR",
+    "titleTrack": "She Likes It",
+    "coverOriginal": "/202204/15/58ce095f3cc9fd0a7337fd4a4e6eb4c9.jpeg",
+    "audiofile": "/202204/15/c9a62b5bda1616fd0b07974bf0842178.mp3",
+    "duration": 302
+  },
+  {
+    "id": 2966443,
+    "titleExecutorFull": "Roman Müller & Gina Livia",
+    "titleTrack": "Easy Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/8/a/e/2/0/08ae201c5276e2cfea113550dab73edd.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 2994193,
+    "titleExecutorFull": "Ella Vos",
+    "titleTrack": "Dreaming, Backwards",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/c/9/7/8/d8c9782aaaaab82c81fa5e88413b81f9.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 1237837,
+    "titleExecutorFull": "Matt Simons",
+    "titleTrack": "Catch & Release",
+    "coverOriginal": "/201903/09/237f54f62fd100f0431302c3c1c75912.jpeg",
+    "audiofile": "/202201/01/accb441726ed8fa2cf991f47ade01f5b.mp3",
+    "duration": 234,
+    "albumTitle": "Catch & Release",
+    "year": "2014"
+  },
+  {
+    "id": 2907036,
+    "titleExecutorFull": "Zonoma feat. Sara Farell",
+    "titleTrack": "Somebody Else (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/a/7/1/5/b2a715bb711ab06822bcaf07fde74d51.png",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 3038726,
+    "titleExecutorFull": "MUNICH MONSTRS",
+    "titleTrack": "Ain't No Sunshine (feat. Nick Yume)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/5/9/0/4/1/a590416ec90af8a8ede79ec86248b73b.jpg",
+    "audiofile": "",
+    "duration": 147
+  },
+  {
+    "id": 2936050,
+    "titleExecutorFull": "Gamper & Dadoni",
+    "titleTrack": "Island In The Sun (Feat. Conor Byrne)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/f/d/0/0/29fd000f2608738c6be545926462d038.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 2969722,
+    "titleExecutorFull": "Embody",
+    "titleTrack": "With You (feat. Barnaby) [Radio Edit]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/d/7/d/6/30d7d60842c4b1315f5d5a4e5e046023.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 2966433,
+    "titleExecutorFull": "Nexeri & Emiah",
+    "titleTrack": "Fall in Love (Natio Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/0/2/e/3/ff02e38b007c2830bf3e26c4f7ff6436.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 2950555,
+    "titleExecutorFull": "Pillows",
+    "titleTrack": "Married To the Summertime",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/1/5/c/7/3415c75c11e217a44f29498d7dae125a.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 3004690,
+    "titleExecutorFull": "Gnarly Gibbs",
+    "titleTrack": "I Need My Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/6/a/9/2/016a92531838d4a40fa0a09bed1b1a91.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 2967365,
+    "titleExecutorFull": "Satin Jackets",
+    "titleTrack": "Coffee and Feels",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/a/8/8/c/63a88c5772fc08811efc5b262212f059.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 2967412,
+    "titleExecutorFull": "ayokay",
+    "titleTrack": "Sleepless Nights (feat. Nightly)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/d/c/f/5/3/cdcf531c50652421ceb347c317acc5b4.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 2147464,
+    "titleExecutorFull": "Tez Cadey",
+    "titleTrack": "Seve",
+    "coverOriginal": "/202006/23/23f173bc7c602f40c30a035f8ed9b9f3.jpeg",
+    "audiofile": "/202006/23/5d4916a751c25fee9c6373043344889a.mp3",
+    "duration": 207,
+    "albumTitle": "Seve (Radio Edit)",
+    "year": "2015"
+  },
+  {
+    "id": 2960673,
+    "titleExecutorFull": "Max Oazo",
+    "titleTrack": "So It Goes (feat. Moonessa)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/6/4/c/1/5264c1dd4892d431f77cefd71b4b3fae.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 2967353,
+    "titleExecutorFull": "EC Twins & Mina Tobias",
+    "titleTrack": "Wicked Game",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/d/b/f/b/c/3dbfbc4c8eb924f246ff2b5e031f608d.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 2997602,
+    "titleExecutorFull": "Zia & Zio",
+    "titleTrack": "Yesterday",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/1/a/0/4/5/71a045b22a3bef6f94e3975439bb51ea.jpg",
+    "audiofile": "",
+    "duration": 141
+  },
+  {
+    "id": 2966366,
+    "titleExecutorFull": "Alina Baraz",
+    "titleTrack": "Electric (feat. Khalid) [Ryan Riback Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/d/7/6/4/59d7647c953fe12e21788d7e7343915e.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 2982886,
+    "titleExecutorFull": "Keyano",
+    "titleTrack": "A Voule (Extended Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/3/1/d/1/0331d1c16f2fcd3ea612c6be5d7f67ad.jpg",
+    "audiofile": "",
+    "duration": 416
+  },
+  {
+    "id": 2935994,
+    "titleExecutorFull": "Autograf",
+    "titleTrack": "Simple (Feat. Victoria Zaro)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/f/e/8/c/41fe8cfca0f80241504697ff38cdd68b.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 2950527,
+    "titleExecutorFull": "Kungs",
+    "titleTrack": "Tripping Off (feat. Lune)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/c/f/4/f/12cf4f6e6acd6fdba2daa5009bb91e68.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 2950526,
+    "titleExecutorFull": "Kevin Gijsen",
+    "titleTrack": "Acoustronic Summer",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/c/7/8/a/57c78a9615ac90a472a65f559711b9e6.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 3012086,
+    "titleExecutorFull": "Allman Brown",
+    "titleTrack": "Rivers (Conki X Rami Remix) [feat. Robyn Sherwell]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/d/3/9/e/3ad39ea1289b62ae78f2a17e661cee56.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 1915441,
+    "titleExecutorFull": "Mr. Probz",
+    "titleTrack": "Waves",
+    "coverOriginal": "/202406/24/a2baabc57e5c4426c3bbae08b7e6df81.jpg",
+    "audiofile": "/201410/96c95cc23f48a38492e7d30ece5c66e4.mp3",
+    "duration": 167,
+    "albumTitle": "The Treatment",
+    "year": "2013"
+  },
+  {
+    "id": 3075344,
+    "titleExecutorFull": "SRTW",
+    "titleTrack": "Don't Follow Me (feat. ZEPHYR)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/a/7/c/9/e5a7c9f89bce0b520c46af95a741179a.jpg",
+    "audiofile": "",
+    "duration": 133
+  },
+  {
+    "id": 2954771,
+    "titleExecutorFull": "Horizon Blue & Damaui",
+    "titleTrack": "Take Me Back (Damaui Remix) [feat. Nate VanDeusen]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/1/8/3/a/5e183abdd5b684f9d9baed2ed32d0300.jpg",
+    "audiofile": "",
+    "duration": 159
+  },
+  {
+    "id": 2950507,
+    "titleExecutorFull": "Nomad",
+    "titleTrack": "Enjoy the Silence (Shoreditch Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/8/5/3/a/a6853abc87365cfb8bf8d046a52d0a19.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 3031821,
+    "titleExecutorFull": "Sour",
+    "titleTrack": "Valleys of Perspective",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/7/2/f/a/d/372fad5ee459c5f667bc46df470d27a5.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 1829638,
+    "titleExecutorFull": "Nora En Pure",
+    "titleTrack": "Come With Me",
+    "coverOriginal": "/201908/35/4ff5f397166023b40a8f27e0f8c1c62c.jpeg",
+    "audiofile": "/201908/35/13127b11b4638c3799db3cff70fdde17.mp3",
+    "duration": 209,
+    "albumTitle": "Pure Remixes, Vol. 1",
+    "year": "2019"
+  },
+  {
+    "id": 2976040,
+    "titleExecutorFull": "The Sunnefield & Michel Fannoun",
+    "titleTrack": "Young Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/e/0/a/0/7/be0a07bf894bef04f5891020b811a184.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2967384,
+    "titleExecutorFull": "Imad",
+    "titleTrack": "Nightcry",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/2/a/7/a/4/92a7a47d8d3aaa1f6776d04f059d980a.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 2974363,
+    "titleExecutorFull": "Kygo & Sasha Sloan",
+    "titleTrack": "I'll Wait",
+    "coverOriginal": "/202208/32/56d7a152430e7d673eed7222b68de6aa.jpg",
+    "audiofile": "/202004/16/9c326a2cd30d69642e1eda9eb5ed4d2d.mp3",
+    "duration": 211
+  },
+  {
+    "id": 3013798,
+    "titleExecutorFull": "Zwette & Vendredi",
+    "titleTrack": "Señora",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/9/e/d/e/479ede1e42c24e468ae352215f158f3a.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 3020283,
+    "titleExecutorFull": "Soundwaves & Hysaze",
+    "titleTrack": "Daylight (feat. Britt Lari)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/b/3/0/e/7bb30ee4a2742b6b0e67e19f1434c141.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 2957431,
+    "titleExecutorFull": "Bruno Martini & Zeeba",
+    "titleTrack": "I Do (with Zeeba / Extended)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/b/3/5/c/87b35cb880f8021cd9c0eefc018a314b.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 2952021,
+    "titleExecutorFull": "Srtw, Charity Children",
+    "titleTrack": "Butterflies",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/9/6/3/6fb9632e9ceae8d41c235b8cb48de935.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 3046753,
+    "titleExecutorFull": "R3HAB & Lukas Graham",
+    "titleTrack": "Most People (SUPER-Hi Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/3/6/a/e/2336ae31c4e1370270fe1a343e035d25.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 2952411,
+    "titleExecutorFull": "Juorma",
+    "titleTrack": "Move (feat. Quinn Sojo) [Juorma Edit]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/2/2/f/7/2a22f706b65ca1757291768389d42b36.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 2996053,
+    "titleExecutorFull": "Kidswaste",
+    "titleTrack": "Free",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/a/7/7/6/bba7762e45067eb6a18c75f861a235ba.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 3097800,
+    "titleExecutorFull": "Johny Luv",
+    "titleTrack": "Pleasure & Pain",
+    "coverOriginal": "/202004/16/bb6b60296b278668400e1b0c3e3c23f2.jpeg",
+    "audiofile": "/202004/16/eb1fa1a9d9a3562d60687899f6d38ef3.mp3",
+    "duration": 211
+  },
+  {
+    "id": 2967402,
+    "titleExecutorFull": "Rufus Du Sol",
+    "titleTrack": "You Were Right",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/8/7/a/6/e087a64160eda2fa4cfd31dcdf7843d7.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 3097803,
+    "titleExecutorFull": "Sander W. & Mauro Valdemi",
+    "titleTrack": "Quiet & Dark (feat. Fabriqu3 En France)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/f/0/3/3/85f0335edc222590cb51c6e873c7d69b.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 2957430,
+    "titleExecutorFull": "Arman Cekin",
+    "titleTrack": "Better Days (feat. Faydee & KARRA)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/9/9/b/7/8d99b7fe31a91810c3f3d2e22ae07288.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 2971855,
+    "titleExecutorFull": "SRTW & Mauve",
+    "titleTrack": "Walk Alone (feat. Pearl Andersson)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/d/3/d/5/7/3d3d57d109f582533f531284a43c3e35.jpg",
+    "audiofile": "",
+    "duration": 157
+  },
+  {
+    "id": 2956205,
+    "titleExecutorFull": "Stvcks",
+    "titleTrack": "Walk Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/c/b/a/6/fccba642805e51b2098b26fda6349c87.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 3089918,
+    "titleExecutorFull": "Alena Kita",
+    "titleTrack": "Won't Fall Asleep",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/f/f/4/6/89ff467330c89503410e2fbccc2c1a4c.jpg",
+    "audiofile": "",
+    "duration": 128
+  },
+  {
+    "id": 2966368,
+    "titleExecutorFull": "Ash & Naila",
+    "titleTrack": "Give a Little",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/8/b/5/1/768b514ff813044bc2c97c97cad10659.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 3106888,
+    "titleExecutorFull": "Aradon, Boeuv & Louise Viaene",
+    "titleTrack": "Somebody to Hold",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/0/e/5/3/d30e53330055d68387519e36f1d9d23d.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 3089919,
+    "titleExecutorFull": "Bjarne Hendrik",
+    "titleTrack": "Time to Waste",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/e/e/9/d/f0ee9df36a4e4c1f141b65b218ba9387.jpg",
+    "audiofile": "",
+    "duration": 116
+  },
+  {
+    "id": 2951611,
+    "titleExecutorFull": "Wave Wave",
+    "titleTrack": "Shot (feat. Christopher Blake)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/8/3/4/6/e/08346ef8966a9d28e6c7cc1b2e98bd03.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 3099591,
+    "titleExecutorFull": "Charleon & Vice Vrsa",
+    "titleTrack": "Go Back In Your Body",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/7/2/8/0/7f7280427de0958779ec4ee7cb413de2.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 3094519,
+    "titleExecutorFull": "Cupido",
+    "titleTrack": "I'm Good (Blue)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/e/b/8/6/9eeb8664bbf85a6a9aa028be9dadedac.jpg",
+    "audiofile": "",
+    "duration": 137
+  },
+  {
+    "id": 2950513,
+    "titleExecutorFull": "Dennis Lloyd",
+    "titleTrack": "Never Go Back (Robin Schulz Remix)",
+    "coverOriginal": "/201906/24/0428ed8ec145be9c7d5a0bcc82fb2557.jpeg",
+    "audiofile": "/201906/24/04f56a97c443f722373971e38533b41a.mp3",
+    "duration": 183,
+    "albumTitle": "Never Go Back (Remixes)",
+    "year": "2019"
+  },
+  {
+    "id": 2924620,
+    "titleExecutorFull": "Listenbee & Cosmos & Creature",
+    "titleTrack": "Children (Attom Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/5/1/c/0/7851c0e2bc14b349dde0d847916d23ce.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 3110445,
+    "titleExecutorFull": "Bright Sparks & Ehrling",
+    "titleTrack": "Good to You",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/1/f/5/c/5b1f5c3f6d5df8aed3989f424981c227.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 2956202,
+    "titleExecutorFull": "Philipp Semingo",
+    "titleTrack": "Love Made Me Blind",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/6/4/5/e/5/8645e5ac52a950e7a36ee789047893ec.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 2961554,
+    "titleExecutorFull": "Max Oazo",
+    "titleTrack": "Ain't No Sunshine (feat. Cami)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/0/c/0/2/810c02a4cd5f5a63d0ca506b4843a8cf.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 2969751,
+    "titleExecutorFull": "Syn Cole feat. Caroline Pennell",
+    "titleTrack": "Californication (feat. Caroline Pennell)",
+    "coverOriginal": "/201803/10/fce34be4076149e917d6b455fe7ab489.jpeg",
+    "audiofile": "/201803/10/9ff6e53348773d7bbf4cb04e1de07591.mp3",
+    "duration": 210,
+    "albumTitle": "Californication (VIP Mix)",
+    "year": "2016"
+  },
+  {
+    "id": 2966410,
+    "titleExecutorFull": "Little Venice",
+    "titleTrack": "Loving You the Same (feat. ODBLU)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/8/7/1/7/298717ad22f6a940a57e5e189168b65f.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 2969733,
+    "titleExecutorFull": "Kygo & Miguel",
+    "titleTrack": "Remind Me to Forget (Young Bombs Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/6/b/0/7/256b078877c56b9a92176bfb05093dce.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 3104884,
+    "titleExecutorFull": "Lex & Jasmine Jones",
+    "titleTrack": "Eyes On You (feat. Kelo)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/e/d/d/a/a/deddaa0cc8f4794b150124e000466f3e.jpg",
+    "audiofile": "",
+    "duration": 156
+  },
+  {
+    "id": 2966377,
+    "titleExecutorFull": "Broken Back",
+    "titleTrack": "Happiest Man On Earth (Radio Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/d/b/8/5/a/adb85a5179476997abf67e7cfa252a06.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 2992598,
+    "titleExecutorFull": "Goldbird",
+    "titleTrack": "Purple, Yellow & Red",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/6/1/b/1/6061b15f4eb8caeaa94541313c7294f9.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 3075615,
+    "titleExecutorFull": "MrRevillz",
+    "titleTrack": "More Than You Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/f/c/9/0/0/efc9005ede9a8d9b627ed847327fce06.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 3102876,
+    "titleExecutorFull": "Barry Can't Swim",
+    "titleTrack": "How It Feels",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/3/d/9/0/ea3d90b33601337fe211c5aae6c998b9.jpg",
+    "audiofile": "",
+    "duration": 139
+  },
+  {
+    "id": 2952422,
+    "titleExecutorFull": "SRTW",
+    "titleTrack": "Whispering Still (feat. Charity Children) [Little Rose Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/5/9/7/8/c/35978ccbb2303abf0078f0d3a0ed4093.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 2969731,
+    "titleExecutorFull": "Kav Verhouzer & Jengi",
+    "titleTrack": "Do This Together (feat. Jamila) [Radio Edit]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/7/b/7/8/b67b7886a924cf26f3cc030fc7b4a0f5.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 2916616,
+    "titleExecutorFull": "Lipless, Patrick Baker",
+    "titleTrack": "Stranger",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/e/8/5/2/5/fe852592b8b3260793522f4baeb98162.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 3104887,
+    "titleExecutorFull": "Midnght",
+    "titleTrack": "Under Attack (feat. Sunnie Williams)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/e/5/1/0/f7e5109b6d5c90b55ea105fdb5b290a2.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 960341,
+    "titleExecutorFull": "Matvey Emerson feat Gosha",
+    "titleTrack": "All I Want Is You",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/b/3/1/b/21b31b66be863cdf51391c8a2d7698bb.jpg",
+    "audiofile": "",
+    "duration": 376
+  },
+  {
+    "id": 2951597,
+    "titleExecutorFull": "Regard",
+    "titleTrack": "Ride It",
+    "coverOriginal": "/201911/46/4fd9ab142ca03e2fadd8f9acebb5b221.jpeg",
+    "audiofile": "/201911/46/7242a37cd60a8f64c70b9635fe1c193a.mp3",
+    "duration": 155,
+    "albumTitle": "Ride It"
+  },
+  {
+    "id": 2967387,
+    "titleExecutorFull": "Kygo",
+    "titleTrack": "Sunrise (feat. Jason Walker)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/5/2/6/2/aa5262777469af719273d49acbb67c63.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 2956189,
+    "titleExecutorFull": "James Carter",
+    "titleTrack": "Something About You (feat. BCS)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/9/a/3/0/309a30817f669ea95d8150ef0529ee14.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 2951584,
+    "titleExecutorFull": "Jay Arrow",
+    "titleTrack": "All I Want Is You (Instrumental)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/2/b/0/c/322b0ccb3f3e980778768de13bc75467.jpg",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 1224425,
+    "titleExecutorFull": "Patrick Baker",
+    "titleTrack": "Gone [Vijay & Sofia Zlatko Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/1/2/d/5/f/912d5f400041657e30af9a370254f75a.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 2953634,
+    "titleExecutorFull": "Peachy Pavement",
+    "titleTrack": "More Than Friends (feat. Megan Tibbits)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/3/4/3/0/2/534302b605953d46583105b82c9f0f8a.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 2969756,
+    "titleExecutorFull": "Tim Serin ft. Ashe",
+    "titleTrack": "Stone",
+    "coverOriginal": "/202003/13/3d18e099413452f11cc7bc2b9bf377c6.jpeg",
+    "audiofile": "/202003/13/632ad8e1333b14e2de0d570f21308c1d.mp3",
+    "duration": 212
+  },
+  {
+    "id": 3092087,
+    "titleExecutorFull": "The NGHBRS & Phzes",
+    "titleTrack": "If I Stay",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/4/d/e/6/894de66cbe190dd43b3f5274bf4c982c.jpg",
+    "audiofile": "",
+    "duration": 137
+  },
+  {
+    "id": 2956401,
+    "titleExecutorFull": "nourii",
+    "titleTrack": "Whisper so Loud (feat. Axel Ehnström) [Roxy Tones Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/f/5/f/0/1/5f5f0192ad063948660f0e29d1404e66.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 2967381,
+    "titleExecutorFull": "Dabin feat. Dia Frampton",
+    "titleTrack": "Bloom (feat. Dia Frampton)",
+    "coverOriginal": "/202008/33/1bdaa551336903bc2d8db67c471fb0b0.jpeg",
+    "audiofile": "/202008/33/b3127d727a1bda4295c20cd6f2490cc1.mp3",
+    "duration": 245,
+    "albumTitle": "Wild Youth (Acoustic Remixes)",
+    "year": "2020"
+  },
+  {
+    "id": 2967400,
+    "titleExecutorFull": "Ooyy",
+    "titleTrack": "Heliolingus",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/2/5/0/b/72250b78f1925f36d180099c876d46a8.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 2960675,
+    "titleExecutorFull": "Paige, Sam Knight & Alexandre Bergheau",
+    "titleTrack": "Who Are You Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/6/3/2/4/f66324bfef3131594e5b40f6cb3d01bb.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2971856,
+    "titleExecutorFull": "Viva La Panda",
+    "titleTrack": "California in Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/2/a/4/7/a12a47fd9d875c9b3283eb5ac90c36c2.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 2966370,
+    "titleExecutorFull": "Attom",
+    "titleTrack": "Does It Even Matter",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/a/6/8/a/b6a68a1c1821083c93fe1f999a31c215.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 2953631,
+    "titleExecutorFull": "Nlsn",
+    "titleTrack": "Here with You (MVCA Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/d/a/1/8/f4da180c61427079bf1bc1465c4a3687.jpg",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 2947735,
+    "titleExecutorFull": "De Hofnar, Henri Pfr",
+    "titleTrack": "Do It Again (Feat. Jantine)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/f/0/f/e/c3f0fe896eb4ae092c23800f3cb65f93.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 2954754,
+    "titleExecutorFull": "MVCA",
+    "titleTrack": "Stronger",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/9/6/1/7/1e9617e9297a4436b1cde65846135a6f.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 3116320,
+    "titleExecutorFull": "Nico Morano",
+    "titleTrack": "Juno Love (feat. Mewhy)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/3/5/9/4/5935946070bbbd478dc4fef268d74575.jpg",
+    "audiofile": "",
+    "duration": 446
+  },
+  {
+    "id": 3012085,
+    "titleExecutorFull": "Adon",
+    "titleTrack": "You And Me",
+    "coverOriginal": "/202010/43/21c05b23b009ec42a71bf9b69026ee9b.jpeg",
+    "audiofile": "/202010/43/b757f6cebddd6ac0d604c18987b4ecf1.mp3",
+    "duration": 172,
+    "albumTitle": "You And Me",
+    "year": "2020"
+  },
+  {
+    "id": 3110447,
+    "titleExecutorFull": "José Lucas & Rivo",
+    "titleTrack": "Good Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/6/9/2/3/2/469232ebe026173714eac2575de40015.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 2966061,
+    "titleExecutorFull": "Attom & Frye",
+    "titleTrack": "Way You Move",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/9/5/a/d/7495ad19ba4f083288f8a143dc4584fa.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 3116317,
+    "titleExecutorFull": "Braaten",
+    "titleTrack": "Take a Moment",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/2/c/3/4/b42c346f940384c99cec9d0db2c2b167.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 3116321,
+    "titleExecutorFull": "Patrick Lite",
+    "titleTrack": "Give Me a Lie",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/2/8/2/1/bf282166835913b77ece0a4fec7fd6fb.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 3116319,
+    "titleExecutorFull": "LP Giobbi & Mascolo",
+    "titleTrack": "So Nice To Be In Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/d/3/3/7/acd337ab4097e26afe76dbec7ef180c2.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 3116316,
+    "titleExecutorFull": "ANOTR & Erik Bandt",
+    "titleTrack": "How You Feel (feat. Leven Kali)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/b/4/3/e/52b43e4248b6314ef288ebc0eb0cc7f8.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 3116318,
+    "titleExecutorFull": "Joan Alasta",
+    "titleTrack": "Out Of Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/6/e/0/4/a/86e04a4fe0e6978ffa8c8050158363a0.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 2951599,
+    "titleExecutorFull": "SRTW & Roxy Tones",
+    "titleTrack": "Please Don't Go (feat. BOKI)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/d/6/f/a/65d6fa122818b5d9f151d30115faafcb.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 2997594,
+    "titleExecutorFull": "Armin Van Buuren feat. Jake Reese",
+    "titleTrack": "Need You Now (feat. Jake Reese)",
+    "coverOriginal": "/202012/50/8238b019f7ab37dab69c2bf11b11009b.png",
+    "audiofile": "/202012/50/670a0d8c246fc9aec7ddc661ad9ceede.mp3",
+    "duration": 217,
+    "albumTitle": "Euthymia",
+    "year": "2020"
+  },
+  {
+    "id": 2951580,
+    "titleExecutorFull": "Bakermat",
+    "titleTrack": "Baianá",
+    "coverOriginal": "/201908/32/73e585af9bf398a790ef7bc3df02bb99.jpeg",
+    "audiofile": "/201908/32/a57c55cbe42534640040171960b444f6.mp3",
+    "duration": 177
+  },
+  {
+    "id": 3080791,
+    "titleExecutorFull": "Bjarne Hendrik",
+    "titleTrack": "Dreams",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/b/b/5/e/a7bb5eeb4a194e047b0f8bf98eabc3ca.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 2950562,
+    "titleExecutorFull": "Tomas Skyldeberg",
+    "titleTrack": "7 AM",
+    "coverOriginal": "/202005/22/cfef87b5547ef31fed04ce41ed60a517.jpeg",
+    "audiofile": "/202005/22/ae17d6d9890e41012d487a101d41a780.mp3",
+    "duration": 210,
+    "albumTitle": "7 AM",
+    "year": "2019"
+  },
+  {
+    "id": 3012112,
+    "titleExecutorFull": "Sterkøl & Vinil",
+    "titleTrack": "Take Me Back (feat. Guitk)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/0/6/8/6/2c06862eae6b2887f59200f0d42a3b00.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 3120044,
+    "titleExecutorFull": "Palastic",
+    "titleTrack": "Shoot Me Down (feat. MY PARADE)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/f/2/e/d/f/8f2edf81450210532c8e4e9c89ab630d.jpg",
+    "audiofile": "",
+    "duration": 157
+  },
+  {
+    "id": 2970662,
+    "titleExecutorFull": "minite",
+    "titleTrack": "Down Like That",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/f/7/9/7/d7f7976f5cfe03b7be1adc2348c99926.jpg",
+    "audiofile": "",
+    "duration": 157
+  },
+  {
+    "id": 3124099,
+    "titleExecutorFull": "Shouse",
+    "titleTrack": "Sunrise (Adam Ten Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/4/3/f/b/0a43fb9d41126013e39818116b23c1bc.jpg",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 3125608,
+    "titleExecutorFull": "Elephante & GONE ASTRAY",
+    "titleTrack": "Shine",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/5/8/0/e/fc580e086f1a7c5f6e149a461893ba16.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 2936008,
+    "titleExecutorFull": "Adon, Nicolas Haelg & Sam Halabi",
+    "titleTrack": "Simple Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/f/c/6/5/26fc659072104aefa32b08d84dc5cc10.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 3054371,
+    "titleExecutorFull": "Jane Good",
+    "titleTrack": "Need To Breathe",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/0/a/2/7/d30a274f397b2304c41bdd2658769c76.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 3127916,
+    "titleExecutorFull": "Vikram Dhakal",
+    "titleTrack": "The Same",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/4/5/7/f/4b457fb4909b59367636bb15b18ec013.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 3127927,
+    "titleExecutorFull": "Saimöö",
+    "titleTrack": "More Than You Know (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/c/b/6/9/d5cb691438e59436d9d7c46b8982fa2d.jpg",
+    "audiofile": "",
+    "duration": 145
+  },
+  {
+    "id": 3127913,
+    "titleExecutorFull": "Jane Good & Samuel Miller",
+    "titleTrack": "The One",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/f/0/1/9/4af0193a552300eac3fd6ddc353644cd.jpg",
+    "audiofile": "",
+    "duration": 125
+  },
+  {
+    "id": 3127915,
+    "titleExecutorFull": "Quida & Luke James Shaffer",
+    "titleTrack": "Drift Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/8/b/4/6/b28b462fb633fb38facedde73bc7a085.jpg",
+    "audiofile": "",
+    "duration": 127
+  },
+  {
+    "id": 3010703,
+    "titleExecutorFull": "Patrick Lite & Collin de Groot",
+    "titleTrack": "Under Water",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/2/b/6/8/502b6844cec4c91877eecdb0898fd778.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 3127914,
+    "titleExecutorFull": "KAR & Malina",
+    "titleTrack": "Big Jet Plane",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/1/1/e/6/cf11e6e3bdb39424d94df6403203c024.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 3129375,
+    "titleExecutorFull": "Teddy Beats, Coral Reef & Bikini Bandits",
+    "titleTrack": "Your Love (9PM)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/7/2/3/0/8c723084e9e857ec713952f73c99d698.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 3131476,
+    "titleExecutorFull": "Good Life feat. Elderbrook",
+    "titleTrack": "Good Life",
+    "coverOriginal": "/202307/30/6bf57829c493c705037967f4283bdc5d.jpeg",
+    "audiofile": "/202307/30/1d37326a446ec0e204709b12d208f512.mp3",
+    "duration": 163,
+    "albumTitle": "Good Life (feat. Elderbrook)",
+    "year": "2023"
+  },
+  {
+    "id": 2952764,
+    "titleExecutorFull": "MaUVe",
+    "titleTrack": "Hearts",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/4/4/9/e/70449eec4a413ebc2b0a901beed16a43.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 3131475,
+    "titleExecutorFull": "Avi Snow, MVCA & Zeeba",
+    "titleTrack": "Feel",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/0/5/7/7/b1057772178092fd654980f5e97e0796.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 3131477,
+    "titleExecutorFull": "Lu2Vyk & Da Smile",
+    "titleTrack": "Cambiaron Papeles",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/9/c/5/e/3a9c5ed9cd4ad35c0d5e4022ade0f347.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 3131478,
+    "titleExecutorFull": "YAKO & Michelle Schulz",
+    "titleTrack": "Atlas Hands",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/e/9/7/7/b4e9771997031ab96e4a33d01278adcf.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 3133687,
+    "titleExecutorFull": "Lars Beck & Goldbird",
+    "titleTrack": "Silent Games (feat. Zekt) [UOAK Remix]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/9/7/2/4/6/f972460dbce46c544c908cfc888ed438.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 3133684,
+    "titleExecutorFull": "CYRIL & James Blunt",
+    "titleTrack": "Tears Dry Tonight (VIP Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/3/d/7/e/e03d7eec044141d163921e53fa431115.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 3041682,
+    "titleExecutorFull": "Little Venice",
+    "titleTrack": "Italy (feat. Lisa Rowe)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/7/9/8/5/5/c7985544bb6ce3be25c02e12011ce85d.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 3133683,
+    "titleExecutorFull": "Damian Birdsey",
+    "titleTrack": "Soak Up The Sun",
+    "coverOriginal": "/202510/43/2b3ee6494d091e56a344e267249affb5.jpeg",
+    "audiofile": "/202510/43/c24877b605fbf611409981328fe66189.mp3",
+    "duration": 179,
+    "albumTitle": "Soak Up The Sun",
+    "year": "2025"
+  },
+  {
+    "id": 3133686,
+    "titleExecutorFull": "Chris Ruo, Spijk & Donner",
+    "titleTrack": "Sunrise Never Fades",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/e/b/2/4/31eb246e91221c148ba08b722e9d3b4e.jpg",
+    "audiofile": "",
+    "duration": 140
+  },
+  {
+    "id": 3133685,
+    "titleExecutorFull": "Cal1, L'essay & LoudNæss",
+    "titleTrack": "Wicked Game",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/f/b/1/3/f2fb130a459a7ca47b8ab3d6d07fdcfc.jpg",
+    "audiofile": "",
+    "duration": 157
+  },
+  {
+    "id": 3133688,
+    "titleExecutorFull": "Lonely Night, Nody & Ellou",
+    "titleTrack": "Lost in the Glow",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/0/c/f/2/700cf27b4f2d193c41ab944d2767909c.jpg",
+    "audiofile": "",
+    "duration": 131
+  },
+  {
+    "id": 3027161,
+    "titleExecutorFull": "Meynberg",
+    "titleTrack": "Drive (feat. Adam Wendler & Little Venice)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/3/2/2/d/21322d58e8e09f34a4208ae87e9f1d36.jpg",
+    "audiofile": "",
+    "duration": 159
+  },
+  {
+    "id": 3135435,
+    "titleExecutorFull": "Kygo & Khalid & Gryffin",
+    "titleTrack": "Save My Love",
+    "coverOriginal": "/202602/08/85f32235f2c178e8a962b13ef2bedc6b.jpeg",
+    "audiofile": "/202602/08/227f66a99568077464e42f5e6c40b402.mp3",
+    "duration": 206,
+    "albumTitle": "Save My Love",
+    "year": "2026"
+  },
+  {
+    "id": 3137113,
+    "titleExecutorFull": "Palmero",
+    "titleTrack": "Santoria",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/5/f/1/6/225f1676168fdc6d823d896ef12a01b8.jpg",
+    "audiofile": "",
+    "duration": 147
+  },
+  {
+    "id": 3137112,
+    "titleExecutorFull": "Baked Moon & Mallou",
+    "titleTrack": "In The Headlights",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/d/0/4/c/90d04c0044dae5469634cd91d40c0000.jpg",
+    "audiofile": "",
+    "duration": 138
+  },
+  {
+    "id": 2950358,
+    "titleExecutorFull": "MVCA",
+    "titleTrack": "What Is Right (feat. Sleo)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/6/d/8/d/626d8d65ab3488de930f4c4a262c3dec.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 3137114,
+    "titleExecutorFull": "We Are Friends, Blahkoø & Kinxq",
+    "titleTrack": "June Girl (feat. NYMOU)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/f/3/4/f/fff34fbab7f63d66d9f272ba10ede6a0.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 3010700,
+    "titleExecutorFull": "Callum McBride, Oliver Jack & Sander Nijbroek",
+    "titleTrack": "Everywhere",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/a/b/d/1/6babd12b150c4684f8a12fec36d4e883.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 3079026,
+    "titleExecutorFull": "Lyod",
+    "titleTrack": "On My Way (feat. Tom Auton)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/5/f/4/1/a65f41e5d9c05ffc1102240982c0e86b.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 3137115,
+    "titleExecutorFull": "calm springs & Haisten",
+    "titleTrack": "Wasting Colors",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/2/5/f/a/2225fa58562bc9e6ed37baaadccdfc76.jpg",
+    "audiofile": "",
+    "duration": 163
+  },
+  {
+    "id": 3153631,
+    "titleExecutorFull": "Cozy Sky, SITHEA & NUAGE",
+    "titleTrack": "Sunny Days",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/9/e/c/a/879ecad8bf7c907fb43e702c2b0c676a.jpg",
+    "audiofile": "",
+    "duration": 138
+  },
+  {
+    "id": 3153632,
+    "titleExecutorFull": "Dallien, Aizu & Danny CLLS",
+    "titleTrack": "You're On My Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/7/9/0/2/007902e1c5186cc5fe8fbd9959eb6f3c.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 3153630,
+    "titleExecutorFull": "Baked Moon & Blue My Mind",
+    "titleTrack": "When I Get Old",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/4/6/2/9/e546294c89bed57ddb40450d35aedd56.jpg",
+    "audiofile": "",
+    "duration": 130
+  },
+  {
+    "id": 3153633,
+    "titleExecutorFull": "Harmonee & deCourcy",
+    "titleTrack": "All I Ever See (feat. Fedders)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/9/6/e/4/0096e4f86261ef49fcb88ecc6896deff.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 3159646,
+    "titleExecutorFull": "calm springs & Mallou",
+    "titleTrack": "Mirage",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/b/b/e/e/bfbbeecd48ffe6be94dd349e32030663.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 3159645,
+    "titleExecutorFull": "Palm Monkey, Russi & The Palm Tree Boy",
+    "titleTrack": "AWGAZI",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/6/7/0/2/c36702eb5005e4fbce6b32be176fad0e.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 3159643,
+    "titleExecutorFull": "Kalkovich & Janu",
+    "titleTrack": "Adventure Of A Lifetime",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/2/c/a/d/902cadde44a9e874a019872df31c6092.jpg",
+    "audiofile": "",
+    "duration": 129
+  },
+  {
+    "id": 3159644,
+    "titleExecutorFull": "Naarly & Walk on Water",
+    "titleTrack": "Bajo el Sol",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/3/e/e/0/b13ee0ea6932efb5d424c5d8edfe3fa9.jpg",
+    "audiofile": "",
+    "duration": 152
+  },
+  {
+    "id": 3153634,
+    "titleExecutorFull": "PLÜM & FRENCHGRL",
+    "titleTrack": "Riptide",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/0/5/d/d/0a05dd02ce1ad538ebfcc247f492960c.jpg",
+    "audiofile": "",
+    "duration": 156
+  },
+  {
+    "id": 3162159,
+    "titleExecutorFull": "Emmit Fenn",
+    "titleTrack": "Summer Days",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/3/6/4/b/f8364b303ec123a2031d1aab25cb07e8.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 3162161,
+    "titleExecutorFull": "Monaco Vibes",
+    "titleTrack": "Imperfections",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/9/a/d/5/7/99ad57a70dc3aeb641ce625d380240a5.jpg",
+    "audiofile": "",
+    "duration": 163
+  },
+  {
+    "id": 3162164,
+    "titleExecutorFull": "SRTW",
+    "titleTrack": "What If (feat. Nokyo)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/0/b/c/7/c30bc7916977170f88e9351dc32b163b.jpg",
+    "audiofile": "",
+    "duration": 148
+  },
+  {
+    "id": 3159642,
+    "titleExecutorFull": "EFA, Adrian Fyrla & Lacey",
+    "titleTrack": "Palm Tree (feat. The Palm Tree Boy)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/4/1/9/5/d24195f938c537168e29fd67fc71d762.jpg",
+    "audiofile": "",
+    "duration": 144
+  },
+  {
+    "id": 3153635,
+    "titleExecutorFull": "The kid in blue & Alberto Ciccarini",
+    "titleTrack": "Gravity",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/5/3/a/f/8053af21b489b82138ea1a5c8b649183.jpg",
+    "audiofile": "",
+    "duration": 141
+  },
+  {
+    "id": 3162160,
+    "titleExecutorFull": "Jam Patong",
+    "titleTrack": "Beach (feat. Tom Hengelbrock)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/6/b/e/1/eb6be1672e7f37964b8ffd43959b8d31.jpg",
+    "audiofile": "",
+    "duration": 127
+  },
+  {
+    "id": 3162162,
+    "titleExecutorFull": "Nico Sol",
+    "titleTrack": "Falling in Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/a/1/0/1/8ca1018213e1b9d5465e3d69cb9c90da.jpg",
+    "audiofile": "",
+    "duration": 130
+  },
+  {
+    "id": 3162158,
+    "titleExecutorFull": "Aint",
+    "titleTrack": "Down from This High",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/d/6/7/0/94d67099a240274b763416720e5a09b2.jpg",
+    "audiofile": "",
+    "duration": 110
+  },
+  {
+    "id": 3200446,
+    "titleExecutorFull": "Heim",
+    "titleTrack": "Orange",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/0/d/a/1/180da1299613aef704c05d2d3c747e64.jpg",
+    "audiofile": "",
+    "duration": 153
+  },
+  {
+    "id": 3200448,
+    "titleExecutorFull": "calm springs, Vitaly Gray & Spijk",
+    "titleTrack": "Rhythm Of Your Soul",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/0/b/f/c/580bfc9e46dc0d62f1312258e1888ebc.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 3200447,
+    "titleExecutorFull": "Nora Van Elken",
+    "titleTrack": "We Don't Have to Come Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/9/7/1/8/b69718e35d45613951240faa43f697a9.jpg",
+    "audiofile": "",
+    "duration": 140
+  },
+  {
+    "id": 3200449,
+    "titleExecutorFull": "Lume",
+    "titleTrack": "chasing shorelines",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/b/2/1/d/7fb21dd4b4e476d2b489de758144dcc7.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 3162163,
+    "titleExecutorFull": "Portugal Sunset",
+    "titleTrack": "Bright Blue",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/f/5/5/3/e0f553a802ac1c991728f0447a9000e9.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 3202602,
+    "titleExecutorFull": "Logic1000",
+    "titleTrack": "Jersey (feat. Jam City)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/a/a/0/0/04aa00728513979549e858654a8ea92a.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 3193405,
+    "titleExecutorFull": "Mizmo",
+    "titleTrack": "Hello (The Sun Is Up Where Are You)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/c/8/2/8/11c8286201382ab94b30070284629374.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 3202603,
+    "titleExecutorFull": "Taylor Swift & LP Giobbi",
+    "titleTrack": "Cruel Summer (LP Giobbi Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/e/5/f/c/e6e5fc94d7f0ffc875c411724c8ffc58.jpg",
+    "audiofile": "",
+    "duration": 192
+  }
+]

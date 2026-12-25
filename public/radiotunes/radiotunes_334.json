@@ -1,0 +1,4431 @@
+[
+  {
+    "id": 2022729,
+    "titleExecutorFull": "Noom Café",
+    "titleTrack": "Blue Sky",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/6/2/7/0/0/162700bead134936053494b3be561a20.jpg",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 493292,
+    "titleExecutorFull": "Adelaine Simmons",
+    "titleTrack": "The Groove",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/a/e/9/5/58ae954bff2de69e9b492d524af931d2.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 1788650,
+    "titleExecutorFull": "Openzone Bar",
+    "titleTrack": "Down Under Snowball",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/7/b/c/3/747bc31615439476c2784eba819b564e.jpg",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 344546,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Goodvibes (Song for Thom & Susanne)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/5/1/7/6/1c517695a011c044823e142f5bbf9ff7.png",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 223379,
+    "titleExecutorFull": "York",
+    "titleTrack": "Bye Bye Baby (Chill Out Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/2/3/f/a/2923fa26ff9274f20af0152a8cf7bab3.jpg",
+    "audiofile": "",
+    "duration": 395
+  },
+  {
+    "id": 2272661,
+    "titleExecutorFull": "Cinematic",
+    "titleTrack": "We Are Alone (After Sunset Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/4/8/f/4/c048f474021585c7b5f7793b7d98a075.jpg",
+    "audiofile": "",
+    "duration": 466
+  },
+  {
+    "id": 911170,
+    "titleExecutorFull": "Menik",
+    "titleTrack": "El",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/1/8/5/c/d7185c9ff259ee687a2e5d965c2b08e0.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 720270,
+    "titleExecutorFull": "Chase & Status",
+    "titleTrack": "What Is Right",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/1/3/1/7/ff1317ac1835d75ab5b536f46793f1cd.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 1405420,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "Sun Addicted",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/3/a/a/5/d/f3aa5dfcdee7ecfa52e552b25da9198c.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 871473,
+    "titleExecutorFull": "Josh Mobley",
+    "titleTrack": "Shades Of Blue (Feat. Sonji)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/3/8/a/e/0638ae41a64997c28690afce34184141.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 1223982,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Coming Home (Afterlife Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/e/c/6/8/c4ec689dd83004704134c9903cd64dff.jpg",
+    "audiofile": "",
+    "duration": 305
+  },
+  {
+    "id": 492660,
+    "titleExecutorFull": "Funky Juice Trio",
+    "titleTrack": "Easy Come Easy Go (Into The Silence Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/f/3/d/b/85f3db7fd754142fd9628f06f9120146.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 3079053,
+    "titleExecutorFull": "Hatar",
+    "titleTrack": "Nelumbo Nucifera (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/6/1/8/3/6c61836d0aa4b6a653b272fe35faf42d.jpg",
+    "audiofile": "",
+    "duration": 379
+  },
+  {
+    "id": 1819152,
+    "titleExecutorFull": "Hp. Hoeger",
+    "titleTrack": "Calm Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/b/4/c/4/98b4c4f7b1fe9deb779e8116470e6692.jpg",
+    "audiofile": "",
+    "duration": 320
+  },
+  {
+    "id": 2269701,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Caliente",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/a/f/2/a/ecaf2a4cb1027d6047758da09c919398.jpg",
+    "audiofile": "",
+    "duration": 361
+  },
+  {
+    "id": 1236199,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "Ocean Cruiser (Wavepatcher Cut)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/3/9/e/6/6739e61423e7f63ba2dce8499fb74f03.jpg",
+    "audiofile": "",
+    "duration": 326
+  },
+  {
+    "id": 1250919,
+    "titleExecutorFull": "Marie Therese",
+    "titleTrack": "White Air",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/f/e/a/2/b5fea26b00d82f086f7c85f664542bbb.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 2108562,
+    "titleExecutorFull": "Pascal Dubois",
+    "titleTrack": "Smooth Calling (Slide da Bass Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/c/2/e/3/50c2e3b370e4a465934675e79802ce9d.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 1539699,
+    "titleExecutorFull": "Night Cruzer",
+    "titleTrack": "The Nightcruise (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/d/d/3/0/23dd30672b63ae9b06f2e9af21711dca.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 2799661,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "Cosmopolitan Cocktail (feat. Cafe Americaine) (Mix la nuit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/7/8/5/8/2a78588b98624e70c7b68a40156b70e0.png",
+    "audiofile": "",
+    "duration": 355
+  },
+  {
+    "id": 1227117,
+    "titleExecutorFull": "Anoraak",
+    "titleTrack": "Sunrise To Sunset",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/f/0/2/6/65f02688b1a94e05524aa011cad924e5.png",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 3087,
+    "titleExecutorFull": "Krystian Shek",
+    "titleTrack": "Watching The Waves",
+    "coverOriginal": "/201910/40/06f044e5f8696044b8895e3fc903539b.jpeg",
+    "audiofile": "/201910/40/6f2861565d4d87bb49a3ffdcd8ca706d.mp3",
+    "duration": 187,
+    "albumTitle": "Blue Marine",
+    "year": "2007"
+  },
+  {
+    "id": 1235434,
+    "titleExecutorFull": "Gaelle",
+    "titleTrack": "Haiti (Interlude)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/b/4/3/1/03b431111e311e9030e2b39664a30816.jpg",
+    "audiofile": "",
+    "duration": 163
+  },
+  {
+    "id": 1198515,
+    "titleExecutorFull": "Peter Pearson",
+    "titleTrack": "A Walk In The Park",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/0/d/6/8/800d68f4dde52414744e0289eb2d62fe.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 3100453,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Seven Seas",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/c/b/3/b/75cb3b0bed9c0add6728951056d47436.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 1054145,
+    "titleExecutorFull": "Middle",
+    "titleTrack": "Warm Sunset",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/d/a/b/a/b5daba8123b2c62418487350b9454ae3.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 2790908,
+    "titleExecutorFull": "Pascal Dubois",
+    "titleTrack": "Costa Del Mar (Silent Sea Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/b/e/3/4/7/abe347cc502daf0570e48d4ff2130324.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 1233336,
+    "titleExecutorFull": "Bay Area",
+    "titleTrack": "White Canaria",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/d/2/b/e/0dd2bebe53ec04f47eba4ee0537d84c8.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 604105,
+    "titleExecutorFull": "Amberland",
+    "titleTrack": "Obelisk",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/6/d/0/b/f/86d0bf9c165e3511f671f52e67ff6c86.jpg",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 1404047,
+    "titleExecutorFull": "James Bright",
+    "titleTrack": "Low",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/1/6/6/1/1/916611b83a244f036b5bbbeb7b7e5fe6.jpg",
+    "audiofile": "",
+    "duration": 290
+  },
+  {
+    "id": 697,
+    "titleExecutorFull": "Honeyroot",
+    "titleTrack": "French Theme",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/d/8/4/f/59d84f1b5e88e17a7652059035f78ffe.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 1234550,
+    "titleExecutorFull": "GOOD CHILLAZ",
+    "titleTrack": "No Motion (Jazz Relax Mix)",
+    "coverOriginal": "/201907/30/55f394e9b561aad06f6d2bffcd8154ad.jpeg",
+    "audiofile": "/201907/30/7a40874b3f04fcea66d7731a9df7728a.mp3",
+    "duration": 345
+  },
+  {
+    "id": 940853,
+    "titleExecutorFull": "Christian Hornbostel",
+    "titleTrack": "Free Spirit",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/b/3/d/d/8ab3dd14482ead5e52efaa79cae13d01.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 723318,
+    "titleExecutorFull": "Paul Hardcastle",
+    "titleTrack": "Looking For You",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/9/f/4/a/799f4a02ca45166c037ad27d6d442abd.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 1215993,
+    "titleExecutorFull": "Fous De La Mer",
+    "titleTrack": "Stars And Fishes",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/8/f/b/2/d/48fb2d60a93faaf17e829a22e335aebb.jpg",
+    "audiofile": "",
+    "duration": 322
+  },
+  {
+    "id": 337422,
+    "titleExecutorFull": "Jp-Juice",
+    "titleTrack": "Cette Planete",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/d/9/c/c/b/2d9ccb8ba4faf6b01dcc6c4039bc1965.jpg",
+    "audiofile": "",
+    "duration": 371
+  },
+  {
+    "id": 346308,
+    "titleExecutorFull": "Aquarius",
+    "titleTrack": "Field of Happiness",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/0/7/5/a/47075a9313a678082839bf79a2514f17.jpg",
+    "audiofile": "",
+    "duration": 360
+  },
+  {
+    "id": 1948837,
+    "titleExecutorFull": "Michael E",
+    "titleTrack": "Southern Comfort",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/6/7/8/7/1d6787df5c984ab134b822dc99eba031.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 1234282,
+    "titleExecutorFull": "Mahoroba",
+    "titleTrack": "Des Moments",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/4/6/9/b/5e469bae804ac283fbb8ad0f13cd1306.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 1735506,
+    "titleExecutorFull": "Openzone Bar",
+    "titleTrack": "Mint Julep",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/d/2/6/9/ccd269587c4190d3adaaf24f70b9abe1.jpg",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 3107305,
+    "titleExecutorFull": "Gold Lounge",
+    "titleTrack": "The Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/5/c/3/9/7d5c39e07823833c3b881d71f7fe2a88.jpg",
+    "audiofile": "",
+    "duration": 362
+  },
+  {
+    "id": 344348,
+    "titleExecutorFull": "Reve De Cabaret",
+    "titleTrack": "Trust Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/2/4/0/7/2524076d435d6fdb0bf7d198e4bad2f9.jpg",
+    "audiofile": "",
+    "duration": 346
+  },
+  {
+    "id": 1592942,
+    "titleExecutorFull": "PNFA",
+    "titleTrack": "Paper Boat",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/0/a/a/8/450aa86d5a3f76cf68392f56f7fc47ca.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 1237597,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Dragonfly",
+    "coverOriginal": "/202403/13/26e3168604f779831dff32b4bffeb3bf.jpeg",
+    "audiofile": "/202403/13/aa4a808e1f0b67f30c2bfc28d20ec4f6.mp3",
+    "duration": 367,
+    "albumTitle": "Electronic Space Lounge - Two",
+    "year": "2013"
+  },
+  {
+    "id": 1233330,
+    "titleExecutorFull": "Asian Chill Art",
+    "titleTrack": "Jangtsekiang",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/5/8/1/c/2b581ca7369e50223821a1637347c2bd.jpg",
+    "audiofile": "",
+    "duration": 372
+  },
+  {
+    "id": 1405299,
+    "titleExecutorFull": "Leonard Sign",
+    "titleTrack": "Sea of Shinas",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/3/2/9/7/ff3297cb9793585af0d16364e73cfe77.jpg",
+    "audiofile": "",
+    "duration": 293
+  },
+  {
+    "id": 2967528,
+    "titleExecutorFull": "D.Batistatos & Side Liner",
+    "titleTrack": "Sehnsucht",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/6/9/1/5/8c69151bed5027fa78a245b61653ecad.jpg",
+    "audiofile": "",
+    "duration": 321
+  },
+  {
+    "id": 2100740,
+    "titleExecutorFull": "Manyus Joan Eta",
+    "titleTrack": "Sinful",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/f/b/3/9/3/3fb3932845a55722655eae1de92f8cc7.jpg",
+    "audiofile": "",
+    "duration": 425
+  },
+  {
+    "id": 2899138,
+    "titleExecutorFull": "Schwarz & Funk",
+    "titleTrack": "Cala Llonga (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/4/f/8/5/c84f856bc5b8e05e2c0a4a01a9f23e1b.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 1897165,
+    "titleExecutorFull": "Blue Wave",
+    "titleTrack": "Diving Delights",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/f/f/9/a/cfff9a7814e455b29404503cac8b97f5.jpg",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 587332,
+    "titleExecutorFull": "KLANGSTEIN feat. SINE",
+    "titleTrack": "Klangsine Feat. Sine (Original Mix)",
+    "coverOriginal": "/201910/40/8899d3bdde74ff643887c8f16f8edcbf.jpeg",
+    "audiofile": "/201910/40/050ad65fd712a216abaf65523108d37e.mp3",
+    "duration": 315,
+    "albumTitle": "ATB Sunset Beach DJ Session 2",
+    "year": "2012"
+  },
+  {
+    "id": 2938090,
+    "titleExecutorFull": "Mind into Mind",
+    "titleTrack": "Ready To Fly (Instrumental)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/4/b/6/e/a44b6e0f2a4793de41d3734e42de7d97.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 344071,
+    "titleExecutorFull": "Polished Chrome",
+    "titleTrack": "Beautiful",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/4/a/3/c/804a3c9269c5d4c30274ab7bb41ce3ec.jpg",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 890040,
+    "titleExecutorFull": "Cut Groove",
+    "titleTrack": "Yedeka",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/7/2/4/e/9/1724e9829ab4826868b4ce4aafff77d7.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 492596,
+    "titleExecutorFull": "Jean Mare, Lebensart",
+    "titleTrack": "Longing for You",
+    "coverOriginal": "/201910/40/77a4485d256784307a436f0d82d70866.jpeg",
+    "audiofile": "/201910/40/cd67ad3042ceb39d223decca349e06ed.mp3",
+    "duration": 267,
+    "albumTitle": "Extraordinary Chill Lounge Vol. 2 (Best Of Downbeat Chillout Del Mar Pop Lounge Café Pearls)",
+    "year": "2011"
+  },
+  {
+    "id": 2967532,
+    "titleExecutorFull": "The Avener",
+    "titleTrack": "Conscious Shadows (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/d/f/0/c/65df0c72cc6513b7ffed32aadc8f2072.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 3057755,
+    "titleExecutorFull": "Cantoma",
+    "titleTrack": "Just Landed",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/b/3/e/5/9/ab3e59e4af77ef9f56c836c91098d7bb.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 1233342,
+    "titleExecutorFull": "Cafe Americaine",
+    "titleTrack": "Jade Dream (Asia Fly Cut)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/3/9/4/c/ec394c916e3e8882a4c8f65946a5a664.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 86975,
+    "titleExecutorFull": "Max Melvin",
+    "titleTrack": "Whatever",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/c/5/c/f/dcc5cf7bd753296883f550b36764d1c4.jpg",
+    "audiofile": "",
+    "duration": 407
+  },
+  {
+    "id": 861536,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Melange Electrique",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/6/8/2/0/9/16820924259e7b93603c5b54b0552ca4.jpg",
+    "audiofile": "",
+    "duration": 330
+  },
+  {
+    "id": 1256984,
+    "titleExecutorFull": "PNFA",
+    "titleTrack": "Fight the Feeling",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/f/7/9/9/d0f799764b36ed92ee3ede28c1df1500.jpg",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 2108560,
+    "titleExecutorFull": "Mahoroba",
+    "titleTrack": "City Chord",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/b/f/c/4/63bfc42e254896ca88af997c671c2a24.jpg",
+    "audiofile": "",
+    "duration": 287
+  },
+  {
+    "id": 3110725,
+    "titleExecutorFull": "Alejandro de Pinedo",
+    "titleTrack": "Machu Picchu",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/f/0/7/4/4ef074418a8e7c1320b593e4ca55e933.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 3110713,
+    "titleExecutorFull": "Marga Sol",
+    "titleTrack": "Whispering Clouds (Instrumental Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/a/f/0/1/64af01f6f531e8cd0fc2cd50c9b461af.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 493045,
+    "titleExecutorFull": "Max Melvin",
+    "titleTrack": "Endless",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/6/0/6/5/dc606503bd92b3637f6274f2e0c29f51.jpg",
+    "audiofile": "",
+    "duration": 374
+  },
+  {
+    "id": 3069068,
+    "titleExecutorFull": "Five Seasons",
+    "titleTrack": "Give Me A Little",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/7/3/d/1/db73d1f152b7e35df064fd5375303098.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 173930,
+    "titleExecutorFull": "Collioure",
+    "titleTrack": "Inshore",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/8/8/1/6/258816a9207e1c2290f5fa00f8a515d2.png",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 336614,
+    "titleExecutorFull": "Alex Cortiz",
+    "titleTrack": "Spoonful of Air",
+    "coverOriginal": "/201702/08/4826ff61143ec01adbc710452fabb0a0.jpg",
+    "audiofile": "/201702/08/b3ca96e018b1a89583a446abc59e460b.mp3",
+    "duration": 268,
+    "albumTitle": "Make Believe",
+    "year": "2001"
+  },
+  {
+    "id": 940757,
+    "titleExecutorFull": "Miraflores",
+    "titleTrack": "Baila Conmigo",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/a/c/3/4/0bac34927aece3dbe195e3bbb5e49f2d.jpg",
+    "audiofile": "",
+    "duration": 337
+  },
+  {
+    "id": 2854151,
+    "titleExecutorFull": "Cinematic",
+    "titleTrack": "Empty Room (Daydreaming Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/8/0/9/d/da809d60d149f9c8ec5f58e857365a72.jpg",
+    "audiofile": "",
+    "duration": 414
+  },
+  {
+    "id": 2880010,
+    "titleExecutorFull": "Malkou",
+    "titleTrack": "Chateau De Vincennes",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/d/0/d/e/00d0de183fbd27ae65cf693fda519025.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 338057,
+    "titleExecutorFull": "Eddie Silverton",
+    "titleTrack": "Cooling Aims",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/5/6/7/6/69567660a3a724b3d78f95a87dd1fec6.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 1054271,
+    "titleExecutorFull": "Triangle Sun",
+    "titleTrack": "Karelia",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/f/f/9/7/b/4ff97b1b326777c24bc8a4c5dac6f345.jpg",
+    "audiofile": "",
+    "duration": 446
+  },
+  {
+    "id": 1234963,
+    "titleExecutorFull": "Frank Borell",
+    "titleTrack": "Angels And Angels",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/0/9/c/8/d809c8d4fede149b76b3c309d60aba0a.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 1220945,
+    "titleExecutorFull": "Evolve",
+    "titleTrack": "Where Were You (Sunday Afternoon)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/9/d/a/f/519dafa02bad2f1bb6f4d3bee513d57e.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 1485872,
+    "titleExecutorFull": "Martin Liege",
+    "titleTrack": "New Brand (Blue Nebula Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/a/8/4/b/50a84b27084703b17ee6dd5e668e4d18.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 2919597,
+    "titleExecutorFull": "PNFA",
+    "titleTrack": "Underground River (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/3/c/2/2/fc3c22d0d0e9c596118903fd5257e4bd.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 347294,
+    "titleExecutorFull": "Afterlife",
+    "titleTrack": "Breather (Arithunda Mix)",
+    "coverOriginal": "/201702/06/ea01dcbe68535c02415bc105b4363a15.jpg",
+    "audiofile": "/201702/06/77b5e3935e8c71e550a701ea4efaa20f.mp3",
+    "duration": 323,
+    "albumTitle": "Simplicity Two Thousand CD 2",
+    "year": "2000"
+  },
+  {
+    "id": 2966841,
+    "titleExecutorFull": "Approaching Black",
+    "titleTrack": "A Minute Till Midnight",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/6/c/5/e/516c5e17c8832f6a644084fb29187095.jpg",
+    "audiofile": "",
+    "duration": 362
+  },
+  {
+    "id": 2903786,
+    "titleExecutorFull": "Soundset Сity",
+    "titleTrack": "City Echoes (Kaffeehaus Lounge Mix)",
+    "coverOriginal": "/202404/16/cb11170be4d33d4fce29a033f47f2687.jpeg",
+    "audiofile": "/202404/16/bb6d63525a6beec368464faeeda42dc4.mp3",
+    "duration": 254,
+    "albumTitle": "Café De La Cita, Vol. 1 (Jazzy Bar Lounge & Chill out Tunes to Relax)",
+    "year": "2017"
+  },
+  {
+    "id": 2967530,
+    "titleExecutorFull": "G-Club Presents Banda Sonora",
+    "titleTrack": "Guitarra G (Afterlife Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/5/d/d/d/555dddb9929f512320bf347b59ad5d1d.jpg",
+    "audiofile": "",
+    "duration": 352
+  },
+  {
+    "id": 2888434,
+    "titleExecutorFull": "Magenta",
+    "titleTrack": "Slowsphere (After Ski Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/b/d/2/a/2/abd2a20fa4c22ffffe03ce6c33f26369.jpg",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 1057142,
+    "titleExecutorFull": "Soho Lounge",
+    "titleTrack": "Chiaro Di Luna",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/f/1/2/4/faf124d37f8d6de205345ad1226f2baf.jpg",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 1404046,
+    "titleExecutorFull": "Duane Alpert",
+    "titleTrack": "Cool Experience",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/3/4/8/0/023480ab465ac514ccf10ad148e7ffc1.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 522374,
+    "titleExecutorFull": "Faro",
+    "titleTrack": "Tiramisu",
+    "coverOriginal": "/201910/40/7566e09a2d203908e7845decde142b4f.jpeg",
+    "audiofile": "/201910/40/57467f1ede276539fbc410d2a15d48c9.mp3",
+    "duration": 204,
+    "albumTitle": "Dreaming In Orange",
+    "year": "2011"
+  },
+  {
+    "id": 904182,
+    "titleExecutorFull": "Trillian Miles",
+    "titleTrack": "Summerdust",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/7/9/7/d/fc797d41f6a3f614c3de23b2db08e978.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 1391628,
+    "titleExecutorFull": "Cafe Americaine",
+    "titleTrack": "Infrajam",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/4/e/1/6/8d4e161ad1f9456bd7f1b4af4d081947.jpg",
+    "audiofile": "",
+    "duration": 378
+  },
+  {
+    "id": 1245564,
+    "titleExecutorFull": "Vincent Vegas",
+    "titleTrack": "Via Del Sol (Canyamel Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/d/1/d/8/95d1d8faaf2a78820a1c7579572d5e9e.jpg",
+    "audiofile": "",
+    "duration": 372
+  },
+  {
+    "id": 3073820,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Birdwatching",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/d/2/c/c/8ad2cc8241826c7508fc62dac4f69b6a.jpg",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 620626,
+    "titleExecutorFull": "Night Cruzer",
+    "titleTrack": "Timeless",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/a/5/2/1/ffa52109493a62d261790dc98bc0034a.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 1224493,
+    "titleExecutorFull": "Emancipator",
+    "titleTrack": "All Through the Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/7/b/d/5/307bd51faebe680cc2d9bb9ab32fbfc6.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 1275908,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "Mare Mystico",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/7/e/4/d/777e4d5356c38c6eb847b1840f5a3b02.jpg",
+    "audiofile": "",
+    "duration": 382
+  },
+  {
+    "id": 2923927,
+    "titleExecutorFull": "Amberland",
+    "titleTrack": "Take Air (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/2/b/b/c/092bbcf5377870ae1b7f67c41a0b93e1.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 3073836,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Secrets of the Ocean (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/8/e/0/1/e58e01e87253550f88281b80aa35fd02.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 3069072,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Golden Touch",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/7/0/2/a/82702a5983ae82e6654055963ed163c1.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 2201717,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Aloha",
+    "coverOriginal": "/201803/10/f053a37048c614b3ed7408fbe661575d.jpeg",
+    "audiofile": "/201803/10/1e1ec77c882b5eb355017b1d264a1dfd.mp3",
+    "duration": 249,
+    "albumTitle": "Filmotheque",
+    "year": "2007"
+  },
+  {
+    "id": 17901,
+    "titleExecutorFull": "Proxy Brides",
+    "titleTrack": "Toute la nuit",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/5/e/c/6/5/a5ec65edaec786ab75c72ffb79035ed6.jpg",
+    "audiofile": "",
+    "duration": 339
+  },
+  {
+    "id": 338011,
+    "titleExecutorFull": "K&L",
+    "titleTrack": "Karabuk",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/f/1/1/3/5/5f11354ad9820547b8d7b2808db63c0e.jpg",
+    "audiofile": "",
+    "duration": 127
+  },
+  {
+    "id": 1224006,
+    "titleExecutorFull": "Soulsonic",
+    "titleTrack": "My Heart",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/0/1/a/c/7e01acf451d41096386c863fa689ec7e.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 1234952,
+    "titleExecutorFull": "Sean Hayman",
+    "titleTrack": "Sleeping in the Sand",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/5/2/1/9/5c52196c4c69c870ed2741d8beaef691.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 2878020,
+    "titleExecutorFull": "Vargo",
+    "titleTrack": "The Flow (Aural Float Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/4/9/3/c/39493c1644ac55779a50fa3eb11800ff.jpg",
+    "audiofile": "",
+    "duration": 293
+  },
+  {
+    "id": 3107321,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "One Evening (feat. Zoe Durrant) [Lo-Fi Selection]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/b/d/0/4/31bd04022c919b4174f6f718289ca71f.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 2274170,
+    "titleExecutorFull": "Suspect 44",
+    "titleTrack": "Our Little World (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/2/d/2/e/522d2e8ca873e911428ef600f37e41fd.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 3102120,
+    "titleExecutorFull": "Cafe Americaine",
+    "titleTrack": "Aquamarin (Mermaid Cut)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/f/1/4/7/7df14794d7d40482d0fd09b8abfd7836.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 1173103,
+    "titleExecutorFull": "Newton",
+    "titleTrack": "Oriental Magic Bus",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/b/3/4/2/7/9b3427d0ee0d2730cf7164aa6d3af251.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 3069075,
+    "titleExecutorFull": "Verdacci",
+    "titleTrack": "Lovers",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/0/0/c/3/f700c3f3f2daa7d594302802dc067f13.jpg",
+    "audiofile": "",
+    "duration": 134
+  },
+  {
+    "id": 339424,
+    "titleExecutorFull": "Koala",
+    "titleTrack": "Floating Pillow",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/8/2/f/e/0282fe54e0ce1181df9615b209546159.jpg",
+    "audiofile": "",
+    "duration": 331
+  },
+  {
+    "id": 2992589,
+    "titleExecutorFull": "Sweatson Klank",
+    "titleTrack": "Moving Inward",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/2/5/b/5/6925b5a0c47fe1f52b9ec2cca83d13f2.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 1171146,
+    "titleExecutorFull": "Flashbaxx",
+    "titleTrack": "Movin On",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/f/b/f/a/d8fbfae7c3fcf083214e7454f0f3b416.jpg",
+    "audiofile": "",
+    "duration": 355
+  },
+  {
+    "id": 2692252,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "Artistes De La Mer (Atlantis Mix By Jazzy James Jr)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/3/7/1/9/7437199934aefec37ab9d34d5526f593.jpg",
+    "audiofile": "",
+    "duration": 322
+  },
+  {
+    "id": 2269705,
+    "titleExecutorFull": "Randy Seidman, Rogerio Jardim, Tommy Cunningham",
+    "titleTrack": "Come Back to Me (Polished Chrome Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/5/4/f/5/a254f5fcffaa025bb63f729d6381a7e9.png",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 26700,
+    "titleExecutorFull": "Rey Salinero",
+    "titleTrack": "Didascalias Theme",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/b/c/b/7/5cbcb7c92887c9065209b94e798e13bd.jpg",
+    "audiofile": "",
+    "duration": 314
+  },
+  {
+    "id": 1237599,
+    "titleExecutorFull": "Kim & Buran",
+    "titleTrack": "Into the Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/9/c/3/f/0b9c3ff23895c18ddbb7ffb7d5eafe48.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 2858066,
+    "titleExecutorFull": "Lux",
+    "titleTrack": "Northern Lights",
+    "coverOriginal": "/201808/31/5ae3870d80166fdbcbf9acb925ff556b.jpg",
+    "audiofile": "/201808/31/ce7f788128b59bf95fe3338d87bfff52.mp3",
+    "duration": 269
+  },
+  {
+    "id": 1865972,
+    "titleExecutorFull": "Faro",
+    "titleTrack": "The Persuit of Beauty",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/e/c/9/8/e4ec980767e382b2fc911c8c939f5b02.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 1226297,
+    "titleExecutorFull": "Cane Garden Quartet",
+    "titleTrack": "Ageless",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/1/3/1/0/6e1310802f08dbb817ea1b5309b214df.jpg",
+    "audiofile": "",
+    "duration": 353
+  },
+  {
+    "id": 338017,
+    "titleExecutorFull": "Paulo Sol",
+    "titleTrack": "A Night On Beach",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/3/b/9/7/f73b974e29e2cc0379e79141dcc8b21e.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 3027353,
+    "titleExecutorFull": "Polished Chrome",
+    "titleTrack": "BBQ",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/7/0/9/0/937090ea03eeb0c7b21f905c4e75384c.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 1235717,
+    "titleExecutorFull": "Mystique",
+    "titleTrack": "Essences (Rico Van Basten Chill Mix)",
+    "coverOriginal": "/202004/16/bf3cfc64941ed127869b65d851f82a5d.jpeg",
+    "audiofile": "/202004/16/50ea440f7270d93e35e13b3f964ad343.mp3",
+    "duration": 216,
+    "albumTitle": "Maldives Deluxe Beach Lounge (Relaxing Chill Out Selection From The Top Resorts)",
+    "year": "2014"
+  },
+  {
+    "id": 3027349,
+    "titleExecutorFull": "D. Batistatos",
+    "titleTrack": "Final Liquid",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/f/9/8/b/68f98b83d4e06f617ce0178991a1790c.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 1330112,
+    "titleExecutorFull": "Soundset City",
+    "titleTrack": "Come With Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/5/a/2/6/b15a26cd01f413c79d179b933f93d53b.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 2946940,
+    "titleExecutorFull": "Demetrio Da Soto, Leon El Ray",
+    "titleTrack": "Keep The Sound (Instrumental Rmy By Michael E Frith)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/8/c/6/3/3b8c63912c7d3e3a0502a3edd1f158b4.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 1222320,
+    "titleExecutorFull": "Cupsurfer",
+    "titleTrack": "Finishing The Boat",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/6/e/0/3/3e6e037e0284f6e60bc478449c995c94.jpg",
+    "audiofile": "",
+    "duration": 331
+  },
+  {
+    "id": 1234953,
+    "titleExecutorFull": "Stereo Gringos",
+    "titleTrack": "A Weekend in Barcelona",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/8/b/5/2/f/b8b52f8068bffb622aa933053716b493.jpg",
+    "audiofile": "",
+    "duration": 287
+  },
+  {
+    "id": 3081573,
+    "titleExecutorFull": "Clelia Felix",
+    "titleTrack": "Natural and Pure",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/b/0/9/a/ebb09afde1e13f437d25e89673c1a4f1.jpg",
+    "audiofile": "",
+    "duration": 171
+  },
+  {
+    "id": 1985084,
+    "titleExecutorFull": "Alex Picciafuochi",
+    "titleTrack": "Undersea",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/d/7/4/5/1dd74533e5185e4573d4e61dc2560d5f.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 1215991,
+    "titleExecutorFull": "Airstream One",
+    "titleTrack": "Southern Light",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/3/d/5/d/6d3d5de4d24f1b81a9ea1d5f35de8068.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 1938535,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Snappiness",
+    "coverOriginal": "/201910/40/dffd1db949f54bc783b87af72aca3dcc.jpeg",
+    "audiofile": "/201910/40/546a251383d1880265b22b71f9704a84.mp3",
+    "duration": 146,
+    "albumTitle": "Milchbar - Seaside Season 8 (Compiled by Blank & Jones) vk.com/7p.music",
+    "year": "2016"
+  },
+  {
+    "id": 1054141,
+    "titleExecutorFull": "Krystian Shek",
+    "titleTrack": "Spa Your Chill",
+    "coverOriginal": "/201910/40/8b105ad2a7d8cbe0d7dcf0c503770ddc.jpeg",
+    "audiofile": "/201910/40/b4f3557147ff0027cd5196bffede1853.mp3",
+    "duration": 233,
+    "albumTitle": "Honeymoon Suite Vol. 2",
+    "year": "2007"
+  },
+  {
+    "id": 2226432,
+    "titleExecutorFull": "Living Room",
+    "titleTrack": "World Traveller",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/f/d/e/7/9/4fde795cba7f01e21b7f162b1fbb17e3.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 1223999,
+    "titleExecutorFull": "Good Chillaz",
+    "titleTrack": "Stoned Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/6/8/8/f/1/4688f14072d58889fb39ed346ab44877.jpg",
+    "audiofile": "",
+    "duration": 320
+  },
+  {
+    "id": 1212095,
+    "titleExecutorFull": "My 7sky",
+    "titleTrack": "Way Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/4/e/2/3/1c4e236527a43a39cae8927d8aa90b7a.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 368271,
+    "titleExecutorFull": "Rivera Rotation",
+    "titleTrack": "Waterdrops",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/c/a/6/0/b9ca60540e49525bfc4f3feac748ce25.jpg",
+    "audiofile": "",
+    "duration": 354
+  },
+  {
+    "id": 577342,
+    "titleExecutorFull": "Midnight Stroll",
+    "titleTrack": "Nux",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/6/8/0/d/ba680dadf9ca6c4523001f727b2992ae.jpg",
+    "audiofile": "",
+    "duration": 340
+  },
+  {
+    "id": 3100451,
+    "titleExecutorFull": "Anthony Island",
+    "titleTrack": "Blue Diamond",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/5/6/3/1/7f563142d86b159d4a88aaf9136e36b5.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 3014673,
+    "titleExecutorFull": "Let Em Riot",
+    "titleTrack": "Rad",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/f/c/7/0/b/efc70bcf9eb054fcc1c860a8c4d1464c.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 792495,
+    "titleExecutorFull": "Michael E",
+    "titleTrack": "Bliss You",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/d/9/7/7/e/3d977ef7b4f30deab81c463ee6cbd7cc.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 1021413,
+    "titleExecutorFull": "DZIHAN & KAMIEN",
+    "titleTrack": "Homebase",
+    "coverOriginal": "/201907/30/f4a10575ecea00b460e2d2db27ee6ba8.jpeg",
+    "audiofile": "/201907/30/9926899b52b4598997836e39dab6067a.mp3",
+    "duration": 427,
+    "albumTitle": "Freaks & Icons",
+    "year": "2000"
+  },
+  {
+    "id": 1906009,
+    "titleExecutorFull": "Bananaquit",
+    "titleTrack": "Hold Me Up",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/7/4/3/6/a07436011150f3b3184ccc5c641bd37e.jpg",
+    "audiofile": "",
+    "duration": 380
+  },
+  {
+    "id": 1037451,
+    "titleExecutorFull": "Bobby Deep",
+    "titleTrack": "Angel (Christos Fourkis Lounge Mix)",
+    "coverOriginal": "/201805/19/ebee3fc073c39cf0cc3b05f536065a67.jpeg",
+    "audiofile": "/201805/19/bba767e5b580690db58a7db92511dc1e.mp3",
+    "duration": 374,
+    "albumTitle": "Angel",
+    "year": "2012"
+  },
+  {
+    "id": 1605377,
+    "titleExecutorFull": "Tafubar",
+    "titleTrack": "The Man Who Had Bad Dreams",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/4/6/2/c/9a462c9ea975e56f21f03816514384f8.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 1275913,
+    "titleExecutorFull": "Sky Sergeant",
+    "titleTrack": "Holograms",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/f/d/f/5/49fdf54764242d0f7284f5bb41532230.jpg",
+    "audiofile": "",
+    "duration": 350
+  },
+  {
+    "id": 695326,
+    "titleExecutorFull": "FIVE SEASONS",
+    "titleTrack": "In Your Town",
+    "coverOriginal": "/202403/13/eb35053c6bbc58000845541a3a2f1192.jpeg",
+    "audiofile": "/202403/13/4b56c11360718df6041e4cf622fa342b.mp3",
+    "duration": 227,
+    "albumTitle": "On the Road",
+    "year": "2009"
+  },
+  {
+    "id": 3073835,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Sandcastles",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/d/0/4/9/9ed0497f09f5cabaf304448b228e5063.jpg",
+    "audiofile": "",
+    "duration": 334
+  },
+  {
+    "id": 1263281,
+    "titleExecutorFull": "Don Gorda Project",
+    "titleTrack": "Stay On Course",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/c/7/e/d/e6c7edf61392bd0f68056fe4f3902c32.jpg",
+    "audiofile": "",
+    "duration": 367
+  },
+  {
+    "id": 763948,
+    "titleExecutorFull": "Jaimee",
+    "titleTrack": "Cherish the Day",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/f/e/d/e/3afedee87cc1bc09f528c66f03073266.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 1233326,
+    "titleExecutorFull": "Mahoroba",
+    "titleTrack": "Violet Dreams",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/c/2/e/3/50c2e3b370e4a465934675e79802ce9d.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 183520,
+    "titleExecutorFull": "Misery Boy",
+    "titleTrack": "Need Water",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/8/b/d/8/bd8bd8fc3d12ac8d483b6c6c86f6ce1b.jpg",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 3110712,
+    "titleExecutorFull": "Anthony Island",
+    "titleTrack": "Cala Mitjana (Ichill Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/b/b/7/a/01bb7a18cab92f2704566f5ce1de4471.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 1125394,
+    "titleExecutorFull": "Urban Phunk Society",
+    "titleTrack": "Siesta",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/4/0/7/a/e/4407ae74da9f6e2a2ba1bf815f500098.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 3027354,
+    "titleExecutorFull": "Soundset City",
+    "titleTrack": "Loungebox",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/9/8/3/3/2/198332431ef195406819b7cc4add3d81.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 1275907,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "Cafe Internacional",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/9/f/7/d/669f7d14ff8e140d6f6ad246a0389ffa.jpg",
+    "audiofile": "",
+    "duration": 415
+  },
+  {
+    "id": 1037463,
+    "titleExecutorFull": "FIVE SEASONS",
+    "titleTrack": "Love Apple",
+    "coverOriginal": "/201910/40/e8b6d763ac2d0f5b768b28e99decf6a8.jpeg",
+    "audiofile": "/201910/40/cdc0bad6bb87e512fc1998cd89bfcd3c.mp3",
+    "duration": 223,
+    "albumTitle": "The Remix Sessions",
+    "year": "2010"
+  },
+  {
+    "id": 344214,
+    "titleExecutorFull": "Boot Cut Rockers",
+    "titleTrack": "Blue Beach",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/e/9/f/8/70e9f817e7566d13bd0a444381af5c32.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 2937254,
+    "titleExecutorFull": "Schwarz & Funk",
+    "titleTrack": "Endless Blue",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/3/7/0/4/0/b37040a9642058c89c53933dba29484d.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 2978625,
+    "titleExecutorFull": "El Segundo",
+    "titleTrack": "Blue Marlin (Juan Padilla Serve Chilled Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/f/d/7/4/a6fd744034fae51f7cc5641d128f17c5.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 1021414,
+    "titleExecutorFull": "Exoplanet",
+    "titleTrack": "Ancient Aeons (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/8/0/b/4/7480b4b3d0830537533c518ee3145929.jpg",
+    "audiofile": "",
+    "duration": 561
+  },
+  {
+    "id": 898084,
+    "titleExecutorFull": "Arrojas",
+    "titleTrack": "La Jolie",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/b/0/7/e/d5b07e63392f5e420e7235bb29e9fa6e.jpg",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 1283550,
+    "titleExecutorFull": "Schwarz & Funk",
+    "titleTrack": "Fallen",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/5/a/9/9/0e5a99f73b2686a7bc17ee925c603dd9.jpg",
+    "audiofile": "",
+    "duration": 364
+  },
+  {
+    "id": 2988774,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Ocean View",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/6/7/e/5/b567e5e4f629553ac5de52fd80bf4474.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 2362450,
+    "titleExecutorFull": "Exit Mars",
+    "titleTrack": "Gliding (Comfort Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/9/e/7/a/a19e7acfcbf2c0be322a7de4c9e35f0b.jpg",
+    "audiofile": "",
+    "duration": 321
+  },
+  {
+    "id": 911857,
+    "titleExecutorFull": "Didascalis",
+    "titleTrack": "Together",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/e/7/a/0/01e7a04e25fab75918aaf5054ecd362d.jpg",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 3032708,
+    "titleExecutorFull": "Deeparture",
+    "titleTrack": "Dambes",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/c/d/a/b/60cdab4579984321853813c8c67031f8.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 1819144,
+    "titleExecutorFull": "Marga Sol",
+    "titleTrack": "Buddhanima",
+    "coverOriginal": "/202005/19/fc1ccd8a6fbf97fbbc246f2b0d68c12f.jpeg",
+    "audiofile": "/202005/19/c7f4e9a85cc29a24ed605da09b9ba3ab.mp3",
+    "duration": 376
+  },
+  {
+    "id": 1227316,
+    "titleExecutorFull": "Ross Couch",
+    "titleTrack": "Angel",
+    "coverOriginal": "/201805/19/377f86bb5148e723692a89ff1bd65282.jpeg",
+    "audiofile": "/201805/19/a6f6d70198c073579c8de44a5bbfb235.mp3",
+    "duration": 318,
+    "albumTitle": "Thinking About You EP",
+    "year": "2012"
+  },
+  {
+    "id": 3102122,
+    "titleExecutorFull": "Cinematic",
+    "titleTrack": "Sunset Love (The Funky Light Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/f/1/4/7/7df14794d7d40482d0fd09b8abfd7836.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 870425,
+    "titleExecutorFull": "Sub-Missions",
+    "titleTrack": "Four Horizons",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/c/3/2/b/54c32b1a94c4b4e2a440be33e7599285.jpg",
+    "audiofile": "",
+    "duration": 394
+  },
+  {
+    "id": 1330065,
+    "titleExecutorFull": "Frank Borell",
+    "titleTrack": "Deep Moods",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/a/4/4/b/1ea44b1773bcf248ec4c8fb948811c8a.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 338334,
+    "titleExecutorFull": "Leaking Shell",
+    "titleTrack": "Brown Smoke",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/3/8/3/3/f23833158c900333716e9699151f7b0f.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 2851494,
+    "titleExecutorFull": "Music Paradise",
+    "titleTrack": "Clouds",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/d/4/6/f/4bd46fddfe3aeefa949108701f44d14e.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 1404050,
+    "titleExecutorFull": "Paul Moore",
+    "titleTrack": "My Present",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/2/6/3/d/b2263df719cd99658c476353ff6e2f4b.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 942041,
+    "titleExecutorFull": "Moodorama",
+    "titleTrack": "Weird Love",
+    "coverOriginal": "/201805/19/d676330a2ca36be5de19a0080fb4013f.jpeg",
+    "audiofile": "/201805/19/e3c7d8efe7192cc656b16be78d27a768.mp3",
+    "duration": 293,
+    "albumTitle": "Erotic Lounge 5 - Secret Affairs (CD 1)",
+    "year": "2006"
+  },
+  {
+    "id": 347588,
+    "titleExecutorFull": "Dreamweaver",
+    "titleTrack": "Delicate Emotions (Island Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/1/a/c/4/7e1ac418a0a7251b7ad93f6bfbefc0f4.jpg",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 604138,
+    "titleExecutorFull": "Ocean Dream Liner",
+    "titleTrack": "On The Down-Lo",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/7/1/f/d/c871fd2b48fa677fa75fb47edb4afb6b.jpg",
+    "audiofile": "",
+    "duration": 352
+  },
+  {
+    "id": 2005090,
+    "titleExecutorFull": "Kinobe",
+    "titleTrack": "Slip Into Something More Comfortable (Stephan Hague Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/2/d/0/5/f02d05b0434b3502a8a4bdc61c705b0e.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 1482795,
+    "titleExecutorFull": "Deeper Sublime",
+    "titleTrack": "Gitapad",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/8/c/b/a/838cbaf2d386469e743233a657dd1cf0.jpg",
+    "audiofile": "",
+    "duration": 147
+  },
+  {
+    "id": 340838,
+    "titleExecutorFull": "Albert St. Barth",
+    "titleTrack": "Aqua Del Mar",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/e/6/e/b/9/ae6eb9c41b17a7e1d64746af2fb729a6.jpg",
+    "audiofile": "",
+    "duration": 385
+  },
+  {
+    "id": 1234970,
+    "titleExecutorFull": "Sky Sergeant",
+    "titleTrack": "Hawaii Island Hoppers",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/1/1/0/f/65110f3c22ae908ece21968f5ff1a71a.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 26433,
+    "titleExecutorFull": "Simon Le Grec",
+    "titleTrack": "Touch Me",
+    "coverOriginal": "/202308/33/5f6c67ad83a517b6609fc502e6ea75d3.jpeg",
+    "audiofile": "/202308/33/38e456d3668b1e12c60ff5670e4eb2cc.mp3",
+    "duration": 353,
+    "albumTitle": "Romantique",
+    "year": "2016"
+  },
+  {
+    "id": 2978632,
+    "titleExecutorFull": "Maskara",
+    "titleTrack": "Feel The Nature (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/4/6/2/c/9a462c9ea975e56f21f03816514384f8.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 2967526,
+    "titleExecutorFull": "Approaching Black",
+    "titleTrack": "Back To Darkness",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/2/7/c/8/3127c88fead999c013419120eee84615.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 763696,
+    "titleExecutorFull": "Marco Sandero",
+    "titleTrack": "Winter Piano",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/5/4/4/6/505446afb2328dcb2446f4fc2447431b.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 1275911,
+    "titleExecutorFull": "Frank Borell",
+    "titleTrack": "Mosaic of Images",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/7/e/4/d/777e4d5356c38c6eb847b1840f5a3b02.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 2274166,
+    "titleExecutorFull": "Jack Izzard",
+    "titleTrack": "Deep Relax  (Chillin' Groove Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/c/e/d/c/bdcedcff70ce05fc494d3a2c0ad7901e.png",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 1986959,
+    "titleExecutorFull": "Schwarz & Funk",
+    "titleTrack": "Nebu",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/2/d/f/3/ff2df301e223fe926cebda396b0f1703.jpg",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 2938095,
+    "titleExecutorFull": "V-Sta feat. Jody Purita",
+    "titleTrack": "Rainy Day Feat. Jody Purita (Original Mix)",
+    "coverOriginal": "/201907/30/0c9a0d7ef3e9b6e151befa11fc3a9a72.jpeg",
+    "audiofile": "/201907/30/e84e0691415ac70f9c44ec6d29eb5e2b.mp3",
+    "duration": 240
+  },
+  {
+    "id": 3113491,
+    "titleExecutorFull": "Dadamnphreaknoizphunk",
+    "titleTrack": "Gridiron",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/f/3/0/2/baf302e172b9aeda35e67e5c0d9faf56.jpg",
+    "audiofile": "",
+    "duration": 347
+  },
+  {
+    "id": 3023992,
+    "titleExecutorFull": "Blank & Jones & Jones",
+    "titleTrack": "Coastline",
+    "coverOriginal": "/202110/43/5846969aa2a554875830bee99460c482.jpeg",
+    "audiofile": "/202110/43/49867713f67783a0aa2f8f14eb65bb25.mp3",
+    "duration": 158,
+    "albumTitle": "Coastline",
+    "year": "2021"
+  },
+  {
+    "id": 2988777,
+    "titleExecutorFull": "Deeper Sublime, Krapan",
+    "titleTrack": "Je T'aime (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/6/f/b/f/ee6fbfc5da206f1ae4be1a702f6c4d97.jpg",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 2919592,
+    "titleExecutorFull": "Fairlight",
+    "titleTrack": "Te Amo (Feat. Linda Lowe)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/6/e/a/0/c66ea009590bc4997eae661ef94384b9.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 3057756,
+    "titleExecutorFull": "Five Seasons",
+    "titleTrack": "Self Esteem",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/0/0/2/d/87002daff19025c2b82ba0c110cc4d3e.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 1564574,
+    "titleExecutorFull": "Soundset City",
+    "titleTrack": "Just Lovely",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/1/2/a/d/4a12adb275afc766a8209a94f7b98eb9.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 723081,
+    "titleExecutorFull": "YANTRA MANTRA",
+    "titleTrack": "Pink City",
+    "coverOriginal": "/201910/40/eb7a90694d4746f467d11b70c4bb99ff.jpeg",
+    "audiofile": "/201910/40/81b0b41ffef9d972ee8848fea3783356.mp3",
+    "duration": 240,
+    "albumTitle": "Chill Out, Lounge, Downtempo, Vol.1 (DJ Selection of Hotel Del Mar Greatest)",
+    "year": "2012"
+  },
+  {
+    "id": 1227121,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Touch Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/6/d/8/1/4a6d812a04cfca724515c59933f5ded3.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 713035,
+    "titleExecutorFull": "Sound Behaviour",
+    "titleTrack": "Comfort Zone",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/b/1/8/1/27b181374c93835cbe319ea1113625da.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1038112,
+    "titleExecutorFull": "Marga Sol",
+    "titleTrack": "Tocca Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/7/6/e/1/c376e167dafcb81cb06d5b43b24dc1b2.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 2951411,
+    "titleExecutorFull": "Sunset Boulevard Project, Marc Hartman",
+    "titleTrack": "Sweet Freedom",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/b/e/f/b/c6befb67c9dde91bbd1319969c4d8652.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 344138,
+    "titleExecutorFull": "DJ Riquo",
+    "titleTrack": "Island Delight",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/0/7/5/a/47075a9313a678082839bf79a2514f17.jpg",
+    "audiofile": "",
+    "duration": 396
+  },
+  {
+    "id": 3102121,
+    "titleExecutorFull": "Cinematic",
+    "titleTrack": "Beyond the Horizon (Blue Sky Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/f/1/4/7/7df14794d7d40482d0fd09b8abfd7836.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 2005084,
+    "titleExecutorFull": "Audiotreats",
+    "titleTrack": "Farewell Part A. (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/9/b/5/d/1e9b5ddb0960488fca07ccdbf703fd34.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 349725,
+    "titleExecutorFull": "Gxr",
+    "titleTrack": "Groove Diving",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/e/8/6/b/1/ce86b1f35343ac03a3888022525d0466.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 1819147,
+    "titleExecutorFull": "Igno Pickhan",
+    "titleTrack": "The Quiet Guitar",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/e/f/e/d/9/cefed9ed275b20d4f754fe1c89a0ae40.jpg",
+    "audiofile": "",
+    "duration": 347
+  },
+  {
+    "id": 716090,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Fluffy Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/7/5/b/d/8b75bd3636993e33a7cad30f1589a5d6.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 1484705,
+    "titleExecutorFull": "Yan C",
+    "titleTrack": "A Night In Paradise",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/2/5/d/d/bb25ddc442806dcdb9184851858ec85f.jpg",
+    "audiofile": "",
+    "duration": 624
+  },
+  {
+    "id": 981203,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Mermaid",
+    "coverOriginal": "/202403/13/872ff29ae8f0992862b0fd25e5dd76df.jpeg",
+    "audiofile": "/202403/13/9a7d3ac4e609a38a895bedc965991351.mp3",
+    "duration": 309,
+    "albumTitle": "X-Mas Chillbar Lounge",
+    "year": "2014"
+  },
+  {
+    "id": 3096700,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "South Shore",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/e/f/e/5/e9efe59e4e1a55c5b6c5b9394e4cd28e.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 2988784,
+    "titleExecutorFull": "Weathertunes",
+    "titleTrack": "Parfum De La Provence (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/c/b/8/6/31cb86bfcf5b9a9661f265f28fdac47b.jpg",
+    "audiofile": "",
+    "duration": 337
+  },
+  {
+    "id": 340073,
+    "titleExecutorFull": "Plus49",
+    "titleTrack": "One Man Doing Yoga",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/d/d/8/a/eadd8a86fa6f37ee43b15fc57498ccdd.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 12694,
+    "titleExecutorFull": "Sofa Surfers",
+    "titleTrack": "Sofa Rockers (Richard Dorfmeister Remix)",
+    "coverOriginal": "/202202/05/7819df413de2dcfadfa77d21467d7774.jpeg",
+    "audiofile": "/202202/05/6b7cb2c244ea839bde9802948620180e.mp3",
+    "duration": 301,
+    "albumTitle": "Sofa Rockers",
+    "year": "2012"
+  },
+  {
+    "id": 1215354,
+    "titleExecutorFull": "Guardner",
+    "titleTrack": "N.Y.C.",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/8/8/7/8/a888782ddb0646a0e534db7155e8061d.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 7898,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Reflections",
+    "coverOriginal": "/202403/13/3766d55d8ee93cb3685ac11636565dde.jpeg",
+    "audiofile": "/202403/13/d8fb45e1a2cd664b2201a58b4d591af0.mp3",
+    "duration": 368,
+    "albumTitle": "Sunrider",
+    "year": "2006"
+  },
+  {
+    "id": 792776,
+    "titleExecutorFull": "Tim Angrave",
+    "titleTrack": "Positivism",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/e/4/4/1/0fe441dd58aa611d08047c6ce5b06701.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 2108561,
+    "titleExecutorFull": "Mirage Of Deep",
+    "titleTrack": "Manhattan 3:25 Am",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/f/7/b/9/62f7b96eaba2b203fe2d87b706b26b0f.jpg",
+    "audiofile": "",
+    "duration": 314
+  },
+  {
+    "id": 1837954,
+    "titleExecutorFull": "Van",
+    "titleTrack": "Turkish Coffee",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/4/3/4/d/26434d9ab9633be2851411e84e65eb43.jpg",
+    "audiofile": "",
+    "duration": 333
+  },
+  {
+    "id": 2996521,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Wherever You Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/f/1/c/a/3cf1ca41dc429cb0fae39af6e73bb7d5.png",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 1810288,
+    "titleExecutorFull": "At the Eleventh",
+    "titleTrack": "Venice Beach Girls",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/2/f/b/9/012fb9d2dffb59e4a579b8c4326ab1b4.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 3110727,
+    "titleExecutorFull": "Polished Chrome",
+    "titleTrack": "Let It Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/3/6/6/4/1b36641b95ec68a7702885791a16dc89.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 3113493,
+    "titleExecutorFull": "Ivan Starzev",
+    "titleTrack": "Samui",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/3/0/8/d/c0308d7eaa2e00d36222b2f3771b2136.jpg",
+    "audiofile": "",
+    "duration": 420
+  },
+  {
+    "id": 3063839,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Talkin' Jazz",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/2/3/9/1/412391626ea0128d00bb07e110785082.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 2438289,
+    "titleExecutorFull": "Blackfish",
+    "titleTrack": "Move On",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/6/2/6/b/07626b7a56508c6d7d982723b03a56dc.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 2988244,
+    "titleExecutorFull": "Yppah",
+    "titleTrack": "Pieces",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/5/3/0/5/94530585f479f0ad9973c011f7790e12.jpg",
+    "audiofile": "",
+    "duration": 321
+  },
+  {
+    "id": 2982086,
+    "titleExecutorFull": "Nasser Shibani",
+    "titleTrack": "Time Chase (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/8/2/b/5/1/482b51fb1aed3b13fc49dc10ec872f57.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 1221530,
+    "titleExecutorFull": "Nux",
+    "titleTrack": "Feel The Vibe",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/2/0/a/7/f720a7c9dd52ae861f15200d9eada02c.jpg",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 2767844,
+    "titleExecutorFull": "Guss",
+    "titleTrack": "Milesing",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/5/1/7/c/fa517c14be5a1d6c4f5016412195c607.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 744148,
+    "titleExecutorFull": "Dousk",
+    "titleTrack": "Anagram",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/2/3/5/5/7523553d8d1b743fd882f379c3d095ec.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 3113492,
+    "titleExecutorFull": "Dadamnphreaknoizphunk",
+    "titleTrack": "Illegal Shift",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/f/3/0/2/baf302e172b9aeda35e67e5c0d9faf56.jpg",
+    "audiofile": "",
+    "duration": 414
+  },
+  {
+    "id": 1266743,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Blue Moon",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/7/c/0/5/cc7c052f6f858f167036c023d674cd08.jpg",
+    "audiofile": "",
+    "duration": 369
+  },
+  {
+    "id": 695406,
+    "titleExecutorFull": "Zero 7",
+    "titleTrack": "Give It Away",
+    "coverOriginal": "/201503/30cbb88c0e51d890d6f0fd9ba889a72a.jpg",
+    "audiofile": "/201903/12/30e4776fa2d78122d1f56ca5cbdabee9.mp3",
+    "duration": 308,
+    "albumTitle": "Simple Things"
+  },
+  {
+    "id": 3027429,
+    "titleExecutorFull": "Soundset City",
+    "titleTrack": "The One",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/9/8/3/3/2/198332431ef195406819b7cc4add3d81.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 721273,
+    "titleExecutorFull": "White Noize Project",
+    "titleTrack": "Good Time (Sungroove Mix)",
+    "coverOriginal": "/202011/45/49353cc1927ad90bebd714fa5d6664d5.jpeg",
+    "audiofile": "/202011/45/bac790b2f938cb96b360bc6b3f0ee00f.mp3",
+    "duration": 229,
+    "albumTitle": "The Very Best of Buddha Bar (Relax & Meditation)",
+    "year": "2020"
+  },
+  {
+    "id": 3095200,
+    "titleExecutorFull": "Soundset City",
+    "titleTrack": "Keep on Moving",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/4/d/f/f/824dffecdf6151775a04d88410b12d84.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 1222316,
+    "titleExecutorFull": "Climatic",
+    "titleTrack": "For No Reason At All",
+    "coverOriginal": "/202404/16/aa1030a2549af9f612f4c552f8cb761c.jpeg",
+    "audiofile": "/202404/16/080c19003168b4f88a18005a7ff58276.mp3",
+    "duration": 287,
+    "albumTitle": "Around And About",
+    "year": "2012"
+  },
+  {
+    "id": 3079049,
+    "titleExecutorFull": "Hatar",
+    "titleTrack": "Akomodat",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/1/9/7/b/bc197b5416517789803a580fe4e2eb51.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 3102119,
+    "titleExecutorFull": "Airstream",
+    "titleTrack": "The Art of Lounge (Easy Way Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/f/1/4/7/7df14794d7d40482d0fd09b8abfd7836.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 1233332,
+    "titleExecutorFull": "Panafrican Project",
+    "titleTrack": "Jurassic Path",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/9/8/7/f/70987ff6714b9e8b92db8e2dfa3508d6.jpg",
+    "audiofile": "",
+    "duration": 345
+  },
+  {
+    "id": 981212,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Loving You",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/7/7/a/7/f677a71eb491452a5af7a41c1d3b7313.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 3100452,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Oceanside",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/c/3/f/8/e/0c3f8e428139755e1f489d7125b353d5.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 1537089,
+    "titleExecutorFull": "Brook Sapphire",
+    "titleTrack": "Booze&Juice",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/6/8/3/4/a26834a0724e7c6e770ecd4ac545cea9.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 995480,
+    "titleExecutorFull": "Smooth Deluxe",
+    "titleTrack": "Dream of Insomnia",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/9/c/1/d/5/f9c1d518c7a6f9ab602a88b7074988cc.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 3089943,
+    "titleExecutorFull": "Weber & Weber",
+    "titleTrack": "Music Box (So Precious)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/5/7/a/f/a157af4830bb21a155efbec1f6289b57.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 724673,
+    "titleExecutorFull": "Hior Chronik",
+    "titleTrack": "Still Foggy (Cosmonaut Grechko Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/1/0/8/8/a11088477239af57da5a7d564e06de3d.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 1221522,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Wendy",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/6/4/0/e/d0640e6c7123fd9187ff479d7c713102.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 1590341,
+    "titleExecutorFull": "Ibiza Sunset",
+    "titleTrack": "Falling In Dreams",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/8/b/a/8/d28ba883b8c13db58ec7487f59b99997.jpg",
+    "audiofile": "",
+    "duration": 381
+  },
+  {
+    "id": 1506088,
+    "titleExecutorFull": "Promid",
+    "titleTrack": "Don't Forget Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/7/4/6/e/82746ec0400c3d78e0ccfc0afbb7b1be.jpg",
+    "audiofile": "",
+    "duration": 332
+  },
+  {
+    "id": 695288,
+    "titleExecutorFull": "Ian Pooley",
+    "titleTrack": "Stoyridge Terrace",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/2/2/0/6/8/922068093cc0ecec549e53c2674a1545.jpg",
+    "audiofile": "",
+    "duration": 360
+  },
+  {
+    "id": 2938088,
+    "titleExecutorFull": "Krystian Shek, Nashi Young Cho",
+    "titleTrack": "Sweetwater (Instrumental Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/e/9/d/6/0de9d67bfce4dae696ff668342fed895.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 366808,
+    "titleExecutorFull": "Yogoya",
+    "titleTrack": "Sisi Tartar",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/d/4/1/7/18d417ceafb7c4b3fc43613b269a53e2.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 1698974,
+    "titleExecutorFull": "Urban Phunk Society",
+    "titleTrack": "Love Echoes",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/f/5/4/3/f8f5432d4276862ca68a076e252e7ad9.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 2893772,
+    "titleExecutorFull": "Faro",
+    "titleTrack": "Calypso (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/1/d/0/4/011d04e3c66664d3b900701085cc26f5.jpg",
+    "audiofile": "",
+    "duration": 370
+  },
+  {
+    "id": 1405291,
+    "titleExecutorFull": "Lebensart",
+    "titleTrack": "Die Leichtigkeit des Seins",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/3/2/9/7/ff3297cb9793585af0d16364e73cfe77.jpg",
+    "audiofile": "",
+    "duration": 334
+  },
+  {
+    "id": 1237596,
+    "titleExecutorFull": "Frank Borell",
+    "titleTrack": "Alema",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/d/d/6/2/7/ddd627e9cf85953480658d2cff1e6678.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 344445,
+    "titleExecutorFull": "Sine",
+    "titleTrack": "Smooth Relaxation",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/8/0/f/c/2880fc7e53d13c01cccabe107b8c45c3.jpg",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 1651379,
+    "titleExecutorFull": "Danny Hay",
+    "titleTrack": "Night In",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/a/4/5/a/74a45a23c3a21b6a895fcc7365e63e99.jpg",
+    "audiofile": "",
+    "duration": 394
+  },
+  {
+    "id": 2932720,
+    "titleExecutorFull": "Jahzoviy",
+    "titleTrack": "Memory",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/3/9/a/9/0/b39a901e97d23c351d2b28dc3cf3352f.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 2899135,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Takin' Off",
+    "coverOriginal": "/201808/32/9c887e5feb28c88e27c87a847e5fa484.jpeg",
+    "audiofile": "/201808/32/71336f9edcb066cd89257f0c43b2f5ab.mp3",
+    "duration": 67,
+    "albumTitle": "Relax Edition 11",
+    "year": "2018"
+  },
+  {
+    "id": 2005087,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Island Trip",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/a/f/2/a/ecaf2a4cb1027d6047758da09c919398.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 1250918,
+    "titleExecutorFull": "Joe Le Blanc",
+    "titleTrack": "Financial",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/9/a/b/8/db9ab86acec5a52993b8d7619d4b2588.jpg",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 982041,
+    "titleExecutorFull": "Jeremy Russell",
+    "titleTrack": "Rainforest",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/8/5/4/8/b/88548b60f729483c8bb155fd701321d5.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 3069074,
+    "titleExecutorFull": "Sebastian Davidson & Cir:cle",
+    "titleTrack": "Vacades",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/f/d/9/1/f0fd9159e3f3df3f030ba8aac3a716c0.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 492610,
+    "titleExecutorFull": "Project 2000",
+    "titleTrack": "Belle Du Jour",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/2/9/6/a/d2296a8c2d9eedab2c79a461402fbca2.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 3057754,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Capri",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/9/d/d/7/8d9dd7eadf5e9ea27c6f96a9e6a1ed4d.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 346876,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "California Sunrise",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/b/2/1/a/5eb21a4592069addf03c5eb55d5b80cb.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 3102123,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "Pure Destination (Magico Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/f/1/4/7/7df14794d7d40482d0fd09b8abfd7836.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 338821,
+    "titleExecutorFull": "Groovecatcher",
+    "titleTrack": "Ultramarina (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/a/2/3/8/49a238c6d2962ce1307744a96661c0b0.jpg",
+    "audiofile": "",
+    "duration": 356
+  },
+  {
+    "id": 1083687,
+    "titleExecutorFull": "Eddie Silverton",
+    "titleTrack": "Untouched Beach",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/c/d/8/a/4bcd8a65792d55d249bce398660dacf4.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 2978630,
+    "titleExecutorFull": "Sabrina Waters",
+    "titleTrack": "Sardinia Paradise (Wet Island Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/0/4/c/9/ea04c9d51cc67a7c86797fecf07b99bc.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 3027356,
+    "titleExecutorFull": "Tryst (UK)",
+    "titleTrack": "The Bay",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/8/1/7/8/c881782b2d8ecb66169f7fc0478c3278.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 2923932,
+    "titleExecutorFull": "Merlion",
+    "titleTrack": "Chillin Nightflight (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/1/0/7/e/5d107e49fab9bed727ddac03ae4d6b49.jpg",
+    "audiofile": "",
+    "duration": 376
+  },
+  {
+    "id": 208067,
+    "titleExecutorFull": "Hard Flame",
+    "titleTrack": "Watcher",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/8/0/c/3/dc80c3041e1242d985d928fd3498ff29.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 1482613,
+    "titleExecutorFull": "Surfgreenstrat",
+    "titleTrack": "Look Into the Sky",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/2/d/7/8/7e2d7867d5fd0fc550adf813360949f1.jpg",
+    "audiofile": "",
+    "duration": 310
+  },
+  {
+    "id": 1224010,
+    "titleExecutorFull": "Cafe Americaine",
+    "titleTrack": "Maritime (Caribic Flow Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/4/3/9/b/b4439b46a784ddecdca4301b13625d65.jpg",
+    "audiofile": "",
+    "duration": 338
+  },
+  {
+    "id": 1966186,
+    "titleExecutorFull": "S.D.J.",
+    "titleTrack": "Escape To Campania",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/c/0/4/1/a2c04196e8faf1fcf2c2b15379a8a754.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 2022725,
+    "titleExecutorFull": "Cocogroove",
+    "titleTrack": "Lagoon No. 7 (Guitar Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/f/e/e/5/59fee5bc239058fbe8a359dc3f9063ca.jpg",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 995473,
+    "titleExecutorFull": "Mazelo Nostra",
+    "titleTrack": "Asian Lounge",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/7/7/7/2/957772547d6de2c22a9b26bc461ef0e5.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 983703,
+    "titleExecutorFull": "Newton",
+    "titleTrack": "French Kisses",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/3/4/f/7/7/b34f777bdc9d0c514b5d45500521dd4e.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 3057759,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Soulshine",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/2/3/e/8/fa23e8f46bb7cb8f423258b7701d88ba.jpg",
+    "audiofile": "",
+    "duration": 204
+  },
+  {
+    "id": 2815114,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Feel Good",
+    "coverOriginal": "/201910/40/328048678881fd37327656ec31105a2a.jpeg",
+    "audiofile": "/201910/40/f193eba9af531cb46ee8ac390fd463c7.mp3",
+    "duration": 365,
+    "albumTitle": "Solar Incense",
+    "year": "2002"
+  },
+  {
+    "id": 3092158,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Spring Palms",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/3/4/b/b/9834bb344fa2b8dfa3d1df388099ba6d.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 341777,
+    "titleExecutorFull": "Palma's Mob",
+    "titleTrack": "Orange Textures",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/5/2/5/3/d05253e37e9a2a3a31ba689f80a18be9.jpg",
+    "audiofile": "",
+    "duration": 476
+  },
+  {
+    "id": 1222549,
+    "titleExecutorFull": "Gelka",
+    "titleTrack": "Please Keep Your Ticket Till The End",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/2/2/6/a/6c226a36cbfd2e7d471f5f06da252305.jpg",
+    "audiofile": "",
+    "duration": 365
+  },
+  {
+    "id": 2996516,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Lichtwesen",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/1/2/b/c/4d12bc82d17db7ca5cf7eaea25ace768.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 744041,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Dominion",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/4/a/3/c/804a3c9269c5d4c30274ab7bb41ce3ec.jpg",
+    "audiofile": "",
+    "duration": 337
+  },
+  {
+    "id": 339656,
+    "titleExecutorFull": "Area Code 51",
+    "titleTrack": "Chanchamayo",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/6/a/3/d/9e6a3dc844e95da4a7675f2a661dc844.jpg",
+    "audiofile": "",
+    "duration": 310
+  },
+  {
+    "id": 982547,
+    "titleExecutorFull": "Urban Phunk Society",
+    "titleTrack": "De Janeiro",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/1/7/5/b/15175bf0a6d17d5c6e34efab3ae6e94c.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 338167,
+    "titleExecutorFull": "Fresh Moods",
+    "titleTrack": "Solarcell",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/e/0/7/b/28e07bdf2c0771e1f9d9707735e36f13.jpg",
+    "audiofile": "",
+    "duration": 351
+  },
+  {
+    "id": 2661575,
+    "titleExecutorFull": "Bite My A",
+    "titleTrack": "Discover",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/2/6/d/7/3b26d7a04f37c1c0a34851bbdf53ce2f.jpg",
+    "audiofile": "",
+    "duration": 358
+  },
+  {
+    "id": 1256978,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Divine Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/3/e/3/c/3e3e3c8ba9f62413576c40f32c5b4287.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 344193,
+    "titleExecutorFull": "Sunsphere",
+    "titleTrack": "Beach Walk (Original Intro Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/8/4/3/3/3/3843337515296adfe2f7effd132dabf7.jpg",
+    "audiofile": "",
+    "duration": 370
+  },
+  {
+    "id": 3107303,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Hang Loose",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/4/d/8/b/934d8b1566e0cdcacf74e3dacf212b92.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 995470,
+    "titleExecutorFull": "Magnus Wedberg",
+    "titleTrack": "Red Stone",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/e/4/c/f/c1e4cf656fbee84b670895c555babfb3.jpg",
+    "audiofile": "",
+    "duration": 332
+  },
+  {
+    "id": 3063840,
+    "titleExecutorFull": "Jazz City",
+    "titleTrack": "Easy Living (1 A.M. Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/1/8/b/a/f218ba63c3a8bcecc46e3af5db078a42.jpg",
+    "audiofile": "",
+    "duration": 364
+  },
+  {
+    "id": 2976632,
+    "titleExecutorFull": "Blank & Jones & Jones",
+    "titleTrack": "High Fly",
+    "coverOriginal": "/202011/45/07f390f1b90508f2886500d3a44db81d.jpeg",
+    "audiofile": "/202011/45/8977f1d0525d2422ed07ec794dfe1804.mp3",
+    "duration": 256,
+    "albumTitle": "Milchbar - Seaside Season 12",
+    "year": "2020"
+  },
+  {
+    "id": 2022727,
+    "titleExecutorFull": "Edo",
+    "titleTrack": "Relaxed Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/e/e/c/b/5eeecbf488fc957b6c0cdb5ae10b016a.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 183535,
+    "titleExecutorFull": "Aurys",
+    "titleTrack": "Dinner Delight",
+    "coverOriginal": "/202403/13/e27de2f6ff098cdc0b3f123eaa3f9419.jpeg",
+    "audiofile": "/202403/13/67da14dc524fbaabd092dc395e6ba96d.mp3",
+    "duration": 141,
+    "albumTitle": "Elite Resort (From Smooth Electronics to Refined Female Vocals)",
+    "year": "2013"
+  },
+  {
+    "id": 2976640,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Temptations",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/e/8/3/8/6fe83822d6faf550addef27c9266eed8.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 2107656,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Silhouettes",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/7/a/6/4/a77a6483295358442b47340905d258da.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 1054133,
+    "titleExecutorFull": "Prana Tones",
+    "titleTrack": "Asian Energy",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/d/4/7/6/28d47628ba61be548be50e77f0a60b26.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 1681799,
+    "titleExecutorFull": "Newton",
+    "titleTrack": "Media France",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/2/a/c/6/732ac6c3d0ee737ed517f69715bb0182.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 2969315,
+    "titleExecutorFull": "Ambient Filler",
+    "titleTrack": "Decades Full Of Dreams (We Chill Del Mar Guitar Edit)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/b/c/a/3/c2bca3bf3505f62349402fe77ee7277f.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 1057125,
+    "titleExecutorFull": "Triangle Sun",
+    "titleTrack": "Beautiful",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/6/5/d/0/5b65d0a44afb6706a92aa2556692d005.jpg",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 1224169,
+    "titleExecutorFull": "Phontaine",
+    "titleTrack": "Forever",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/0/0/3/0/020030994f3975678c54855e04263b4d.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 1226299,
+    "titleExecutorFull": "Naoki Kenji",
+    "titleTrack": "Sunset Beach Club",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/3/9/9/6/b23996d6896e5ffffb376e95952e35d3.jpg",
+    "audiofile": "",
+    "duration": 326
+  },
+  {
+    "id": 339434,
+    "titleExecutorFull": "Tojami Sessions",
+    "titleTrack": "The Next Ten Years",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/a/c/9/c/0eac9cf06fb2685bda40931e8fd401de.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 493089,
+    "titleExecutorFull": "Ohm G",
+    "titleTrack": "Island Dreams",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/9/0/9/b/ac909b47b7ef5c53290e692011fb8dd7.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 1275909,
+    "titleExecutorFull": "Frank Borell",
+    "titleTrack": "1001 Dreams",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/b/a/7/b/83ba7bc543d1b06e77e285f7a6c9a4a6.jpg",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 197544,
+    "titleExecutorFull": "Boot Cut Rockers",
+    "titleTrack": "Deep In Our Heart",
+    "coverOriginal": "/201810/42/ef4f5e2fe5e03a65c41413092c61d61e.jpg",
+    "audiofile": "/201810/42/3cc6a9a403fddbbec242e16a0742ed49.mp3",
+    "duration": 351
+  },
+  {
+    "id": 788608,
+    "titleExecutorFull": "Pete Dingon",
+    "titleTrack": "Dive into the Blue",
+    "coverOriginal": "/202609/36/86b36e277adfaa8143904f01b5c45d6b.jpeg",
+    "audiofile": "/202609/36/7a2b2aeccf5dbab7f09b528ec6a78bb1.mp3",
+    "duration": 270,
+    "albumTitle": "The Trumpet Man from New York City (Pete Dingon Presents)",
+    "year": "2018"
+  },
+  {
+    "id": 941791,
+    "titleExecutorFull": "Michael E",
+    "titleTrack": "Land of Beauty",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/f/1/2/4/faf124d37f8d6de205345ad1226f2baf.jpg",
+    "audiofile": "",
+    "duration": 390
+  },
+  {
+    "id": 3057762,
+    "titleExecutorFull": "Weathertunes, Faro",
+    "titleTrack": "The Tourist (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/1/c/2/f/a01c2fae1e67e9b3df14c3e45106aad8.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 1275912,
+    "titleExecutorFull": "Mahoroba",
+    "titleTrack": "Tao Nights",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/b/a/7/b/83ba7bc543d1b06e77e285f7a6c9a4a6.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 2851491,
+    "titleExecutorFull": "Cary August, Computer World",
+    "titleTrack": "Tour De France (St. Tropez Chill)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/5/5/3/9/cc5539dfa5691f704528d0ad06cb96af.jpg",
+    "audiofile": "",
+    "duration": 434
+  },
+  {
+    "id": 2269703,
+    "titleExecutorFull": "Digital Rain",
+    "titleTrack": "First Love (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/1/f/4/c/7/e1f4c7313fa7e24794f487f35eb85194.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 1224000,
+    "titleExecutorFull": "Jerome Ismaae",
+    "titleTrack": "Underwater Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/5/4/0/a/12540a22dde435e9e07f6ea1c160bb44.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 1146131,
+    "titleExecutorFull": "Urban Phunk Society",
+    "titleTrack": "Into The Blue",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/8/c/4/c/f78c4cf4fd9fc3d2386d45c891d1e3c9.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 2201335,
+    "titleExecutorFull": "Airstream",
+    "titleTrack": "Chillin' Guitar",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/a/0/4/7/4ba0474a60955291832ddeeb6d183b1d.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 982412,
+    "titleExecutorFull": "Climatic",
+    "titleTrack": "Juanita",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/6/0/c/9/8b60c906ca25b90fa2ddfa08a12846e6.jpg",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 2960132,
+    "titleExecutorFull": "The Frost",
+    "titleTrack": "Volna (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/3/f/1/6/b/b3f16bce5db7cf02424294001b7ed1f7.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 900276,
+    "titleExecutorFull": "Kama",
+    "titleTrack": "Incanto d'amor",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/5/5/e/4/8b55e4da1c810db888c5a6d4d0ab69f3.png",
+    "audiofile": "",
+    "duration": 343
+  },
+  {
+    "id": 930438,
+    "titleExecutorFull": "Tim Angrave",
+    "titleTrack": "Dream Escape",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/3/6/3/1/073631764e08ae6e4040dd064d6ba08d.jpg",
+    "audiofile": "",
+    "duration": 347
+  },
+  {
+    "id": 925214,
+    "titleExecutorFull": "Bimbotronic",
+    "titleTrack": "Wherever You Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/d/6/8/0/7ed68029c27604db3ba693070e411b9f.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 3050394,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Winelight",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/f/a/e/5/b0fae5fd50d4730e68b9917b5c87aabb.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 1959665,
+    "titleExecutorFull": "Nikolas Miyakis",
+    "titleTrack": "Melrose Avenue",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/8/5/5/0/b/38550b6ae5d31b3a6f94290cca70e9a0.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 1224001,
+    "titleExecutorFull": "Klangstein",
+    "titleTrack": "Run",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/e/6/e/0/b6e6e0fbbad7b6d64b12546f2db8222b.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 1620570,
+    "titleExecutorFull": "Michael E",
+    "titleTrack": "Rainy Thursday",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/a/b/8/e/77ab8e08547563977ccaf96ca92fed11.jpg",
+    "audiofile": "",
+    "duration": 334
+  },
+  {
+    "id": 1235433,
+    "titleExecutorFull": "My 7sky",
+    "titleTrack": "With Love Sankt-Petersburg",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/2/a/a/8/1b2aa8ff4776064fcdf7a67358f53ecb.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 1337,
+    "titleExecutorFull": "Naoki Kenji",
+    "titleTrack": "Mainichi Pia",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/2/7/e/a/6827eabc69c87966178816cdf3d22133.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 3083311,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Ocean Side",
+    "coverOriginal": "/202404/16/586bee198e539999a82e1a67d18cdbc5.jpeg",
+    "audiofile": "/202404/16/4b96396d54deec79ac02f264fab93591.mp3",
+    "duration": 255,
+    "albumTitle": "Beautiful South",
+    "year": "2021"
+  },
+  {
+    "id": 603941,
+    "titleExecutorFull": "Schwarz & Funk",
+    "titleTrack": "Slow Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/2/9/e/6/fc29e6a8953288fe31fba8b80211814c.jpg",
+    "audiofile": "",
+    "duration": 377
+  },
+  {
+    "id": 338227,
+    "titleExecutorFull": "V Dimension",
+    "titleTrack": "Silence Of The Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/1/d/7/1/851d71e8d5502534ec55bbd8327f6c77.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 1173360,
+    "titleExecutorFull": "Noel",
+    "titleTrack": "Chalito",
+    "coverOriginal": "/202004/16/dec8d0d26b4232938103b00fe97fc8c3.jpeg",
+    "audiofile": "/202004/16/4a85f23332630acefaddc7e37a119396.mp3",
+    "duration": 376,
+    "albumTitle": "Ibiza Sexy Summer Lounge (Beach Cafe Chillout Del Mar)",
+    "year": "2010"
+  },
+  {
+    "id": 2866856,
+    "titleExecutorFull": "Weathertunes",
+    "titleTrack": "Road Trip",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/8/0/a/e/0/e80ae017f71308c05462505b9699fe90.jpg",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 907230,
+    "titleExecutorFull": "Elephant Memory",
+    "titleTrack": "Airstream (Las Vegas Club Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/5/d/2/3/a25d23e427e07cc3f577fc43d57f9d38.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 2221382,
+    "titleExecutorFull": "Katoey",
+    "titleTrack": "Serenade (Downtempo Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/f/1/1/1/a0f11195677fa8c3795482e2e8f5ba9f.jpg",
+    "audiofile": "",
+    "duration": 314
+  },
+  {
+    "id": 1225748,
+    "titleExecutorFull": "Sambox",
+    "titleTrack": "Locean Cafe",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/6/a/c/2/9/56ac299edc77433ba6f287255e56264e.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 335978,
+    "titleExecutorFull": "Weathertunes",
+    "titleTrack": "She Comes Walking",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/5/8/5/a/c0585a6bdbb7e7f51c9113fdb9e95f95.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 202237,
+    "titleExecutorFull": "DJ Riquo",
+    "titleTrack": "Dancing at Sunrise",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/c/4/7/9/77c4795dbe439468e1abd711ddf98755.jpg",
+    "audiofile": "",
+    "duration": 336
+  },
+  {
+    "id": 187901,
+    "titleExecutorFull": "Cosmic Orient & Red Buddha",
+    "titleTrack": "Sometimes",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/5/3/e/e/8253ee0416378da854c8547c3c6d9274.jpg",
+    "audiofile": "",
+    "duration": 551
+  },
+  {
+    "id": 940791,
+    "titleExecutorFull": "Fresh Moods",
+    "titleTrack": "Rhythmbreeze",
+    "coverOriginal": "/202403/13/e9ce332e8cc1829df25263947e84c16e.jpeg",
+    "audiofile": "/202403/13/162cb247c93c7e7dc39f3eee56375f77.mp3",
+    "duration": 448,
+    "albumTitle": "Collected 1996-2006",
+    "year": "2016"
+  },
+  {
+    "id": 11275,
+    "titleExecutorFull": "Frank Borell",
+    "titleTrack": "Icarus",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/2/e/7/4/502e74da79d1f5e3072df18443237045.jpg",
+    "audiofile": "",
+    "duration": 357
+  },
+  {
+    "id": 3037492,
+    "titleExecutorFull": "Michael E",
+    "titleTrack": "Blue Skies",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/b/6/2/c/f/9b62cfd37b0cdef6f46b616402d881f7.png",
+    "audiofile": "",
+    "duration": 320
+  },
+  {
+    "id": 347643,
+    "titleExecutorFull": "GROOVECATCHER",
+    "titleTrack": "Cafe De La Plage",
+    "coverOriginal": "/201805/19/d93b59ef32fe8107c016a49cace262c0.jpeg",
+    "audiofile": "/201805/19/70b4ffeb818ab2714ab6de071cd8540c.mp3",
+    "duration": 304,
+    "albumTitle": "After The Rain",
+    "year": "2006"
+  },
+  {
+    "id": 336794,
+    "titleExecutorFull": "Grooveprofessor",
+    "titleTrack": "Summerbreeze",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/9/4/8/3/c394832f0d3d63558ec3432f1c43d5ec.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 1330118,
+    "titleExecutorFull": "Lebensart",
+    "titleTrack": "Eastern Sunset",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/6/8/1/3/f868139a43c398255d8228dc51c902ab.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 1222319,
+    "titleExecutorFull": "Climatic",
+    "titleTrack": "Sideways",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/9/c/3/0/a99c304e53eac99776c1601473eee43d.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 1224502,
+    "titleExecutorFull": "Chillwalker",
+    "titleTrack": "Chillwalker",
+    "coverOriginal": "/201910/40/97792e5c09bf27ad1726615b123636d7.jpeg",
+    "audiofile": "/201910/40/cab2055ab9cf1ba9d5bcc94300989b25.mp3",
+    "duration": 316,
+    "albumTitle": "Fine Tunes Del Mar",
+    "year": "2007"
+  },
+  {
+    "id": 3057758,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Danse Avec Moi",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/2/3/e/8/fa23e8f46bb7cb8f423258b7701d88ba.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 785171,
+    "titleExecutorFull": "Van",
+    "titleTrack": "Changes (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/1/d/d/6/a31dd6e8c8bea849fe0bf2b5c5ab7894.jpg",
+    "audiofile": "",
+    "duration": 381
+  },
+  {
+    "id": 1195774,
+    "titleExecutorFull": "Planet Lounge",
+    "titleTrack": "Shiva Dance",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/9/2/7/6/129276ca41bea97d92d38aeba325babf.jpg",
+    "audiofile": "",
+    "duration": 355
+  },
+  {
+    "id": 42896,
+    "titleExecutorFull": "Telepopmusik",
+    "titleTrack": "Breathe",
+    "coverOriginal": "/201811/48/907a259dae49a3e3f57e533b98043285.jpeg",
+    "audiofile": "/201811/48/4ad09e1ceb1b7015ccc16824627831dd.mp3",
+    "duration": 276,
+    "albumTitle": "Genetic World",
+    "year": "2001"
+  },
+  {
+    "id": 1613500,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Aerosol",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/7/5/b/d/8b75bd3636993e33a7cad30f1589a5d6.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 340333,
+    "titleExecutorFull": "Goloka",
+    "titleTrack": "Compromise",
+    "coverOriginal": "/201803/10/6e34ff8803e05ba5669a61152a49cc68.jpeg",
+    "audiofile": "/201803/10/ea6b0bbfacd61e73d34c43fbd350aa96.mp3",
+    "duration": 297,
+    "albumTitle": "music in style",
+    "year": "2007"
+  },
+  {
+    "id": 2809561,
+    "titleExecutorFull": "E-Motive",
+    "titleTrack": "Street Waves",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/a/3/7/b/e2a37b0326a3a31afe3762fceb393147.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 378585,
+    "titleExecutorFull": "Christos Fourkis",
+    "titleTrack": "Icons",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/9/0/9/b/ac909b47b7ef5c53290e692011fb8dd7.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 2996522,
+    "titleExecutorFull": "Schiller",
+    "titleTrack": "Strandmusik",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/f/6/6/2/a2f6627355b155913a692798ecb85c0f.jpg",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 222546,
+    "titleExecutorFull": "Cicada",
+    "titleTrack": "Elle Et Moi",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/e/8/4/7/9/fe8479aaf8544bc122fe612dd5b0d267.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 3108941,
+    "titleExecutorFull": "Schwarz & Funk & Melon Monkey Club",
+    "titleTrack": "Otro Lugar",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/e/c/8/9/bcec8903520ff0c61e8c20eb6f400170.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 3073834,
+    "titleExecutorFull": "Chillson",
+    "titleTrack": "Across the Atlantic (feat. Marc Hartman)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/a/c/0/f/03ac0fd96d78b459b28b00656bde6c31.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 2232967,
+    "titleExecutorFull": "Polished Chrome",
+    "titleTrack": "Ladybug Is Dreaming of Apple Pie",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/6/1/c/d/6d61cd4cfc1b5c2733551acea4280d09.jpg",
+    "audiofile": "",
+    "duration": 358
+  },
+  {
+    "id": 1404048,
+    "titleExecutorFull": "Mark Mars",
+    "titleTrack": "Ship's Lounge",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/f/4/d/a/a/8f4daa4c2f4dd137bf92ebb5ca3fcb89.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 1224171,
+    "titleExecutorFull": "Sonic Adventure Project",
+    "titleTrack": "Haze",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/d/4/6/4/6ed464318ba617b77a28a32f02b7bc50.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 685292,
+    "titleExecutorFull": "Wine & Dine",
+    "titleTrack": "Sunset Thougts (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/5/d/f/b/da5dfb87152686e93f503ef01dfd203e.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 2893768,
+    "titleExecutorFull": "4 Wings",
+    "titleTrack": "Penelope (Original Mix From Cafe' Del Mar)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/9/6/5/b/57965b21432804630a7c1a9c8763b06e.jpg",
+    "audiofile": "",
+    "duration": 372
+  },
+  {
+    "id": 2932712,
+    "titleExecutorFull": "Axel B",
+    "titleTrack": "Dark Lights",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/a/d/6/3/7cad6353e2e218615e9b27e2dab88625.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 723643,
+    "titleExecutorFull": "DJ Maretimo",
+    "titleTrack": "La mère du génie",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/0/8/b/c/b408bc2bb5e7fc1fd209c2f24599fe7d.jpg",
+    "audiofile": "",
+    "duration": 305
+  },
+  {
+    "id": 3050396,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Coming Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/1/e/2/7/111e270f2f039cf090e378d70cdc8778.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 3105504,
+    "titleExecutorFull": "Daze Prism",
+    "titleTrack": "Alkali",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/b/0/8/2/e6b082e12752e5e5686af74528b3b2b8.jpg",
+    "audiofile": "",
+    "duration": 332
+  },
+  {
+    "id": 378600,
+    "titleExecutorFull": "Double Wave",
+    "titleTrack": "Psychedelic",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/c/c/e/b/eccceba84874fb7660e2f87727630ba2.jpg",
+    "audiofile": "",
+    "duration": 346
+  },
+  {
+    "id": 1264535,
+    "titleExecutorFull": "Cafe Americaine",
+    "titleTrack": "Mango Muffins",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/3/3/7/e/c6337e611300d88df4fa56caa65797b1.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 2974919,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Like The Sunset (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/0/d/d/c/230ddc1afbbbf443e7d3116e8cce57dd.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 1212111,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Aurora Dub",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/4/e/8/f/694e8f24df859d2a349b3095f9bac368.jpg",
+    "audiofile": "",
+    "duration": 360
+  },
+  {
+    "id": 344117,
+    "titleExecutorFull": "Magic Waves",
+    "titleTrack": "Remember",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/8/4/3/3/3/3843337515296adfe2f7effd132dabf7.jpg",
+    "audiofile": "",
+    "duration": 344
+  },
+  {
+    "id": 930888,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Satelight",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/e/c/e/1/c/dece1c141a41f4e42de4fb6ea913d654.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 1256980,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Journey To A Star",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/6/7/9/3/826793ce7f5bd6e1ec85dae5d185f72f.png",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 784106,
+    "titleExecutorFull": "Gary B",
+    "titleTrack": "The Moon",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/8/5/7/b/9/4857b9255850ed07af62f1db3585743b.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 1058084,
+    "titleExecutorFull": "Man In The Moon",
+    "titleTrack": "Flying Upside Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/b/a/f/4/5/abaf455471aa90bdf56298f35fb492e3.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 183521,
+    "titleExecutorFull": "Miklos Vajda",
+    "titleTrack": "The Sun Breaks Over The Mountains",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/5/2/5/d/18525d1c5b44272171ea76afb7a53b5e.jpg",
+    "audiofile": "",
+    "duration": 365
+  },
+  {
+    "id": 1234965,
+    "titleExecutorFull": "Pascal Dubois",
+    "titleTrack": "Deep Into The Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/1/1/0/f/65110f3c22ae908ece21968f5ff1a71a.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 1485882,
+    "titleExecutorFull": "Roberto Sol",
+    "titleTrack": "Gentle Reminder",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/e/d/6/6/cbed66790903f7d6b7a3bd4e3ae30fbb.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 579353,
+    "titleExecutorFull": "Deeper Sublime",
+    "titleTrack": "Radio Chill",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/e/2/8/c/8ae28c1a2d9b876a204bb330fbcbe54e.jpg",
+    "audiofile": "",
+    "duration": 387
+  },
+  {
+    "id": 1033230,
+    "titleExecutorFull": "Pedro Amblar",
+    "titleTrack": "Las Ramblas",
+    "coverOriginal": "/202403/13/dc5f3f3eff99079d886e589ceac4ffae.jpeg",
+    "audiofile": "/202403/13/0e83e7b6024c53be3af0d6b5feef6fa7.mp3",
+    "duration": 195,
+    "albumTitle": "Mediterranean Lounge House",
+    "year": "2015"
+  },
+  {
+    "id": 659508,
+    "titleExecutorFull": "Colorhythm",
+    "titleTrack": "Charm",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/c/2/9/3/c1c293deba8ef9260a7beead843068ff.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 2988775,
+    "titleExecutorFull": "Clinton Affair",
+    "titleTrack": "Amber",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/b/f/b/c/82bfbc907d8f3c346f41e436efcfb73b.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 2805006,
+    "titleExecutorFull": "Philip Aniskin & Alexsey Krapotkin",
+    "titleTrack": "Sexorica (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/3/6/a/7/2e36a7e8bff806e8b5ab67a7f992ee4b.jpg",
+    "audiofile": "",
+    "duration": 353
+  },
+  {
+    "id": 1959668,
+    "titleExecutorFull": "Tabitha Jones",
+    "titleTrack": "Wine Bar",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/b/7/2/c/d7b72cbf2890fc456f8dd7436cc56973.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 604034,
+    "titleExecutorFull": "Climatic",
+    "titleTrack": "L'Horizzonte",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/6/0/d/2/fd60d20eb4f4475509321cfaab567c88.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 3057761,
+    "titleExecutorFull": "Velvet Lounge Project",
+    "titleTrack": "Undecided Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/7/7/8/f/31778fd98642bb05b1cfe841d16687cf.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 1825907,
+    "titleExecutorFull": "Living Room",
+    "titleTrack": "Space Traveller",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/b/c/5/6/ecbc5621c4da559f3f5de98552636f6a.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 713727,
+    "titleExecutorFull": "Fresh Moods",
+    "titleTrack": "Rhythmbreeze",
+    "coverOriginal": "/202403/13/e9ce332e8cc1829df25263947e84c16e.jpeg",
+    "audiofile": "/202403/13/162cb247c93c7e7dc39f3eee56375f77.mp3",
+    "duration": 448,
+    "albumTitle": "Collected 1996-2006",
+    "year": "2016"
+  },
+  {
+    "id": 259613,
+    "titleExecutorFull": "Dj Sleeptalker",
+    "titleTrack": "Autumn Leaves",
+    "coverOriginal": "/202403/13/0f775f80c95422b889c4d77c18832f05.jpeg",
+    "audiofile": "/202403/13/cc66cd46b9e6fad313e89580e9c1c26d.mp3",
+    "duration": 222,
+    "albumTitle": "Pegasus from Space",
+    "year": "2015"
+  },
+  {
+    "id": 2951406,
+    "titleExecutorFull": "Domestic Technology",
+    "titleTrack": "Lu Bagnu",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/7/2/3/8/b/b7238b7d39831eb06c3a2ad01944473e.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 1057123,
+    "titleExecutorFull": "Soundlift",
+    "titleTrack": "Savage Islands (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/e/9/f/4/05e9f49e4f67a5f795be722bd79089fa.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 3096702,
+    "titleExecutorFull": "Marc Hartman",
+    "titleTrack": "Fly Bird Fly (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/9/c/8/5/d99c85a3f4d1fb48ebcae3cb2c5202bf.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 363367,
+    "titleExecutorFull": "Faro",
+    "titleTrack": "Shape Of Sence",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/0/2/5/a/0d025a4234dd47b87c4c9e959b16cb9d.jpg",
+    "audiofile": "",
+    "duration": 361
+  },
+  {
+    "id": 53476,
+    "titleExecutorFull": "Polished Chrome",
+    "titleTrack": "2night",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/8/b/9/7/a68b972a6ec7f403270ca559d7e8af64.jpg",
+    "audiofile": "",
+    "duration": 326
+  },
+  {
+    "id": 1180848,
+    "titleExecutorFull": "Don Gorda",
+    "titleTrack": "A Taste of you",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/0/b/d/0/3b0bd012aa5650cd7de0ebff4dd49e55.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 724361,
+    "titleExecutorFull": "Diascries",
+    "titleTrack": "Anemone",
+    "coverOriginal": "/201908/35/3bbbc5666c3a9c679125fcea7b6c0baf.jpeg",
+    "audiofile": "/201908/35/7e14eda6bf79820f66f3bc598a1871b1.mp3",
+    "duration": 323
+  },
+  {
+    "id": 2842114,
+    "titleExecutorFull": "Roberto Sol",
+    "titleTrack": "So Awesome (Cafe Del Mar Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/f/2/f/d/6/1f2fd6379a353eb0fe8588697ef5a7f9.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 122743,
+    "titleExecutorFull": "Sandsun",
+    "titleTrack": "Buk",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/d/4/c/1/6ed4c1901273c0ca08aeb71bd840ecbb.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 492663,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Maison Á La Mer",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/1/f/0/4/5b1f048bd2bc5ea7fe731e794433a31a.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 1037465,
+    "titleExecutorFull": "Moon & Benk",
+    "titleTrack": "Pimp My Style (Hed Kandi Served Chilled Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/f/8/b/d/96f8bddb22de029a87daa63e001b422e.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 368947,
+    "titleExecutorFull": "Michel Petit",
+    "titleTrack": "Voyage A Tipaza",
+    "coverOriginal": "/201806/25/0696a60bc24d77616bb86a2ad1f50465.jpeg",
+    "audiofile": "/201806/25/c34b4c75e9dc3bc7ca77de41bdc3a194.mp3",
+    "duration": 319,
+    "albumTitle": "Paradise Island Vol. 1",
+    "year": "2008"
+  },
+  {
+    "id": 1871079,
+    "titleExecutorFull": "Faro",
+    "titleTrack": "Subtle Land",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/1/d/0/4/011d04e3c66664d3b900701085cc26f5.jpg",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 2960129,
+    "titleExecutorFull": "Mailky",
+    "titleTrack": "Flawless",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/8/9/2/8/a18928d553042e65d99064c1ca121620.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 2988781,
+    "titleExecutorFull": "Loft Tapes",
+    "titleTrack": "Tears Shrieking",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/5/8/b/8/7/f58b8706226110defc1971f9b40f8f59.jpg",
+    "audiofile": "",
+    "duration": 372
+  },
+  {
+    "id": 2212827,
+    "titleExecutorFull": "Sean Hayman",
+    "titleTrack": "Deep Believe",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/2/5/d/f/f725dfce25cbee45fde3669e9173ead5.jpg",
+    "audiofile": "",
+    "duration": 336
+  },
+  {
+    "id": 2995915,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Femme Fatale",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/c/d/8/b/e2cd8b07fd53eb5c9c6a858c7bcbe5e4.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 723039,
+    "titleExecutorFull": "Paul Hardcastle Feat. Maxine Hardcastle",
+    "titleTrack": "Soft Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/7/d/c/8/5b7dc84ac9bf22d8d90ba453c41b09fe.jpg",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 2894847,
+    "titleExecutorFull": "Faro",
+    "titleTrack": "Shadows (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/1/d/0/4/011d04e3c66664d3b900701085cc26f5.jpg",
+    "audiofile": "",
+    "duration": 320
+  },
+  {
+    "id": 1286690,
+    "titleExecutorFull": "Stefano Mastronardi",
+    "titleTrack": "It's Lounge Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/9/6/c/1/8a96c1548bd628179f045b8cce0e028e.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 3107304,
+    "titleExecutorFull": "Gold Lounge",
+    "titleTrack": "Hope",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/2/6/d/4/c026d4af3cc5e839a860130682fbc7f2.jpg",
+    "audiofile": "",
+    "duration": 290
+  },
+  {
+    "id": 1330050,
+    "titleExecutorFull": "Frank Borell",
+    "titleTrack": "Beauty Lights",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/e/6/3/0/0/ce6300bf38ca5f94caa803b2ec6c4112.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 788631,
+    "titleExecutorFull": "Naoki Kenji",
+    "titleTrack": "E-Qualize",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/f/3/4/d/47f34d1132949d23fd5f897766c40d7b.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 887128,
+    "titleExecutorFull": "44th Floor",
+    "titleTrack": "Saint Placid",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/3/4/2/5/2a34258e9d7ccb21a53717645f1fdb37.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 3096701,
+    "titleExecutorFull": "Gary B",
+    "titleTrack": "Blue Horizon (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/4/5/5/9/a/44559a977d66f39d15f103b42c913b7c.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 1768690,
+    "titleExecutorFull": "Urban Phunk Society",
+    "titleTrack": "Shadow Play",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/d/2/0/c/1cd20c8b15a31a255bffac677d6d36aa.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 3107307,
+    "titleExecutorFull": "Openzone Bar",
+    "titleTrack": "Bay Breeze",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/5/8/5/1/c45851ffcff7ac3a8be05ca7770d1cee.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 763653,
+    "titleExecutorFull": "Terry Lee Brown Junior",
+    "titleTrack": "Moody Afternoon",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/1/9/5/3/a81953c89be8fcb464588f16ab7ecb93.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 2992585,
+    "titleExecutorFull": "Peter Pearson",
+    "titleTrack": "Chilled to the Heart",
+    "coverOriginal": "/202308/33/1fa5a8b7932f4cdbcce3f9849668b1b7.jpeg",
+    "audiofile": "/202308/33/56d2fa4495a2226a4c28c2d3aa0cf930.mp3",
+    "duration": 263,
+    "albumTitle": "Under the Spell",
+    "year": "2020"
+  },
+  {
+    "id": 985860,
+    "titleExecutorFull": "Michael E",
+    "titleTrack": "A Good Place",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/4/c/1/7/d74c175e68feb5943e29591b084a0d94.jpg",
+    "audiofile": "",
+    "duration": 350
+  },
+  {
+    "id": 1875625,
+    "titleExecutorFull": "Stepo Del Sol",
+    "titleTrack": "Heaven On Earth",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/5/8/4/6/23584668446ce6669fc3c6b4165b060b.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 344561,
+    "titleExecutorFull": "CODE 12",
+    "titleTrack": "Nightfly",
+    "coverOriginal": "/201902/06/7391dfd5e31aaa07c505afc9e0a5d58b.jpeg",
+    "audiofile": "/201902/06/794ba4b4c7efcac5ed00ec98e307f020.mp3",
+    "duration": 406,
+    "albumTitle": "Ravermeister Vol. I",
+    "year": "1995"
+  },
+  {
+    "id": 2022726,
+    "titleExecutorFull": "DEEPER SUBLIME",
+    "titleTrack": "Someone Like You",
+    "coverOriginal": "/202206/24/9af2e20dac9bcb77f826be3ec65defec.jpeg",
+    "audiofile": "/202206/24/93003ae06a17ac71f087559126ba8b18.mp3",
+    "duration": 138,
+    "albumTitle": "Chill Bay",
+    "year": "2015"
+  },
+  {
+    "id": 378543,
+    "titleExecutorFull": "Stereomass",
+    "titleTrack": "Modern Journey To Hawaii (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/0/1/3/d/26013ddf511e7360a37509516b46accf.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 3063841,
+    "titleExecutorFull": "Lux",
+    "titleTrack": "Sunset Disco",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/b/f/8/4/a7bf84c6bffc0f3e670ef4e493c0a628.jpg",
+    "audiofile": "",
+    "duration": 314
+  },
+  {
+    "id": 2851492,
+    "titleExecutorFull": "Eskadet",
+    "titleTrack": "Un Soir D'ete",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/3/9/e/8/3e39e82ffb159214bb3a3d0ae88c0500.jpg",
+    "audiofile": "",
+    "duration": 331
+  },
+  {
+    "id": 337493,
+    "titleExecutorFull": "Weathertunes",
+    "titleTrack": "Siddharta",
+    "coverOriginal": "/201910/40/4b605a80dfc7fc58c75c8722545fe288.jpeg",
+    "audiofile": "/201910/40/c95b997c02a5a850a3fca7d0e0175417.mp3",
+    "duration": 206,
+    "albumTitle": "Palm Beach",
+    "year": "2009"
+  },
+  {
+    "id": 1037448,
+    "titleExecutorFull": "Cane Garden Quartet",
+    "titleTrack": "Chillaxin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/6/5/5/7/d3655763f93489597dd874fe33afafe9.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 20694,
+    "titleExecutorFull": "Cadence & Cascade",
+    "titleTrack": "Pink City (Papa Joe Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/e/6/2/e/6/ae62e6f780abf429b8106e6f5b2a3b5b.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 793158,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Aquarel",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/c/5/a/6/1bc5a613c007e346258df900cd93ea6f.jpg",
+    "audiofile": "",
+    "duration": 355
+  },
+  {
+    "id": 1274663,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Les Alpes",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/d/f/c/4/f8dfc4e7c65501769e5cf95c24e63ccf.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 744070,
+    "titleExecutorFull": "Triangle Sun",
+    "titleTrack": "Buddha",
+    "coverOriginal": "/201905/20/f9b596b43169db0bab45849686045b9d.jpeg",
+    "audiofile": "/201905/20/484a3acc269c6ad489361c7a1b0d8afa.mp3",
+    "duration": 294,
+    "albumTitle": "Diamond",
+    "year": "2007"
+  },
+  {
+    "id": 2005085,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Good",
+    "coverOriginal": "/201808/32/9c887e5feb28c88e27c87a847e5fa484.jpeg",
+    "audiofile": "/201808/32/3186cbd849744a8aa23c435bc496c389.mp3",
+    "duration": 77,
+    "albumTitle": "Relax Edition 11",
+    "year": "2018"
+  },
+  {
+    "id": 1608805,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "Magnificent",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/d/5/b/f/12d5bfad71e362589def6358f7c403af.jpg",
+    "audiofile": "",
+    "duration": 330
+  },
+  {
+    "id": 2903787,
+    "titleExecutorFull": "TreePines Makdaf",
+    "titleTrack": "Summer In Antiparos",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/d/8/c/b/6bd8cbb657162560fedfbbd848592296.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 208263,
+    "titleExecutorFull": "Enrico Donner",
+    "titleTrack": "Forget Me Not",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/7/4/3/6/a07436011150f3b3184ccc5c641bd37e.jpg",
+    "audiofile": "",
+    "duration": 357
+  },
+  {
+    "id": 1057130,
+    "titleExecutorFull": "Triangle Sun",
+    "titleTrack": "Secret Desire",
+    "coverOriginal": "/201905/20/f9b596b43169db0bab45849686045b9d.jpeg",
+    "audiofile": "/201905/20/3069f7a4015454b3152b84d6a485d876.mp3",
+    "duration": 309,
+    "albumTitle": "Diamond",
+    "year": "2007"
+  },
+  {
+    "id": 350252,
+    "titleExecutorFull": "Nor Elle",
+    "titleTrack": "Let Things Slide",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/5/b/7/3/6c5b73193b9aab0e598958b6b5c7768a.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 341707,
+    "titleExecutorFull": "Dadamnphreaknoizphunk",
+    "titleTrack": "Powerless",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/d/5/9/8/81d59881cc3830995e99a810908a2815.jpg",
+    "audiofile": "",
+    "duration": 347
+  },
+  {
+    "id": 344547,
+    "titleExecutorFull": "PNFA",
+    "titleTrack": "Second Sunrise",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/d/1/7/a/6cd17a05d6bec53a49dda91617e8b43d.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 4278,
+    "titleExecutorFull": "Lemongrass",
+    "titleTrack": "A Fábula",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/2/c/4/f/392c4ff5eb5da6b3c40883911d398fcd.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 1054155,
+    "titleExecutorFull": "Tilo Klas",
+    "titleTrack": "Leaves Have Fallen",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/2/b/d/9/8d2bd93acd741d85cd108c61eae10206.jpg",
+    "audiofile": "",
+    "duration": 391
+  },
+  {
+    "id": 1155353,
+    "titleExecutorFull": "Flashbaxx",
+    "titleTrack": "So Close To Midnight",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/2/2/5/7/612257c4c4c593097628f76f0cd601b0.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 338410,
+    "titleExecutorFull": "Ugress",
+    "titleTrack": "Autumn Colours",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/c/d/b/a/32cdba1e457eeff48cbea0e8a286f234.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 620172,
+    "titleExecutorFull": "Florzinho",
+    "titleTrack": "A La Luna",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/6/a/f/4/e96af4a63063a98972f2bee7f7e5d70c.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 345055,
+    "titleExecutorFull": "Don Gorda Project",
+    "titleTrack": "Symbolic Interaction",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/0/7/5/a/47075a9313a678082839bf79a2514f17.jpg",
+    "audiofile": "",
+    "duration": 384
+  },
+  {
+    "id": 2919590,
+    "titleExecutorFull": "Dominik Pointvogl",
+    "titleTrack": "Malibou Beach (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/1/5/e/cb915e394cab2c284f49eb81253f22b8.jpg",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 3069073,
+    "titleExecutorFull": "Safe Tock",
+    "titleTrack": "Smooth Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/4/c/7/d/b54c7d84728d673237abda9c8d51c8ba.jpg",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 1251644,
+    "titleExecutorFull": "Krieger, Feuersaenger",
+    "titleTrack": "Passing The Trees",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/1/e/2/a/681e2a73c9b02951ddbd71e755f4ee19.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 1234958,
+    "titleExecutorFull": "Mahoroba",
+    "titleTrack": "The Lost Space",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/d/7/7/6/c3d7762858f70faa88d94692cb7f0db6.jpg",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 1058081,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Die Blaue Stunde",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/9/f/b/e/a79fbe968ae332fa009196a23cd3e8fd.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 900946,
+    "titleExecutorFull": "DEEPER SUBLIME",
+    "titleTrack": "Buddha Cafe",
+    "coverOriginal": "/202205/22/ae1af733ad02e7c2aee7642f3a8600be.jpeg",
+    "audiofile": "/202205/22/5c325ea6d6435d63c295ecade2093014.mp3",
+    "duration": 154,
+    "albumTitle": "Lounge Collection, Vol. 3",
+    "year": "2013"
+  },
+  {
+    "id": 2888438,
+    "titleExecutorFull": "Van",
+    "titleTrack": "Evening Bus (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/8/2/3/9/3b8239237764cdefba69f21c4cde30c0.jpg",
+    "audiofile": "",
+    "duration": 363
+  },
+  {
+    "id": 1404054,
+    "titleExecutorFull": "Sonic Company",
+    "titleTrack": "Alternative Road (Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/2/d/e/c/d/92decd97e1cb73a54ef6f68e48835fb5.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 996807,
+    "titleExecutorFull": "Dadamnphreaknoizphunk",
+    "titleTrack": "Waiting",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/3/c/9/9/6e3c99ac828b95b03919f40364c80efe.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 2178142,
+    "titleExecutorFull": "Aandra",
+    "titleTrack": "Impressions",
+    "coverOriginal": "/202109/36/1bfd4b8b1fc2207d33ac6c802af52d64.jpeg",
+    "audiofile": "/202404/16/4957b31b1c9d2e57a118a658a570884a.mp3",
+    "duration": 334,
+    "albumTitle": "Origin",
+    "year": "2012"
+  },
+  {
+    "id": 3118121,
+    "titleExecutorFull": "Blank & Jones",
+    "titleTrack": "Ventura Vibes",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/4/3/c/0/0243c0bed3cd6a0fd0f3b830bde117e2.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 3118124,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Crypton (Lounge Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/9/6/8/a/a9968a61e6c4975e3c99ba01d377efea.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 3118122,
+    "titleExecutorFull": "Eddie Silverton",
+    "titleTrack": "Forleon",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/b/5/3/4/bbb5347ba6a647945ecc90efe4c77ca8.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 3118123,
+    "titleExecutorFull": "Evolve",
+    "titleTrack": "Tantos Maneras",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/1/c/0/d/771c0da0fc0bc3195a1982d8d5b47fd3.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 3118120,
+    "titleExecutorFull": "A Vision of Panorama",
+    "titleTrack": "Golden Sand (Instrumental)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/e/6/9/4/b6e6941e43702836c6a6efe997cb1962.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 1660317,
+    "titleExecutorFull": "Sven Van Hees",
+    "titleTrack": "Skinny Genes",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/7/4/4/b/63744b2a42e5c96ce23ae90e0139deaa.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 3121994,
+    "titleExecutorFull": "Digby Jones & Lushlo",
+    "titleTrack": "Shimmer",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/9/e/c/1/1a9ec1bde104d753eee02a73a16c86f7.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 3121997,
+    "titleExecutorFull": "Stereo Gringos",
+    "titleTrack": "Mango Island (Caribic Flow Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/4/b/1/7/f04b17e673909bc04c674bc58f95ccf7.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 2142493,
+    "titleExecutorFull": "Worldtraveller",
+    "titleTrack": "Maui Pie",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/6/f/d/7/c06fd7b1fad4008c0e63782aef0a1b4b.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 1576371,
+    "titleExecutorFull": "Christos Fourkis",
+    "titleTrack": "Glow Worm",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/8/b/d/4/bd8bd4c612e4e2da9d6a074f0b2382a7.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 3121998,
+    "titleExecutorFull": "Thierry David",
+    "titleTrack": "It's Safe to Sway",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/7/f/5/7/c47f574e826194a6d293d0e528867c2f.png",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 3118149,
+    "titleExecutorFull": "Beachvibes",
+    "titleTrack": "Atlantic",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/8/5/e/e/4a85ee58c90a9b641cee77e80a99e811.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 3122058,
+    "titleExecutorFull": "Velvet Lounge Project",
+    "titleTrack": "Sun goes down",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/2/3/1/e/c/9231ecbe8e8948b6062d81bc05373b70.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 1175019,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Indiaka",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/9/9/7/f/0d997f6224ce5daaf14075383608a48a.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 3113448,
+    "titleExecutorFull": "Nordgroove",
+    "titleTrack": "Elastic",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/b/9/0/4/c6b904250d274a9118e0b382a0ab1463.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 3121995,
+    "titleExecutorFull": "Ibiza Chilled",
+    "titleTrack": "Azul Aqua Blancas",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/7/e/5/3/267e53bb1633367ea24516e9544d018f.jpg",
+    "audiofile": "",
+    "duration": 456
+  },
+  {
+    "id": 3121993,
+    "titleExecutorFull": "Alex Cortiz",
+    "titleTrack": "Lisboa Dreaming",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/6/f/2/7/f06f27865a603d9a0ab2c5c9d111dc9d.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 3121996,
+    "titleExecutorFull": "Seaside Bar",
+    "titleTrack": "Sol y Mar (Wide Beach Cut)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/3/e/4/4/f/53e44f67fc25539bfe289a011c0d5f50.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 1151142,
+    "titleExecutorFull": "Alex Cortiz",
+    "titleTrack": "Phusion",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/4/6/9/4/fc4694b29852fbb2dc52e547016d40d4.jpg",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 1119251,
+    "titleExecutorFull": "Living Room",
+    "titleTrack": "Sundown (Original Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/5/c/7/f/685c7f7f122b13de9bb2bd4cc664388b.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 2787023,
+    "titleExecutorFull": "Weathertunes",
+    "titleTrack": "All Night Long",
+    "coverOriginal": "/202404/16/6c378eb3661881867fcd6ce7978d1b05.jpeg",
+    "audiofile": "/202404/16/54e2c3e8dc244d9fd4fe997867400fb6.mp3",
+    "duration": 255,
+    "albumTitle": "Café Buddah Lounge 2013, Pt. 1",
+    "year": "2013"
+  },
+  {
+    "id": 3122713,
+    "titleExecutorFull": "Derrick Fine",
+    "titleTrack": "Reflection",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/7/3/7/6/9073763b3192e22cf551a3d6275c3ee3.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 3130483,
+    "titleExecutorFull": "DR BRONZER",
+    "titleTrack": "Wet Dreams (Max Essa Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/7/1/5/7/c671573f0e3f959596a1bd69ba03e510.jpg",
+    "audiofile": "",
+    "duration": 398
+  },
+  {
+    "id": 3130481,
+    "titleExecutorFull": "Cinematic",
+    "titleTrack": "The Indian Summer (Warm Colours Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/d/6/1/b/2ed61b352077ee4b482721db8f1c227c.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 1482630,
+    "titleExecutorFull": "Perelandra",
+    "titleTrack": "Moon Over the City",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/4/1/b/b/7241bb7fafa7979b1808999cea64b264.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 3130625,
+    "titleExecutorFull": "Sweet Velvet",
+    "titleTrack": "La Plena Noche (feat. Debora Vilchez)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/c/9/4/8/a3c948eeeb2e4cd6f0d8215936d47000.jpg",
+    "audiofile": "",
+    "duration": 391
+  },
+  {
+    "id": 3132449,
+    "titleExecutorFull": "Ibiza Chilled",
+    "titleTrack": "Secret S'estanyol",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/7/c/a/f/077cafb517a898bc3e6d1ae3f7b3f577.jpg",
+    "audiofile": "",
+    "duration": 425
+  },
+  {
+    "id": 3134135,
+    "titleExecutorFull": "Clelia Felix",
+    "titleTrack": "Light Fashion",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/0/b/5/9/780b59ae5c5db86e8d367077d3e8ee9a.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 3134336,
+    "titleExecutorFull": "Cantoma",
+    "titleTrack": "Drifting (feat. Gizelle Smith) [Instrumental]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/f/e/d/9/b1fed9f746d9d77befdd26ac4f91ad63.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 3130485,
+    "titleExecutorFull": "Lux",
+    "titleTrack": "Head Centre",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/3/a/8/9/0/53a890eca73a3896fa9c36600193fa0a.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 3134340,
+    "titleExecutorFull": "Soundset City",
+    "titleTrack": "Fashion Model",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/8/1/a/e/7f81aee772f85f61e061874f84b3e197.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 3130480,
+    "titleExecutorFull": "Bent",
+    "titleTrack": "I Love My Man (Lazyboy's Anyone for Tennis Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/4/5/3/a/a3453a90f66ddbd451ff297621cd7dfa.jpg",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 2907796,
+    "titleExecutorFull": "Schwarz & Funk",
+    "titleTrack": "Sunny Sky",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/1/7/b/f/3b17bf5ce02d0c9c030eb3ad352e2acf.jpg",
+    "audiofile": "",
+    "duration": 372
+  },
+  {
+    "id": 3130621,
+    "titleExecutorFull": "Relax Rhythms Cafe",
+    "titleTrack": "Breeze",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/6/b/a/c/c26bac6e1aec954cf26e9ceac99d718f.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 3134342,
+    "titleExecutorFull": "Van Bellen",
+    "titleTrack": "Paradise Days",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/3/c/7/7/e93c7714505924944d66804130973501.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 3011978,
+    "titleExecutorFull": "Lux",
+    "titleTrack": "Overdrive",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/2/e/c/4/7b2ec4d7e7ac0e4e30cd063ce68c9f42.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 3126065,
+    "titleExecutorFull": "Cinematic",
+    "titleTrack": "Beach Waves (Pure Relax Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/3/7/4/8/0b37483fdb0506dc696c4b8c7a52e8db.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 3134339,
+    "titleExecutorFull": "Cantoma",
+    "titleTrack": "Some Other Stars (Instrumental)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/2/e/0/2/062e02015f702fea3cf1fd471c75d1e0.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 3134335,
+    "titleExecutorFull": "Airstream",
+    "titleTrack": "Cosmic Whispers (Reality Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/2/1/d/5/6d21d5dbfb309a212ddb62ea165323fe.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 203528,
+    "titleExecutorFull": "Grooveprofessor",
+    "titleTrack": "Sunset in Red",
+    "coverOriginal": "/202404/16/e974582f76381f62d2d5682289bf9a80.jpeg",
+    "audiofile": "/202404/16/39c4332c5caf58c35a01a23d2ef3525c.mp3",
+    "duration": 272,
+    "albumTitle": "Sunset del Mar, Vol. 6 - Finest in Ibiza Chill",
+    "year": "2010"
+  },
+  {
+    "id": 2183949,
+    "titleExecutorFull": "SCHWARZ & FUNK",
+    "titleTrack": "Night Over Bangkok",
+    "coverOriginal": "/201805/19/855ebaa7c6b3efc747d18b490296253b.jpeg",
+    "audiofile": "/201806/25/c3686ccc04bb9ccc759c7f2c2c510f70.mp3",
+    "duration": 397,
+    "albumTitle": "Diamonds Of Lounge",
+    "year": "2013"
+  },
+  {
+    "id": 3130486,
+    "titleExecutorFull": "Lux",
+    "titleTrack": "Skydiving",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/3/a/8/9/0/53a890eca73a3896fa9c36600193fa0a.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 3130484,
+    "titleExecutorFull": "Ibiza Chilled",
+    "titleTrack": "Paradise Palmador",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/d/b/c/0/25dbc011f405ba558ddd3c3e3eff7bd4.jpg",
+    "audiofile": "",
+    "duration": 429
+  },
+  {
+    "id": 3130487,
+    "titleExecutorFull": "Lux",
+    "titleTrack": "Slipstream",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/3/a/8/9/0/53a890eca73a3896fa9c36600193fa0a.jpg",
+    "audiofile": "",
+    "duration": 340
+  },
+  {
+    "id": 3130613,
+    "titleExecutorFull": "Meora & A Vision of Panorama",
+    "titleTrack": "Pasigo",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/c/0/c/2/67c0c261cc05e0733c2b7c74a95a8ac2.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 3134337,
+    "titleExecutorFull": "Cantoma",
+    "titleTrack": "First Nothing (Noche Española Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/d/2/d/f/bfd2dfdd281494eee0caee3f3e1547dc.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 3134338,
+    "titleExecutorFull": "Cantoma",
+    "titleTrack": "Light Before",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/8/9/a/e/6589ae3de617f392cd29f7ed433882aa.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 3130488,
+    "titleExecutorFull": "Spiller",
+    "titleTrack": "Cry Baby (Röyksopp's Malselves Memorabilia Mix)",
+    "coverOriginal": "/201811/48/b6c1e4c1d99c2f584345aa404f823b60.jpeg",
+    "audiofile": "/201811/48/f9ebeb36f50a2134713cd25480b4e7d9.mp3",
+    "duration": 355,
+    "albumTitle": "Cry Baby",
+    "year": "2002"
+  },
+  {
+    "id": 3134341,
+    "titleExecutorFull": "Soundset City",
+    "titleTrack": "Keep Me Close",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/4/6/2/5/2346259c3c2ddeae6b06d69acaaf104f.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 3132450,
+    "titleExecutorFull": "Sven Van Hees",
+    "titleTrack": "Flowbama",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/9/a/2/3/7/19a2375da1a5d0c702c37b04064f894e.jpg",
+    "audiofile": "",
+    "duration": 233
+  },
+  {
+    "id": 3130612,
+    "titleExecutorFull": "Marks & Henrys",
+    "titleTrack": "Jill (The Making Of...)",
+    "coverOriginal": "/202004/16/ca404d2af7015f5a29e09d4f25027a7f.jpeg",
+    "audiofile": "/202004/16/80d291bbcc46198d79323f740b84efc2.mp3",
+    "duration": 202
+  },
+  {
+    "id": 1616391,
+    "titleExecutorFull": "Dubdiver",
+    "titleTrack": "Night Tides",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/c/2/8/2/20c28205f292bc0fa2156a2d88ba8a5d.jpg",
+    "audiofile": "",
+    "duration": 388
+  },
+  {
+    "id": 1755285,
+    "titleExecutorFull": "Lounge Groove Avenue",
+    "titleTrack": "Late in the Night",
+    "coverOriginal": "/202202/05/b91156a54d9cf08f1e655c7d1467b0be.jpeg",
+    "audiofile": "/202404/16/83fc9f013bfafdd543355347a25a5d9e.mp3",
+    "duration": 243,
+    "albumTitle": "Dayton Way",
+    "year": "2016"
+  },
+  {
+    "id": 3130482,
+    "titleExecutorFull": "DJ Trax",
+    "titleTrack": "Southern Breeze",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/4/5/3/a/a3453a90f66ddbd451ff297621cd7dfa.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 3153791,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Life Wings",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/6/7/a/d/9767add467c93b43e761be732be45f69.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 3153789,
+    "titleExecutorFull": "1N Progress & ChillTide",
+    "titleTrack": "Late Summer Beach Lounge Vibes",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/2/c/2/e/a12c2ea50ee4d410906b64f4f0aad536.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 2183763,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Sunrider",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/e/3/4/f/03e34ff27fec78e98564c887601b4b82.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 1755808,
+    "titleExecutorFull": "Lazy Hammock",
+    "titleTrack": "Spirals in Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/e/4/0/3/31e403df466f7ed4f860ea1c3eef8a7e.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 3130602,
+    "titleExecutorFull": "A Vision of Panorama & Meora",
+    "titleTrack": "Azure Ocean",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/c/0/c/2/67c0c261cc05e0733c2b7c74a95a8ac2.jpg",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 3153792,
+    "titleExecutorFull": "Mark Oakland",
+    "titleTrack": "Luna's Howl",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/7/1/7/7/d87177dd5b76cda06c47c7dddf4a5706.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 3153793,
+    "titleExecutorFull": "One Juno",
+    "titleTrack": "Bansuri",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/f/a/1/457fa1dd4c92ab9b7671818f461c5272.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 3153794,
+    "titleExecutorFull": "Van Bellen",
+    "titleTrack": "Dreaming of Venice",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/0/8/4/f/9/1084f9943e0f1f0a1886b21fd8d0d998.jpg",
+    "audiofile": "",
+    "duration": 293
+  },
+  {
+    "id": 1652957,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Impact",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/e/3/4/f/03e34ff27fec78e98564c887601b4b82.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 3161674,
+    "titleExecutorFull": "Plastyc Buddha",
+    "titleTrack": "String Vibe",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/7/a/3/3/147a331f84729047fc13d956e8f3bf2b.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 1166993,
+    "titleExecutorFull": "Alex Cortiz",
+    "titleTrack": "Return of the Magic Touch",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/c/8/4/8/82c848531b17819e055432ff0c73d9c4.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 2170179,
+    "titleExecutorFull": "Pascal Dubois",
+    "titleTrack": "Night Wish (Central Station Cut)",
+    "coverOriginal": "/202404/16/aba154d7321ffedac604661f689cb59a.jpeg",
+    "audiofile": "/202404/16/d984f7dceeae8ad12056c482d8e547d6.mp3",
+    "duration": 234,
+    "albumTitle": "Spring Lounge 2020 - Sounds Like Sunshine",
+    "year": "2020"
+  },
+  {
+    "id": 1493599,
+    "titleExecutorFull": "Jens Buchert",
+    "titleTrack": "Reboot",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/4/9/d/9/2b49d9ecfeb0783ef2a98f1a28b202a4.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 3161673,
+    "titleExecutorFull": "D. Batistatos",
+    "titleTrack": "After Dark",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/2/e/d/9/e32ed91756ea21c6d87b262b718a6a02.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 3153790,
+    "titleExecutorFull": "GOVINDA",
+    "titleTrack": "Charming The Serpent",
+    "coverOriginal": "/201803/13/8e0377a61b5844fbc7dfd38ed6b348d5.jpeg",
+    "audiofile": "/201803/13/acee6106729d9a6d5669fa20acddcf23.mp3",
+    "duration": 237,
+    "albumTitle": "Worlds Within",
+    "year": "2004"
+  },
+  {
+    "id": 3201777,
+    "titleExecutorFull": "Ibiza Chilled",
+    "titleTrack": "Sky Blue Vadella",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/1/a/4/1/871a415a819a29de820f262b7c5dab01.jpg",
+    "audiofile": "",
+    "duration": 409
+  },
+  {
+    "id": 3201698,
+    "titleExecutorFull": "Big Al & Anthony Mea",
+    "titleTrack": "We Have a Dream",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/1/8/f/6/a718f6a7faa1a1fbdb955bb4db0142b5.jpg",
+    "audiofile": "",
+    "duration": 347
+  },
+  {
+    "id": 2257099,
+    "titleExecutorFull": "Don Gorda Project",
+    "titleTrack": "Desire and Illusion (Reality Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/7/8/b/0/5278b0f3c9ffdcde69e5ad51835dffed.jpg",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 3201781,
+    "titleExecutorFull": "Velvet Lounge Project",
+    "titleTrack": "Yellow Lemonade",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/8/8/b/3/7788b3403f437c31917dcbef64db353a.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 2183761,
+    "titleExecutorFull": "Redlounge Orchestra",
+    "titleTrack": "Rhodescreen Island",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/1/9/2/5/7919257e8d808320db4ca5a56f405475.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 3201778,
+    "titleExecutorFull": "Kinara",
+    "titleTrack": "Longest Day",
+    "coverOriginal": "/201908/35/a1b47649ad20eba9db6c093a702e9674.jpeg",
+    "audiofile": "/201908/35/2d649e2765025f09029d690d6377a64c.mp3",
+    "duration": 351
+  },
+  {
+    "id": 3201775,
+    "titleExecutorFull": "Faunabeats",
+    "titleTrack": "Hangout",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/d/b/d/0/afdbd0f60b680d8932a79d87ae0b7df6.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 3201779,
+    "titleExecutorFull": "Lenny Ibizarre",
+    "titleTrack": "Latin Leisure",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/d/2/1/0/f2d210351e9264e954e6b043a450cc75.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 3201774,
+    "titleExecutorFull": "Chill Carrier",
+    "titleTrack": "Hug",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/b/c/1/7/6bbc17e30ac4e0bb00cbdffef9cb1a57.jpg",
+    "audiofile": "",
+    "duration": 362
+  },
+  {
+    "id": 3201773,
+    "titleExecutorFull": "Adaptationes Mirabiles",
+    "titleTrack": "Luminaire",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/1/1/9/0/2f11901991bad2efaab225d7f3c86674.jpg",
+    "audiofile": "",
+    "duration": 364
+  },
+  {
+    "id": 3201780,
+    "titleExecutorFull": "Pablo Bolivar",
+    "titleTrack": "System Index (Reprise)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/2/1/e/4/ca21e4de95964b74a20d598bcf510e15.jpg",
+    "audiofile": "",
+    "duration": 348
+  },
+  {
+    "id": 3201776,
+    "titleExecutorFull": "Ibiza Chilled",
+    "titleTrack": "Morning Light",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/9/9/8/a/72998a9f183b994e81d6418336042596.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 3201815,
+    "titleExecutorFull": "Lenny Ibizarre",
+    "titleTrack": "Bird Beyond Fear",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/8/e/a/f/3e8eafc6cefb6c6fdb853247ef34bcd4.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 3211522,
+    "titleExecutorFull": "Fred Everything, Atjazz & Octavio N. Santos",
+    "titleTrack": "Float",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/d/5/3/e/5/dd53e54b87334493f7d5db881c3f3435.jpg",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 3211518,
+    "titleExecutorFull": "Ambala",
+    "titleTrack": "Sergios Theme (feat. Santino Surfers)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/9/e/6/0/d99e60d674b276f216e78662e1d6fb63.jpg",
+    "audiofile": "",
+    "duration": 289
+  }
+]

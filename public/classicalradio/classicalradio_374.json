@@ -1,0 +1,1594 @@
+[
+  {
+    "id": 1017388,
+    "titleExecutorFull": "Anne-Sophie Mutter, Berliner Philharmoniker, Herbert von Karajan",
+    "titleTrack": "Violin Concerto In D Op.61 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 2914
+  },
+  {
+    "id": 3036650,
+    "titleExecutorFull": "Martha Argerich, Montreal Symphony Orchestra, Charles Dutoit",
+    "titleTrack": "Piano Concerto No.1 In E Minor, Op. 11 [F. Chopin]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/5/5/4/5/7/3554571630ed69f929ad34b2c231a1dd.jpg",
+    "audiofile": "",
+    "duration": 2281
+  },
+  {
+    "id": 1052120,
+    "titleExecutorFull": "The Hanover Band, Roy Goodman",
+    "titleTrack": "Flute Concerto in D [J.C. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/0/6/5/a/20065aafa01093fd89d1df9b69ea001f.jpg",
+    "audiofile": "",
+    "duration": 817
+  },
+  {
+    "id": 1042131,
+    "titleExecutorFull": "Pieter-Jan Belder, Musica Amphion",
+    "titleTrack": "Brandenburg Concerto No.6 In B Flat, BWV 1051 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/0/6/f/6/4d06f62a24b4a507273b817f74909bd9.jpg",
+    "audiofile": "",
+    "duration": 980
+  },
+  {
+    "id": 1017394,
+    "titleExecutorFull": "Christine Walevska, English Chamber Orchestra, Edo de Waart",
+    "titleTrack": "Cello Concerto in C, H.VIIb, No.1 [F.J. Haydn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/a/6/e/b/c0a6eb78c2d4c29ad949fab201901464.jpg",
+    "audiofile": "",
+    "duration": 1704
+  },
+  {
+    "id": 975113,
+    "titleExecutorFull": "Mitsuko Uchida, English Chamber Orchestra, Jeffrey Tate",
+    "titleTrack": "Piano Concerto No.16 In D, K.451 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/4/b/6/7/e04b67cd25d21b30daac4378baf92331.jpg",
+    "audiofile": "",
+    "duration": 1349
+  },
+  {
+    "id": 1042261,
+    "titleExecutorFull": "Severino Gazzelloni, I Musici",
+    "titleTrack": "Flute Concerto in G, RV438 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/a/b/b/8/d5abb84709c4ac377519ae869744bf47.png",
+    "audiofile": "",
+    "duration": 670
+  },
+  {
+    "id": 1017429,
+    "titleExecutorFull": "Arthur Grumiaux, London Symphony Orchestra, Colin Davis",
+    "titleTrack": "Violin Concerto No.2 in D, K.211 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/e/4/2/b/55e42bbdd8b18ba6159a6585cca8f3ed.jpg",
+    "audiofile": "",
+    "duration": 1136
+  },
+  {
+    "id": 1026852,
+    "titleExecutorFull": "English Chamber Orchestra, Raymond Leppard",
+    "titleTrack": "Concerto for Harpsichord, Strings, and Continuo No.2 in E, BWV 1053 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/7/3/e/0/1373e02f81eff8e6afc27b41aaf4ed21.jpg",
+    "audiofile": "",
+    "duration": 1167
+  },
+  {
+    "id": 1042211,
+    "titleExecutorFull": "Pepe Romero, Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Fantasia para un gentilhombre for Guitar and Small Orchestra [J. Rodrigo]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/8/3/9/2/6c83928db3a752fc0a1b632cca5b4492.jpg",
+    "audiofile": "",
+    "duration": 1323
+  },
+  {
+    "id": 1042158,
+    "titleExecutorFull": "B. Tuckwell, Academy of St. Martin-in-the-Fields, I. Brown",
+    "titleTrack": "Concerto in D major [J.G. Graun]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/5/c/0/b/685c0bb166809668140514de42001dc1.jpg",
+    "audiofile": "",
+    "duration": 549
+  },
+  {
+    "id": 3113247,
+    "titleExecutorFull": "Arabella Steinbacher, Orchestre Philharmonique du Luxembourg, Gustavo Gimeno",
+    "titleTrack": "Violin Concerto in D Major, Op. 61 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/7/5/7/7/4/1757743c45593a72b577286d78576a45.jpg",
+    "audiofile": "",
+    "duration": 2657
+  },
+  {
+    "id": 1017416,
+    "titleExecutorFull": "Harmen De Boer, Lev Markiz, Nieuwe Sinfonietta Amsterdam",
+    "titleTrack": "Clarinet Concerto In A, K622 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/6/1/7/3/5761733a9e8f7708935d19ba5314e92e.jpg",
+    "audiofile": "",
+    "duration": 1630
+  },
+  {
+    "id": 975096,
+    "titleExecutorFull": "Jeno Jando, Concentus Hungaricus, Matyas Antal",
+    "titleTrack": "Piano Concerto No.15 in Bfm, K.450 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/c/6/1/2/97c6120adc25fd03c9367d68c0a89d24.jpg",
+    "audiofile": "",
+    "duration": 1464
+  },
+  {
+    "id": 1017381,
+    "titleExecutorFull": "Maurizio Pollini, Wiener Philharmoniker, Eugen Jochum",
+    "titleTrack": "Piano Concerto No.2 in B flat Op.19 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 1730
+  },
+  {
+    "id": 1017427,
+    "titleExecutorFull": "Itzhak Perlman, Pinchas Zukerman, Zubin Mehta & Israel Philharmonic Orchestra",
+    "titleTrack": "Sinfonia Concertante for Violin, Viola and Orchestra in E flat major, K.364 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/e/3/8/5/f8e3856d08e0d79e60fef7929698d35a.jpg",
+    "audiofile": "",
+    "duration": 1925
+  },
+  {
+    "id": 3094655,
+    "titleExecutorFull": "Mari Kodama, Momo Kodama, Karin Kei Nagano, Orchestre de la Suisse Romande, Kent Nagano",
+    "titleTrack": "Piano Concerto No. 7 for 3 Pianos in F Major, K. 242, \"Lodron\" [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/1/2/e/5/6e12e5fb7895fa50d5122655315a201a.jpg",
+    "audiofile": "",
+    "duration": 1343
+  },
+  {
+    "id": 1042223,
+    "titleExecutorFull": "J. Jando, Budapest Symphony Orchestra, A. Ligeti",
+    "titleTrack": "Piano Concerto in A minor, Op. 54 [R. Schumann]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/4/2/3/5/0642358b7db76d3b2212bac9725646a8.jpg",
+    "audiofile": "",
+    "duration": 1818
+  },
+  {
+    "id": 1042149,
+    "titleExecutorFull": "K. Selby, Slovak Radio Symphony Orchestra, R. Hayman",
+    "titleTrack": "Rhapsody in Blue [G. Gershwin]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/1/a/e/9/4a1ae93fbc645583ee4779aae9602f1b.jpg",
+    "audiofile": "",
+    "duration": 1017
+  },
+  {
+    "id": 976324,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Concerto for clarinet & orchestra in E flat major [J.S. Demar]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/7/6/8/f/f8768f8662aab39c51dac2508a00e73a.png",
+    "audiofile": "",
+    "duration": 1239
+  },
+  {
+    "id": 1040642,
+    "titleExecutorFull": "Maurizio Pollini, Wiener Philharmoniker, Eugen Jochum",
+    "titleTrack": "Piano Concerto No.1 in C, Op.15 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 2263
+  },
+  {
+    "id": 1036300,
+    "titleExecutorFull": "Peter-Lukas Graf, Padua and Veneto Chamber Orchestra, Bruno Giuranna",
+    "titleTrack": "Flute Concerto in D major, G.575 [L. Boccherini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/9/4/b/d/a394bd07f88bc169032c1e69b8a91c0e.jpg",
+    "audiofile": "",
+    "duration": 1171
+  },
+  {
+    "id": 3055402,
+    "titleExecutorFull": "Orchestre de chambre de Paris, Lars Vogt",
+    "titleTrack": "Piano Concerto No. 2 in D Minor, Op. 40, MWV O 11 [F. Mendelssohn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/c/a/9/9/3aca9939073ba8545b98b9b666afadda.jpg",
+    "audiofile": "",
+    "duration": 1286
+  },
+  {
+    "id": 3090274,
+    "titleExecutorFull": "Randall Goosby, The Philadelphia Orchestra, Yannick Nézet-Séguin",
+    "titleTrack": "Violin Concerto No. 1 in G Minor, Op. 26 [M. Bruch]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/a/1/f/d/a4a1fd7207bf084d6b6e04a3c40811f3.jpg",
+    "audiofile": "",
+    "duration": 1509
+  },
+  {
+    "id": 1279983,
+    "titleExecutorFull": "Mitsuko Uchida, English Chamber Orchestra, Jeffrey Tate",
+    "titleTrack": "Piano Concerto No.21 In C, K.467 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/8/9/3/8/5/089385ab635e1a0624d71efb9a2225a0.jpg",
+    "audiofile": "",
+    "duration": 1712
+  },
+  {
+    "id": 1039442,
+    "titleExecutorFull": "Camerate Koln",
+    "titleTrack": "Concerto in C minor BWV 1060, Double concerto, Oboe & Violin [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/3/a/a/2/043aa2e9049d6a7ebec5d7c0d2656a89.png",
+    "audiofile": "",
+    "duration": 813
+  },
+  {
+    "id": 1042224,
+    "titleExecutorFull": "Joshua Bell, The Cleveland Orchestra, C. von Dohnanyi",
+    "titleTrack": "Violinenkonzert in d-moll [R. Schumann]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/a/3/5/2/7aa3522b4a72e66cba7f4f1d793cce1d.png",
+    "audiofile": "",
+    "duration": 1660
+  },
+  {
+    "id": 976323,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Clarinet Concerto No.1 in C major [M-F. Blasius]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/7/6/8/f/f8768f8662aab39c51dac2508a00e73a.png",
+    "audiofile": "",
+    "duration": 1600
+  },
+  {
+    "id": 2931956,
+    "titleExecutorFull": "Alina Ibragimova, Arcangelo, Jonathan Cohen",
+    "titleTrack": "Concerto for harpsichord, strings & continuo No. 1 in D minor, BWV 1052 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/d/2/e/a/a4d2ea27a7f7ca8aaac566fc4e4227ba.jpg",
+    "audiofile": "",
+    "duration": 1169
+  },
+  {
+    "id": 1040653,
+    "titleExecutorFull": "Gil Shaham, Orpheus Chamber Orchestra",
+    "titleTrack": "Romance For Violin And Orchestra In G Op.40 - Andante [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 373
+  },
+  {
+    "id": 1038366,
+    "titleExecutorFull": "Nelson Freire, Riccardo Chailly, Gewandhausorchester",
+    "titleTrack": "Piano Concerto No.1 in D minor, Op.15 [J. Brahms]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/1/0/8/0/78108033d10dc718704594b6b2a9b830.jpg",
+    "audiofile": "",
+    "duration": 2787
+  },
+  {
+    "id": 1042159,
+    "titleExecutorFull": "J. Jando, Budapest Symphony Orchestra, A. Ligeti",
+    "titleTrack": "Piano Concerto in A minor, Op. 16 [E. Grieg]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/4/2/3/5/0642358b7db76d3b2212bac9725646a8.jpg",
+    "audiofile": "",
+    "duration": 1640
+  },
+  {
+    "id": 1042173,
+    "titleExecutorFull": "Jacqueline du Pre, London Symphony Orchestra, Sir John Barbirolli",
+    "titleTrack": "Cello Concerto in D, H.VIIb2 [F.J. Haydn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/5/f/c/4/f85fc4e09af707bb62b6f917d647cb92.png",
+    "audiofile": "",
+    "duration": 1804
+  },
+  {
+    "id": 1042253,
+    "titleExecutorFull": "Giuliano Carmignola, Venice Baroque Orchestra, Andrea Marcon",
+    "titleTrack": "Concerto for Violin, Strings and Harpsichord in G minor, RV331 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/5/9/b/0/8059b0d2399d4eaec391cc37e8c7e4f2.jpg",
+    "audiofile": "",
+    "duration": 785
+  },
+  {
+    "id": 975094,
+    "titleExecutorFull": "Jeno Jando, Concentus Hungaricus, Andras Ligeti",
+    "titleTrack": "Concerto No.20 in D Minor, K466 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/c/6/1/2/97c6120adc25fd03c9367d68c0a89d24.jpg",
+    "audiofile": "",
+    "duration": 1854
+  },
+  {
+    "id": 1017432,
+    "titleExecutorFull": "Arthur Grumiaux, London Symphony Orchestra, Colin Davis",
+    "titleTrack": "Violin Concerto No.5 in A, K.219 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/e/4/2/b/55e42bbdd8b18ba6159a6585cca8f3ed.jpg",
+    "audiofile": "",
+    "duration": 1635
+  },
+  {
+    "id": 3036652,
+    "titleExecutorFull": "Ray Chen, Swedish Symphony Orchestra, Daniel Harding",
+    "titleTrack": "Violin Concerto in D major, Op. 35 [P.I. Tchaikovsky]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/7/e/0/9/407e09fb1fadc3c8045478c2d30e38fa.jpg",
+    "audiofile": "",
+    "duration": 2167
+  },
+  {
+    "id": 3094656,
+    "titleExecutorFull": "Mari Kodama, Momo Kodama, Orchestre de la Suisse Romande, Kent Nagano",
+    "titleTrack": "Piano Concerto No. 10 for 2 Pianos in E-Flat Major, K. 365 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/1/2/e/5/6e12e5fb7895fa50d5122655315a201a.jpg",
+    "audiofile": "",
+    "duration": 1437
+  },
+  {
+    "id": 2931960,
+    "titleExecutorFull": "Alina Ibragimova, Arcangelo, Jonathan Cohen",
+    "titleTrack": "Concerto for violin, strings & continuo No. 2 in E major, BWV 1042 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/d/2/e/a/a4d2ea27a7f7ca8aaac566fc4e4227ba.jpg",
+    "audiofile": "",
+    "duration": 896
+  },
+  {
+    "id": 1040337,
+    "titleExecutorFull": "Claudio Arrau, London Philharmonic Orchestra, Eliahu Inbal",
+    "titleTrack": "Piano Concerto No.2 in F minor, Op.21 [F. Chopin]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/2/5/5/f/14255fe7ada337d9dffd4e8bc51ae8d0.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/684344461/Claudio_Arrau_London_Philharmonic_Orchestra_Eliahu_Inbal_riderik_SHopen_-_Chopin_Piano_Concerto_No2_in_F_minor_Op21_-_1_Maestoso_(musportal.org).mp3",
+    "duration": 2055
+  },
+  {
+    "id": 976310,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Clarinet Concerto No.10 in B flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/f/9/3/1/5/4f9315c6e3662bd0153926647fb02b63.png",
+    "audiofile": "",
+    "duration": 1036
+  },
+  {
+    "id": 975597,
+    "titleExecutorFull": "Salvatore Accardo, London Philharmonic Orchestra, Charles Dutoit",
+    "titleTrack": "Violin Concerto No.1 in D, Op.6 [N. Paganini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/d/b/a/4/2fdba41e19421efb4bd7a98415f8ab96.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/1284661836/Salvatore_Accardo_London_Philharmonic_Orchestra_Charles_Dutoit_Nikkolo_Paganini_-_Paganini_Violin_Concerto_No1_In_D_Major_Op6_MS21_-_1_Allegro_maestoso_(musportal.org).mp3",
+    "duration": 2275
+  },
+  {
+    "id": 1042135,
+    "titleExecutorFull": "S. Vladar, Capella Istropolitana, B. Wordsworth",
+    "titleTrack": "Piano Concerto No.3 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/b/d/2/a/0ebd2a49ca4b36658aba90074ea49ca1.jpg",
+    "audiofile": "",
+    "duration": 2115
+  },
+  {
+    "id": 1023919,
+    "titleExecutorFull": "Claudio Arrau, Royal Concertgebouw Orchestra, Bernard Haitink",
+    "titleTrack": "Piano Concerto No.2 in B flat, Op.83 [J. Brahms]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/9/9/6/f/ec996fbb206199f58bb055565a391256.jpg",
+    "audiofile": "",
+    "duration": 3051
+  },
+  {
+    "id": 2921739,
+    "titleExecutorFull": "Lajos Lencses, Slovak Chamber Orchestra, Bohdan Warchal",
+    "titleTrack": "Oboe Concerto in D major, C33/K 3:28 [A. Rosetti]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/3/b/7/d/c13b7dcc7648f7bd26be958ad9a634a8.jpg",
+    "audiofile": "",
+    "duration": 1169
+  },
+  {
+    "id": 1040637,
+    "titleExecutorFull": "English Chamber Orchestra, Daniel Barenboim",
+    "titleTrack": "Concerto for Piano and Orchestra in D major (arranged by the composer from the Violin Concerto Op.61) [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 2696
+  },
+  {
+    "id": 2950758,
+    "titleExecutorFull": "Bertrand Chamayou",
+    "titleTrack": "Piano Concerto No. 2 in G Minor, Op. 22 [C. Saint-Saëns]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/f/f/c/0/77ffc04dab66b024722c0744226c6ab4.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/306659258/Bertrand_Chamayou_-_Saint-Sans_Piano_Concerto_No_2_in_G_Minor_Op_22_I_Andante_sostenuto_(musportal.org).mp3",
+    "duration": 1346
+  },
+  {
+    "id": 1042136,
+    "titleExecutorFull": "C. Michel, Monte Carlo Opera Orchestra, A. de Almeida",
+    "titleTrack": "Concerto for Harp and Orchestra in C, Arr. C. Stueber [F. Boieldieu]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/f/e/2/9/f6fe2953a465de1084dd6b6cb65cd85b.jpg",
+    "audiofile": "",
+    "duration": 1233
+  },
+  {
+    "id": 934018,
+    "titleExecutorFull": "The English Concert, Trevor Pinnock",
+    "titleTrack": "Concerto for Violin and Strings in G minor, Op.8, No.2, R.315 'L'estate' [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/2/2/f/4/e622f4980a85cffe813200d8bef5ec90.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/1534240072/Simon_Standage_The_English_Concert_Trevor_Pinnock_Antonio_Vivaldi_-_Vivaldi_Concerto_For_Violin_And_Strings_In_G_Minor_Op8_No2_R315_Lestate_-_1_Allegro_non_molto_-_Allegro_(musportal.org).mp3",
+    "duration": 591
+  },
+  {
+    "id": 1060258,
+    "titleExecutorFull": "Accademia i Filharmonici di Verona, Enrico Bronzi",
+    "titleTrack": "Cello Concerto No.12 in E flat [L. Boccherini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/e/4/7/e/0/ce47e03b28865c6c4137d25ee13d64d1.jpg",
+    "audiofile": "",
+    "duration": 894
+  },
+  {
+    "id": 1042228,
+    "titleExecutorFull": "Ataúlfo Argenta, London Symphony Orchestra, Alfredo Campoli",
+    "titleTrack": "Violin Concerto in D major, Op.35 [P.I. Tchaikovsky]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/0/a/f/c/030afce31d048dfdbd1bcc0a17810826.jpg",
+    "audiofile": "",
+    "duration": 2026
+  },
+  {
+    "id": 2931959,
+    "titleExecutorFull": "Alina Ibragimova, Arcangelo, Jonathan Cohen",
+    "titleTrack": "Concerto for violin, strings & continuo No. 1 in A minor, BWV 1041 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/d/2/e/a/a4d2ea27a7f7ca8aaac566fc4e4227ba.jpg",
+    "audiofile": "",
+    "duration": 739
+  },
+  {
+    "id": 1026856,
+    "titleExecutorFull": "Camerate Koln",
+    "titleTrack": "Concerto in G minor BWV 1056, Oboe [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/3/a/a/2/043aa2e9049d6a7ebec5d7c0d2656a89.png",
+    "audiofile": "",
+    "duration": 564
+  },
+  {
+    "id": 1017382,
+    "titleExecutorFull": "Maurizio Pollini, Wiener Philharmoniker, Karl Bohm",
+    "titleTrack": "Piano Concerto No.5 in E flat major Op.73, 'Emperor' [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 2337
+  },
+  {
+    "id": 1023990,
+    "titleExecutorFull": "E. Nebolsin, Royal Liverpool Philharmonic Orchestra, V. Petrenko",
+    "titleTrack": "Piano Concerto No.2 [F. Liszt]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/7/5/7/e/d/c757ed0c7a8b3e85d5eebd6f9b2b31bc.jpg",
+    "audiofile": "",
+    "duration": 1245
+  },
+  {
+    "id": 1042183,
+    "titleExecutorFull": "H. Hardenberger, Academy of St. Martin in the Fields, N. Marriner",
+    "titleTrack": "Trumpet Concerto in E or E flat major, WoO 1, S. 49 [J.N. Hummel]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/1/8/b/d/7c18bdaad64c79af39730507420e2dcd.png",
+    "audiofile": "",
+    "duration": 1090
+  },
+  {
+    "id": 1042234,
+    "titleExecutorFull": "Klaus Thunemann, I Musici",
+    "titleTrack": "Bassoon Concerto in A-min, RV500 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/2/2/a/8/e922a844d751be38e6683febc88cc842.jpg",
+    "audiofile": "",
+    "duration": 572
+  },
+  {
+    "id": 933175,
+    "titleExecutorFull": "H. Holliger, M. Bourgue, I Musici, M. T. Garatti",
+    "titleTrack": "Concerto a 5 in C, Op.9, No.9 for 2 Oboes, Strings, and Continuo [T. Albinoni]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/d/e/f/d/32defdffb4ccdd62e499f9dbaca84895.png",
+    "audiofile": "",
+    "duration": 673
+  },
+  {
+    "id": 1245588,
+    "titleExecutorFull": "K. Kaiser, M. Schneider, La Stagione Frankfurt",
+    "titleTrack": "Flute Concerto Op.6 No.2 in E minor [C.F. Abel]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/e/0/e/a/22e0eac9567c8c952be0de6486690808.jpg",
+    "audiofile": "",
+    "duration": 995
+  },
+  {
+    "id": 1042150,
+    "titleExecutorFull": "Pepe Romero, Angel Romero, Academy of St. Martin in the Fields, Sir Neville Marriner",
+    "titleTrack": "Guitar Concerto No.1 in A, Op.30 [M. Giuliani]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/5/6/8/a/73568aa4b504325e8dbc5ab271b89593.jpg",
+    "audiofile": "",
+    "duration": 1357
+  },
+  {
+    "id": 1042229,
+    "titleExecutorFull": "T. Nishizaki, Slovak Philharmonic Orchestra, K. Jean",
+    "titleTrack": "Violin Concerto in D major [P.I. Tchaikovsky]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/e/a/a/e/67eaae1fb1f69e9a32d844f6a0c88ed3.jpg",
+    "audiofile": "",
+    "duration": 2273
+  },
+  {
+    "id": 976265,
+    "titleExecutorFull": "Eckart Haupt, Kammerorchester 'C.P.E. Bach', Hartmut Haenchen",
+    "titleTrack": "Flute Concerto In G Major, Wq.169, H.445 (Cadenzas By C.P.E. Bach) [C.P.E. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/7/3/c/0/5273c0c1e36e032d644c72a4a177e85f.jpg",
+    "audiofile": "",
+    "duration": 1457
+  },
+  {
+    "id": 1026855,
+    "titleExecutorFull": "English Chamber Orchestra, Raymond Leppard",
+    "titleTrack": "Concerto for Harpsichord, Strings, and Continuo No.7 in G minor, BWV 1058 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/5/a/2/6/855a264db603f83e90702f1c9abe7619.jpg",
+    "audiofile": "",
+    "duration": 787
+  },
+  {
+    "id": 976262,
+    "titleExecutorFull": "Eckart Haupt, Kammerorchester 'C.P.E. Bach', Hartmut Haenchen",
+    "titleTrack": "Flute Concerto In A Major, Wq.168, H.438 [C.P.E. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/7/3/c/0/5273c0c1e36e032d644c72a4a177e85f.jpg",
+    "audiofile": "",
+    "duration": 1204
+  },
+  {
+    "id": 933557,
+    "titleExecutorFull": "La Stagione Frankfurt, M. Schneider, K. Kaiser",
+    "titleTrack": "Concerto in D Major for Tranverse flute, strings & continuo, TWV 51-D2 [G.P. Telemann]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/a/9/0/2/47a902dd65c2801edb6070326caf81ea.jpg",
+    "audiofile": "",
+    "duration": 765
+  },
+  {
+    "id": 1039171,
+    "titleExecutorFull": "M. Rostropovich, Berliner Philharmoniker, H. von Karajan",
+    "titleTrack": "Cello Concerto in B minor, Op.104 [A. Dvorak]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/3/9/9/6/6d3996103f91964a778d4e634d12ff22.jpg",
+    "audiofile": "",
+    "duration": 2487
+  },
+  {
+    "id": 1042130,
+    "titleExecutorFull": "Pieter-Jan Belder, Musica Amphion",
+    "titleTrack": "Brandenburg Concerto No.5 In D, BWV 1050 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/0/6/f/6/4d06f62a24b4a507273b817f74909bd9.jpg",
+    "audiofile": "",
+    "duration": 1241
+  },
+  {
+    "id": 3055315,
+    "titleExecutorFull": "Royal Northern Sinfonia, Lars Vogt",
+    "titleTrack": "Piano Concerto No.1 in D minor, Op.15 [J. Brahms]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/7/2/4/a/70724aed775c4e4d2c258bd1350610be.jpg",
+    "audiofile": "",
+    "duration": 2953
+  },
+  {
+    "id": 1042194,
+    "titleExecutorFull": "J. Jando, Concertus Hungaricus, M. Antal",
+    "titleTrack": "Piano Concerto No.23 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/3/7/0/d/39370ddb455a886cc67f897990eed128.jpg",
+    "audiofile": "",
+    "duration": 1487
+  },
+  {
+    "id": 933170,
+    "titleExecutorFull": "H. Holliger, I Musici, M. T. Garatti",
+    "titleTrack": "Concerto a 5 in C, Op.9, No.5 for Oboe, Strings, and Continuo [T. Albinoni]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/d/e/f/d/32defdffb4ccdd62e499f9dbaca84895.png",
+    "audiofile": "https://muz.zvukofon.com/dl/1049043087/Heinz_Holliger_I_Musici_Maria_Teresa_Garatti_Tomazo_Albinoni_-_Albinoni_Concerto_a_5_in_D_minor_Op9_No2_for_Oboe_Strings_and_Continuo_-_2_Adagio_(musportal.org).mp3",
+    "duration": 632
+  },
+  {
+    "id": 1039427,
+    "titleExecutorFull": "Hilary Hahn, Los Angeles Chamber Orchestra",
+    "titleTrack": "Concerto for 2 Violins, Strings, and Continuo in D minor, BWV 1043 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/8/9/b/5/0089b58629ec5dc76efa9a857bd92ff7.jpg",
+    "audiofile": "",
+    "duration": 864
+  },
+  {
+    "id": 1026851,
+    "titleExecutorFull": "English Chamber Orchestra, Raymond Leppard",
+    "titleTrack": "Concerto for Harpsichord, Strings, and Continuo No.1 in D minor, BWV 1052 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/5/a/2/6/855a264db603f83e90702f1c9abe7619.jpg",
+    "audiofile": "",
+    "duration": 1384
+  },
+  {
+    "id": 975114,
+    "titleExecutorFull": "Mitsuko Uchida, English Chamber Orchestra, Jeffrey Tate",
+    "titleTrack": "Piano Concerto No.26 In D, K.537, 'Coronation [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/a/a/6/a/39aa6ae45cd2caa5b2187c723add1de6.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/380662311/Mitsuko_Uchida_English_Chamber_Orchestra_Jeffrey_Tate_Volfgang_Amadejj_Mocart_-_Mozart_Piano_Concerto_No26_in_D_K537_Coronation_-_2_Larghetto_(musportal.org).mp3",
+    "duration": 1961
+  },
+  {
+    "id": 975602,
+    "titleExecutorFull": "Salvatore Accardo, London Philharmonic Orchestra, Charles Dutoit",
+    "titleTrack": "Violin Concerto No.6 in E minor, Op. Post [N. Paganini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/d/b/a/4/2fdba41e19421efb4bd7a98415f8ab96.jpg",
+    "audiofile": "",
+    "duration": 2417
+  },
+  {
+    "id": 1017423,
+    "titleExecutorFull": "William Purvis, Orpheus Chamber Orchestra",
+    "titleTrack": "Horn Concerto No.3 in E flat, K.447 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/8/f/1/4/068f14a969a73aa681a44ed86476797f.jpg",
+    "audiofile": "",
+    "duration": 951
+  },
+  {
+    "id": 975133,
+    "titleExecutorFull": "Alfred Brendel, Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Piano Concerto No.19 In F, K.459 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/6/d/e/9/986de922b5123133eafe89969cc168f4.jpg",
+    "audiofile": "",
+    "duration": 1685
+  },
+  {
+    "id": 2921731,
+    "titleExecutorFull": "Deutsche Kammerakademie Neuss, Eckart Hübner",
+    "titleTrack": "Bassoon Concerto in B flat major, C74/K 3:62 [A. Rosetti]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/6/4/8/5/666485084f5f4435f9930643c1b272ca.jpg",
+    "audiofile": "",
+    "duration": 1058
+  },
+  {
+    "id": 1042142,
+    "titleExecutorFull": "I. Kaler, Polish National Radio Symphony Orchestra, C. Kolchinsky",
+    "titleTrack": "Violin Concerto in A minor [A. Dvorak]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/0/4/8/4/7d048415e1f96882ac03c036932efb19.jpg",
+    "audiofile": "",
+    "duration": 1794
+  },
+  {
+    "id": 934008,
+    "titleExecutorFull": "Giuliano Carmignola, Venice Baroque Orchestra, Andrea Marcon",
+    "titleTrack": "Concerto for Violin, Strings and Harpsichord in C, RV190 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/5/9/b/0/8059b0d2399d4eaec391cc37e8c7e4f2.jpg",
+    "audiofile": "",
+    "duration": 849
+  },
+  {
+    "id": 1040648,
+    "titleExecutorFull": "Maurizio Pollini, Wiener Philharmoniker, Karl Bohm",
+    "titleTrack": "Piano Concerto No.4 in G, Op.58 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 1964
+  },
+  {
+    "id": 1023982,
+    "titleExecutorFull": "Gothenburg Symphony Orchestra, Neeme Järvi",
+    "titleTrack": "Piano Concerto in A minor, Op.16 [E. Grieg]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/a/7/5/7/66a757aa65ea090177818bb0f9f0917a.png",
+    "audiofile": "",
+    "duration": 1799
+  },
+  {
+    "id": 3098863,
+    "titleExecutorFull": "Chloe Chua, Singapore Symphony Orchestra, Rodolfo Barráez",
+    "titleTrack": "Violin Concerto No. 1 in D Major, Op. 6 [N. Paganini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/4/6/8/5/604685b7f27c03aa42dff991ab8cbb34.jpg",
+    "audiofile": "",
+    "duration": 2349
+  },
+  {
+    "id": 975134,
+    "titleExecutorFull": "Alfred Brendel, Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Piano Concerto No.24 In C Minor, K.491 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/6/d/e/9/986de922b5123133eafe89969cc168f4.jpg",
+    "audiofile": "",
+    "duration": 1780
+  },
+  {
+    "id": 1042241,
+    "titleExecutorFull": "Klaus Thunemann, I Musici",
+    "titleTrack": "Bassoon Concerto in E minor, RV484 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/8/2/f/7/9582f7ff2bcf4a787a849ee78b69067c.jpg",
+    "audiofile": "",
+    "duration": 655
+  },
+  {
+    "id": 1039426,
+    "titleExecutorFull": "Hilary Hahn, Los Angeles Chamber Orchestra",
+    "titleTrack": "Concerto for 2 Harpsichords, Strings, and Continuo in C minor, BWV 1060 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/8/9/b/5/0089b58629ec5dc76efa9a857bd92ff7.jpg",
+    "audiofile": "",
+    "duration": 785
+  },
+  {
+    "id": 1026880,
+    "titleExecutorFull": "Hilary Hahn, Los Angeles Chamber Orchestra",
+    "titleTrack": "Violin Concerto No.2 in E, BWV 1042 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/8/9/b/5/0089b58629ec5dc76efa9a857bd92ff7.jpg",
+    "audiofile": "",
+    "duration": 995
+  },
+  {
+    "id": 975091,
+    "titleExecutorFull": "Emil Gilels, Wiener Philharmoniker, Karl Böhm",
+    "titleTrack": "Piano Concerto No.27 In B Flat, K.595 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/9/b/8/f/b49b8f0b2be3ee458fcd346cd24b84de.jpg",
+    "audiofile": "",
+    "duration": 1985
+  },
+  {
+    "id": 1017379,
+    "titleExecutorFull": "Gil Shaham, Orpheus Chamber Orchestra",
+    "titleTrack": "Romance For Violin And Orchestra In F Op.50 - Andante Cantabile [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 458
+  },
+  {
+    "id": 2941383,
+    "titleExecutorFull": "Scottish Chamber Orchestra, Charles Mackerras, Nikolai Demidenko",
+    "titleTrack": "Konzertstück for piano & orchestra in F minor, J.282, Op.79 [C.M. Weber]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/5/d/c/2/af5dc28ba8f96fd1fed16c33041d679d.jpg",
+    "audiofile": "",
+    "duration": 952
+  },
+  {
+    "id": 1042195,
+    "titleExecutorFull": "J. Jando, Concertus Hungaricus, M. Antal",
+    "titleTrack": "Piano Concerto No.25 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/3/7/0/d/39370ddb455a886cc67f897990eed128.jpg",
+    "audiofile": "",
+    "duration": 1818
+  },
+  {
+    "id": 1042162,
+    "titleExecutorFull": "Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Oboe Concerto No.1 in B flat, HWV 301 [G.F. Handel]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/5/c/6/2/1/a5c621fa77197dfa7c5a1e7d99dcc42f.jpg",
+    "audiofile": "",
+    "duration": 496
+  },
+  {
+    "id": 1042189,
+    "titleExecutorFull": "Osian Ellis, Hubert Barwahser, LSO, C. Davis",
+    "titleTrack": "Concerto for Flute, Harp, and Orchestra in C, K.299 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/f/e/2/9/f6fe2953a465de1084dd6b6cb65cd85b.jpg",
+    "audiofile": "",
+    "duration": 1702
+  },
+  {
+    "id": 1042177,
+    "titleExecutorFull": "H. Hardenberger, Academy of St. Martin in the Fields, N. Marriner",
+    "titleTrack": "Trumpet Concerto in E flat, H.VIIe No.1 [J. Haydn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/1/8/b/d/7c18bdaad64c79af39730507420e2dcd.png",
+    "audiofile": "",
+    "duration": 876
+  },
+  {
+    "id": 934010,
+    "titleExecutorFull": "Giuliano Carmignola, Venice Baroque Orchestra, Andrea Marcon",
+    "titleTrack": "Concerto for Violin, Strings and Harpsichord in G minor, RV325 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/5/9/b/0/8059b0d2399d4eaec391cc37e8c7e4f2.jpg",
+    "audiofile": "",
+    "duration": 457
+  },
+  {
+    "id": 1017422,
+    "titleExecutorFull": "William Purvis, Orpheus Chamber Orchestra",
+    "titleTrack": "Horn Concerto No.2 in E flat, K.417 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/a/1/d/6/1ba1d6e69fba0fca8f399d7cdf0cab08.png",
+    "audiofile": "",
+    "duration": 797
+  },
+  {
+    "id": 933567,
+    "titleExecutorFull": "La Stagione Frankfurt, M. Schneider, K. Kaiser",
+    "titleTrack": "Concerto in B minor, TWV 51-h1, for Transverse Flute, Strings & B.c [G.P. Telemann]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/4/6/f/9/c446f9014f1379d8b9a7f426176838fb.jpg",
+    "audiofile": "",
+    "duration": 827
+  },
+  {
+    "id": 3111708,
+    "titleExecutorFull": "Grace Park, Prague Philharmonia, Emmanuel Villaume",
+    "titleTrack": "Violin Concerto No. 5 In A Major, K. 219 \"Turkish\" [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/5/6/6/d/84566d4c205a66ed8eba752b8c756575.jpg",
+    "audiofile": "",
+    "duration": 1789
+  },
+  {
+    "id": 2982939,
+    "titleExecutorFull": "Anne-Sophie Mutter, Yo-Yo Ma, Daniel Barenboim, West-Eastern Divan Orchestra",
+    "titleTrack": "Triple Concerto in C Major, Op. 56 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/3/b/4/e/6a3b4eefa0fc3ce025fa187e277ce616.jpg",
+    "audiofile": "",
+    "duration": 2150
+  },
+  {
+    "id": 1017424,
+    "titleExecutorFull": "Mozart Festival Orchestra, Angela Guilini",
+    "titleTrack": "Piano Concerto No.21 in C major KV 467 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/5/c/a/1/455ca14613fd9e7732675c432fc562ae.jpg",
+    "audiofile": "",
+    "duration": 1640
+  },
+  {
+    "id": 1042256,
+    "titleExecutorFull": "Severino Gazzelloni, I Musici",
+    "titleTrack": "Flute Concerto in A minor, RV440 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/a/b/b/8/d5abb84709c4ac377519ae869744bf47.png",
+    "audiofile": "",
+    "duration": 666
+  },
+  {
+    "id": 1042169,
+    "titleExecutorFull": "Nicanor Zabaleta, Orchestre de Chambre Paul Kuentz, Paul Kuentz",
+    "titleTrack": "Organ Concerto No.5 in F, Op.4 No.5, HWV 293, Arr. for harp and orchestra by N.Zabaleta [G.F. Handel]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/9/b/4/0/299b40c982d7a930036c8b3e6784da37.png",
+    "audiofile": "",
+    "duration": 552
+  },
+  {
+    "id": 975135,
+    "titleExecutorFull": "Alfred Brendel, Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Piano Concerto No.25 In C, K.503 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/9/5/7/5/df95757c37012d19337ac4fbbd0762e5.jpg",
+    "audiofile": "",
+    "duration": 1965
+  },
+  {
+    "id": 975140,
+    "titleExecutorFull": "Mitsuko Uchida, English Chamber Orchestra, Jeffrey Tate",
+    "titleTrack": "Piano Concerto No.17 In G, K.453",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/6/2/1/3/7a62139160fff32e37f6b42dd015662d.jpg",
+    "audiofile": "",
+    "duration": 1870
+  },
+  {
+    "id": 1042190,
+    "titleExecutorFull": "Werner Tripp, Wiener Philharmoniker, Karl Böhm",
+    "titleTrack": "Flute Concerto No.1 in G, K.313 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/d/6/7/e/6cd67e862f56b2866c226404d5b252a4.jpg",
+    "audiofile": "",
+    "duration": 1637
+  },
+  {
+    "id": 975136,
+    "titleExecutorFull": "Alfred Brendel, Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Piano Concerto No.9 In E Flat, K.271 - 'Jeunehomme' [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/9/5/7/5/df95757c37012d19337ac4fbbd0762e5.jpg",
+    "audiofile": "",
+    "duration": 1984
+  },
+  {
+    "id": 1042250,
+    "titleExecutorFull": "Severino Gazzelloni, I Musici",
+    "titleTrack": "Concerto for Flute and Strings in F, Op.10, No.5, RV434 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/a/b/b/8/d5abb84709c4ac377519ae869744bf47.png",
+    "audiofile": "",
+    "duration": 605
+  },
+  {
+    "id": 934016,
+    "titleExecutorFull": "The English Concert, Trevor Pinnock",
+    "titleTrack": "Concerto for Violin and Strings in F minor, Op.8, No.4, R.297 'L'inverno' [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/2/2/f/4/e622f4980a85cffe813200d8bef5ec90.jpg",
+    "audiofile": "",
+    "duration": 480
+  },
+  {
+    "id": 1017431,
+    "titleExecutorFull": "Arthur Grumiaux, London Symphony Orchestra, Colin Davis",
+    "titleTrack": "Violin Concerto No.4 in D, K.218 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/e/4/2/b/55e42bbdd8b18ba6159a6585cca8f3ed.jpg",
+    "audiofile": "",
+    "duration": 1376
+  },
+  {
+    "id": 1017395,
+    "titleExecutorFull": "Salvatore Accardo, English Chamber Orchestra, Edo de Waart",
+    "titleTrack": "Clavier Concerto In F, H.XVIII No.6 With Solo Violin [F.J. Haydn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/a/6/e/b/c0a6eb78c2d4c29ad949fab201901464.jpg",
+    "audiofile": "",
+    "duration": 1174
+  },
+  {
+    "id": 1042176,
+    "titleExecutorFull": "Ton Koopman, Musica Antiqua Amsterdam",
+    "titleTrack": "Concerto For Harpsichord And Orchestra In D Major, Hob.XVIII:11 [F.J. Haydn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/1/c/e/0/1/71ce01e9f8de4cc1993523f37112e86a.png",
+    "audiofile": "",
+    "duration": 1226
+  },
+  {
+    "id": 975604,
+    "titleExecutorFull": "Takahashi, Concertgebouw Chamber Orchestra",
+    "titleTrack": "Flute Concerto in D minor, Wq022 [C.P.E. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/b/c/4/2/ecbc42b85864daadd73e4764d0e0b9cd.jpg",
+    "audiofile": "",
+    "duration": 1368
+  },
+  {
+    "id": 933176,
+    "titleExecutorFull": "H. Holliger, M. Bourgue, I Musici, M. T. Garatti",
+    "titleTrack": "Concerto a 5 in D, Op.9, No.12 for 2 Oboes, Strings,and Continuo, Rev. by Franz Giegling [T. Albinoni]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/d/e/f/d/32defdffb4ccdd62e499f9dbaca84895.png",
+    "audiofile": "",
+    "duration": 463
+  },
+  {
+    "id": 1017428,
+    "titleExecutorFull": "Arthur Grumiaux, London Symphony Orchestra, Colin Davis",
+    "titleTrack": "Violin Concerto No.1 in B flat, K.207 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/e/4/2/b/55e42bbdd8b18ba6159a6585cca8f3ed.jpg",
+    "audiofile": "",
+    "duration": 1132
+  },
+  {
+    "id": 3055401,
+    "titleExecutorFull": "Orchestre de chambre de Paris, Lars Vogt",
+    "titleTrack": "Piano Concerto No. 1 in G Minor, Op. 25, MWV O 7 [F. Mendelssohn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/c/a/9/9/3aca9939073ba8545b98b9b666afadda.jpg",
+    "audiofile": "",
+    "duration": 1139
+  },
+  {
+    "id": 1017380,
+    "titleExecutorFull": "Anne-Sophie Mutter, Yo-Yo Ma, Mark Zeltser, Berliner Philharmoniker, Herbert von Karajan",
+    "titleTrack": "Concerto for Piano, Violin, and Cello in C, Op.56 [L. van Beethoven]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/8/d/1/6/6/a8d166c471355879fad7852cdc46f2d6.jpg",
+    "audiofile": "",
+    "duration": 2181
+  },
+  {
+    "id": 1042146,
+    "titleExecutorFull": "J. Field, A. Staier, Concerto Koln, D. Stern",
+    "titleTrack": "Piano Concerto N.2 As [J. Field]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/3/3/4/5/583345d5c99a23dd71173e1608d49493.png",
+    "audiofile": "",
+    "duration": 1889
+  },
+  {
+    "id": 1042219,
+    "titleExecutorFull": "D-S Kang, Polish National Radio Symphony Orchestra, A. Wit",
+    "titleTrack": "Violin Concerto No.3 in B minor [C. Saint-Saens]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/d/6/2/f/25d62f97aad317056f46e376e5699b95.jpg",
+    "audiofile": "",
+    "duration": 1662
+  },
+  {
+    "id": 1042244,
+    "titleExecutorFull": "Klaus Thunemann, I Musici",
+    "titleTrack": "Bassoon Concerto in G major, RV493 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/8/2/f/7/9582f7ff2bcf4a787a849ee78b69067c.jpg",
+    "audiofile": "",
+    "duration": 452
+  },
+  {
+    "id": 1017393,
+    "titleExecutorFull": "Claudio Arrau, London Philharmonic Orchestra, Eliahu Inbal",
+    "titleTrack": "Piano Concerto No.1 in E minor, Op.11 [F. Chopin]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/2/5/5/f/14255fe7ada337d9dffd4e8bc51ae8d0.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/1099574956/Claudio_Arrau_London_Philharmonic_Orchestra_Eliahu_Inbal_riderik_SHopen_-_Chopin_Piano_Concerto_No1_in_E_minor_Op11_-_3_Rondo_Vivace_(musportal.org).mp3",
+    "duration": 2548
+  },
+  {
+    "id": 1042238,
+    "titleExecutorFull": "Klaus Thunemann, I Musici",
+    "titleTrack": "Bassoon Concerto in C major, RV472 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/8/2/f/7/9582f7ff2bcf4a787a849ee78b69067c.jpg",
+    "audiofile": "",
+    "duration": 589
+  },
+  {
+    "id": 933174,
+    "titleExecutorFull": "H. Holliger, I Musici, M. T. Garatti",
+    "titleTrack": "Concerto a 5 in B flat, Op.9, No.11 for Oboe, Strings, and Continuo [T. Albinoni]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/d/e/f/d/32defdffb4ccdd62e499f9dbaca84895.png",
+    "audiofile": "",
+    "duration": 709
+  },
+  {
+    "id": 975132,
+    "titleExecutorFull": "Alfred Brendel, Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Concert Rondo For Piano And Orchestra In D, K.382 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/6/d/e/9/986de922b5123133eafe89969cc168f4.jpg",
+    "audiofile": "https://pl1.hitmos.fm/L21wMy81NDQ0NDM5L3RyYWNrLm1wMw==",
+    "duration": 604
+  },
+  {
+    "id": 1245592,
+    "titleExecutorFull": "Bruno Meier, Prague Chamber Orchestra",
+    "titleTrack": "Flute Concerto No.21 in D major [F.A. Hoffmeister]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/0/b/e/2/eb0be2a63c9186dfd03973a2c76f2e25.jpg",
+    "audiofile": "",
+    "duration": 1600
+  },
+  {
+    "id": 1039080,
+    "titleExecutorFull": "Balazs Mate, Concerto Armonico, Péter Szûts",
+    "titleTrack": "Cello Concerto No.1 in A minor [C.P.E. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/2/c/0/9/0b2c09f62500439da7b6d6877cd087af.jpg",
+    "audiofile": "",
+    "duration": 1551
+  },
+  {
+    "id": 976325,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Concerto for clarinet, english horn & orchestra in B flat major [J. Fiala]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/7/6/8/f/f8768f8662aab39c51dac2508a00e73a.png",
+    "audiofile": "",
+    "duration": 1217
+  },
+  {
+    "id": 1017430,
+    "titleExecutorFull": "Arthur Grumiaux, London Symphony Orchestra, Colin Davis",
+    "titleTrack": "Violin Concerto No.3 in G, K.216 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/e/4/2/b/55e42bbdd8b18ba6159a6585cca8f3ed.jpg",
+    "audiofile": "",
+    "duration": 1325
+  },
+  {
+    "id": 976314,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Basset Horn Concerto in B flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/d/e/6/5/d9de654105f360837008ab6858a2325d.jpg",
+    "audiofile": "",
+    "duration": 1240
+  },
+  {
+    "id": 1042132,
+    "titleExecutorFull": "Krijn Koetsveld, Netherlands Bach Ensemble",
+    "titleTrack": "Concerto In A Minor For Flute, Violin & Harpsichord, BWV 1044, 'Triple Concerto' - 1. Allegro [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/4/f/0/d/064f0d1347c68ecf3ce9a7a21825285a.jpg",
+    "audiofile": "",
+    "duration": 1353
+  },
+  {
+    "id": 1026840,
+    "titleExecutorFull": "The English Concert, Trevor Pinnock",
+    "titleTrack": "Brandenburg Concerto No.2 in F, BWV 1047 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/4/b/6/2/5c4b6225a10da41de7441b69c3ca46a5.png",
+    "audiofile": "",
+    "duration": 738
+  },
+  {
+    "id": 1042245,
+    "titleExecutorFull": "Klaus Thunemann, I Musici",
+    "titleTrack": "Bassoon Concerto in G major, RV494 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/8/2/f/7/9582f7ff2bcf4a787a849ee78b69067c.jpg",
+    "audiofile": "",
+    "duration": 585
+  },
+  {
+    "id": 1030553,
+    "titleExecutorFull": "Accademia i Filharmonici di Verona, Enrico Bronzi",
+    "titleTrack": "Concerto for cello and strings in D No.2, G.479 [L. Boccherini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/e/4/7/e/0/ce47e03b28865c6c4137d25ee13d64d1.jpg",
+    "audiofile": "",
+    "duration": 973
+  },
+  {
+    "id": 1042147,
+    "titleExecutorFull": "J. Field, A. Staier, Concerto Koln, D. Stern",
+    "titleTrack": "Piano Concerto N.3 Es [J. Field]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/3/3/4/5/583345d5c99a23dd71173e1608d49493.png",
+    "audiofile": "",
+    "duration": 1812
+  },
+  {
+    "id": 1036297,
+    "titleExecutorFull": "Andras Adorjan, Ars Rediva Ensemble Prague, Milan Munclinger",
+    "titleTrack": "Concerto for Flute in A Major [F. Benda]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/9/4/b/d/a394bd07f88bc169032c1e69b8a91c0e.jpg",
+    "audiofile": "",
+    "duration": 1111
+  },
+  {
+    "id": 975139,
+    "titleExecutorFull": "Mitsuko Uchida, English Chamber Orchestra, Jeffrey Tate",
+    "titleTrack": "Piano Concerto No.14 In E Flat, K.449",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/6/2/1/3/7a62139160fff32e37f6b42dd015662d.jpg",
+    "audiofile": "",
+    "duration": 1345
+  },
+  {
+    "id": 1036308,
+    "titleExecutorFull": "Peter-Lukas Graf, Padua and Veneto Chamber Orchestra, Bruno Giuranna",
+    "titleTrack": "Flute Concerto No. 1 In G Major [G. Pergolesi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/9/4/b/d/a394bd07f88bc169032c1e69b8a91c0e.jpg",
+    "audiofile": "",
+    "duration": 795
+  },
+  {
+    "id": 2921729,
+    "titleExecutorFull": "Deutsche Kammerakademie Neuss, Eckart Hübner",
+    "titleTrack": "Bassoon Concerto in B flat major, C69/K 3:60 [A. Rosetti]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/6/4/8/5/666485084f5f4435f9930643c1b272ca.jpg",
+    "audiofile": "",
+    "duration": 987
+  },
+  {
+    "id": 1042192,
+    "titleExecutorFull": "Jeno Jando, Concentus Hungaricus, Andras Ligeti",
+    "titleTrack": "Piano Concerto No.21, 'Elvira Madigan' [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/4/b/b/f/044bbfd3bd4128f742730cae960f7afe.jpg",
+    "audiofile": "",
+    "duration": 1585
+  },
+  {
+    "id": 1042202,
+    "titleExecutorFull": "J. JAndo, Budapest Symphony Orchestra, G. Lehel",
+    "titleTrack": "Piano Concerto No.2 [S. Rachmaninoff]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/a/8/6/4/6da86472a53df87bc2c85fae3b97962a.jpg",
+    "audiofile": "",
+    "duration": 2041
+  },
+  {
+    "id": 933178,
+    "titleExecutorFull": "F. Ayo, I Musici, M. T. Garatti",
+    "titleTrack": "Concerto a 5 in F, Op.9, No.10 for Violin, Strings, and Continuo, Rev. by Franz Giegling [T. Albinoni]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/d/e/f/d/32defdffb4ccdd62e499f9dbaca84895.png",
+    "audiofile": "",
+    "duration": 686
+  },
+  {
+    "id": 975137,
+    "titleExecutorFull": "Alfred Brendel, Academy of St. Martin in the Fields, Neville Marriner",
+    "titleTrack": "Piano Concerto No.22 In E Flat, K.482 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/9/5/7/5/df95757c37012d19337ac4fbbd0762e5.jpg",
+    "audiofile": "",
+    "duration": 2097
+  },
+  {
+    "id": 976315,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Concerto for 2 clarinets & orchestra in B flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/d/e/6/5/d9de654105f360837008ab6858a2325d.jpg",
+    "audiofile": "",
+    "duration": 1215
+  },
+  {
+    "id": 1042191,
+    "titleExecutorFull": "A. Brendel, Academy of St. Martin in the Fields, N. Marriner",
+    "titleTrack": "Piano Concerto No.20 In D Minor, K.466 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/6/d/e/9/986de922b5123133eafe89969cc168f4.jpg",
+    "audiofile": "",
+    "duration": 1806
+  },
+  {
+    "id": 976316,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Concerto for clarinet, bassoon & orchestra in B flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/d/e/6/5/d9de654105f360837008ab6858a2325d.jpg",
+    "audiofile": "",
+    "duration": 1295
+  },
+  {
+    "id": 922902,
+    "titleExecutorFull": "H. Hardenberger, Academy of St. Martin in the Fields, N. Marriner",
+    "titleTrack": "Trumpet Concerto in D (Reconstr. by A. Boustead) [J. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/1/8/b/d/7c18bdaad64c79af39730507420e2dcd.png",
+    "audiofile": "",
+    "duration": 949
+  },
+  {
+    "id": 1042129,
+    "titleExecutorFull": "Pieter-Jan Belder, Musica Amphion",
+    "titleTrack": "Brandenburg Concerto No.4 In G, BWV 1049 [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/0/6/f/6/4d06f62a24b4a507273b817f74909bd9.jpg",
+    "audiofile": "",
+    "duration": 887
+  },
+  {
+    "id": 3036651,
+    "titleExecutorFull": "Martha Argerich, Montreal Symphony Orchestra, Charles Dutoit",
+    "titleTrack": "Piano Concerto No.2 In F Minor, Op. 21 [F. Chopin]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/5/5/4/5/7/3554571630ed69f929ad34b2c231a1dd.jpg",
+    "audiofile": "",
+    "duration": 1861
+  },
+  {
+    "id": 1039434,
+    "titleExecutorFull": "Arthur Grumiaux",
+    "titleTrack": "Concerto for Violin and Oboe in D Minor [J.S. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/2/1/c/f/9a21cf7423f21e2b8e950eebeaa882a4.png",
+    "audiofile": "",
+    "duration": 873
+  },
+  {
+    "id": 975141,
+    "titleExecutorFull": "Mitsuko Uchida, English Chamber Orchestra, Jeffrey Tate",
+    "titleTrack": "Piano Concerto No.18 In B Flat, K.456",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/6/2/1/3/7a62139160fff32e37f6b42dd015662d.jpg",
+    "audiofile": "",
+    "duration": 1784
+  },
+  {
+    "id": 1042227,
+    "titleExecutorFull": "B. Glemser, Polish National Radio Symphony Orchestra, A. Wit",
+    "titleTrack": "Piano Concerto No.1, Op.23 [P.I. Tchaikovsky]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/a/8/6/4/6da86472a53df87bc2c85fae3b97962a.jpg",
+    "audiofile": "",
+    "duration": 2153
+  },
+  {
+    "id": 1042128,
+    "titleExecutorFull": "Håkan Hardenberger, I Musici",
+    "titleTrack": "Concerto a 5 in B flat, Op.7, No.3 for Oboe, Strings and Continuo [T. Albinoni]",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/1/8/b/d/7c18bdaad64c79af39730507420e2dcd.png",
+    "audiofile": "",
+    "duration": 453
+  },
+  {
+    "id": 1024228,
+    "titleExecutorFull": "David Jolley, Orpheus Chamber Orchestra",
+    "titleTrack": "Horn Concerto No.4 in E flat, K.495 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/8/f/1/4/068f14a969a73aa681a44ed86476797f.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/1704892487/WA_Mozart_-_Horn_Concerto_No_4_in_E-flat_major_K_495_David_Jolley_Orpheus_Chamber_Orchestra_(musportal.org).mp3",
+    "duration": 1011
+  },
+  {
+    "id": 1027619,
+    "titleExecutorFull": "Severino Gazzelloni, I Musici",
+    "titleTrack": "Concerto for Flute and Strings in G minor, Op.10, No.2, RV439 ' La notte' [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/a/b/b/8/d5abb84709c4ac377519ae869744bf47.png",
+    "audiofile": "",
+    "duration": 628
+  },
+  {
+    "id": 933171,
+    "titleExecutorFull": "H. Holliger, I Musici, M. T. Garatti",
+    "titleTrack": "Concerto a 5 in D minor, Op.9, No.2 for Oboe, Strings, and Continuo [T. Albinoni]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/d/e/f/d/32defdffb4ccdd62e499f9dbaca84895.png",
+    "audiofile": "https://muz.zvukofon.com/dl/1049043087/Heinz_Holliger_I_Musici_Maria_Teresa_Garatti_Tomazo_Albinoni_-_Albinoni_Concerto_a_5_in_D_minor_Op9_No2_for_Oboe_Strings_and_Continuo_-_2_Adagio_(musportal.org).mp3",
+    "duration": 752
+  },
+  {
+    "id": 3066358,
+    "titleExecutorFull": "Chloe Chua, Singapore Symphony Orchestra",
+    "titleTrack": "Violin Concerto in D Major, Op. 3 No. 12 “Harmonic Labyrinth” [P. Locatelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/5/b/2/e/c/a5b2ec4259d2afa4f1222643f69ea614.jpg",
+    "audiofile": "",
+    "duration": 1263
+  },
+  {
+    "id": 975603,
+    "titleExecutorFull": "Takahashi, Concertgebouw Chamber Orchestra",
+    "titleTrack": "Flute Concerto in B flat major, Wq164 [C.P.E. Bach]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/b/c/4/2/ecbc42b85864daadd73e4764d0e0b9cd.jpg",
+    "audiofile": "",
+    "duration": 1316
+  },
+  {
+    "id": 1042208,
+    "titleExecutorFull": "B. Davis, P.Romero, Academy of St. Martin in the Fields, N. Marriner",
+    "titleTrack": "Concierto de Aranjuez for Guitar and Orchestra [J. Rodrigo]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/8/3/9/2/6c83928db3a752fc0a1b632cca5b4492.jpg",
+    "audiofile": "",
+    "duration": 1425
+  },
+  {
+    "id": 1042187,
+    "titleExecutorFull": "T. Nishizaki, Slovak Philharmonic Orchestra, K. Jean",
+    "titleTrack": "Violin Concerto in E minor [F. Mendelssohn]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/1/0/9/9/b91099fe598935b4ef121899ac89ff11.jpg",
+    "audiofile": "",
+    "duration": 1785
+  },
+  {
+    "id": 975600,
+    "titleExecutorFull": "Salvatore Accardo, London Philharmonic Orchestra, Charles Dutoit",
+    "titleTrack": "Violin Concerto No.4 in D minor [N. Paganini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/d/b/a/4/2fdba41e19421efb4bd7a98415f8ab96.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/845229760/Salvatore_Accardo_London_Philharmonic_Orchestra_Charles_Dutoit_-_Paganini_Violin_Concerto_No2_In_B_Minor_-_3_Rondo_la_clochette_La_campanella_Excerpt_Excerpt_(musportal.org).mp3",
+    "duration": 2106
+  },
+  {
+    "id": 934015,
+    "titleExecutorFull": "The English Concert, Trevor Pinnock",
+    "titleTrack": "Concerto for Violin and Strings in E, Op.8, No.1, R.269 'La Primavera' [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/2/2/f/4/e622f4980a85cffe813200d8bef5ec90.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/1320309677/Simon_Standage_The_English_Concert_Trevor_Pinnock_Antonio_Vivaldi_-_Vivaldi_Concerto_for_Violin_and_Strings_in_E_Major_Op_8_No_1_RV_269_La_Primavera_-_1_Allegro_(musportal.org).mp3",
+    "duration": 584
+  },
+  {
+    "id": 1036301,
+    "titleExecutorFull": "Andras Adorjan, Munchener Kammerorchester, Hans Stadlmair",
+    "titleTrack": "Flute Concerto No.1 in G major, Op.30 [F. Danzi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/9/4/b/d/a394bd07f88bc169032c1e69b8a91c0e.jpg",
+    "audiofile": "",
+    "duration": 948
+  },
+  {
+    "id": 975598,
+    "titleExecutorFull": "Salvatore Accardo, London Philharmonic Orchestra, Charles Dutoit",
+    "titleTrack": "Violin Concerto No.2 in B minor, Op.7 [N. Paganini]",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/d/b/a/4/2fdba41e19421efb4bd7a98415f8ab96.jpg",
+    "audiofile": "https://muz.zvukofon.com/dl/993809481/Salvatore_Accardo_London_Philharmonic_Orchestra_Charles_Dutoit_-_Paganini_Violin_Concerto_No_2_in_B_Minor_Op_7_MS_48_-_I_Rondo_la_clochette_La_campanella_(musportal.org).mp3",
+    "duration": 1864
+  },
+  {
+    "id": 1279982,
+    "titleExecutorFull": "Maurizio Pollini, Wiener Philharmoniker, Karl Bohm",
+    "titleTrack": "Piano Concerto No.23 in A, K488 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/2/e/4/c/012e4c6f6f5ca822e870be94636a8d52.jpg",
+    "audiofile": "",
+    "duration": 1604
+  },
+  {
+    "id": 1042140,
+    "titleExecutorFull": "Salvatore Accardo, Leipzig Gewandhaus Orchestra, Kurt Masur",
+    "titleTrack": "Violin Concerto No.3 in D minor Op.58 [M. Bruch]",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/c/2/a/9/31c2a909ac25a67d074fa031fd652258.png",
+    "audiofile": "",
+    "duration": 2269
+  },
+  {
+    "id": 1038365,
+    "titleExecutorFull": "Anne-Sophie Mutter, Berliner Philharmoniker, Herbert von Karajan",
+    "titleTrack": "Concerto for Violin and Cello in A minor, Op.102 [J. Brahms]",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/3/0/6/1/9e3061bb944f04a5dce050ac15213bb6.jpg",
+    "audiofile": "",
+    "duration": 2085
+  },
+  {
+    "id": 933545,
+    "titleExecutorFull": "Camerata Köln, M. Schneider, K. Kaiser",
+    "titleTrack": "Concerto for flute, strings & continuo in G major, TWV 51-G1 [G.P. Telemann]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/4/a/2/e/ff4a2eef479986df94c8e6b645fd8969.jpg",
+    "audiofile": "",
+    "duration": 754
+  },
+  {
+    "id": 976321,
+    "titleExecutorFull": "Kurpfalz Chamber Orchestra, Jiri Malat",
+    "titleTrack": "Clarinet Concerto in E flat major [F. Tausch]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/f/3/6/9/f7f36983aa1fae9de7c5603be651c659.png",
+    "audiofile": "",
+    "duration": 1267
+  },
+  {
+    "id": 1042188,
+    "titleExecutorFull": "Dietmar Zeman, Wiener Philharmoniker, Karl Böhm",
+    "titleTrack": "Bassoon Concerto in B flat, K.191 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/d/6/7/e/6cd67e862f56b2866c226404d5b252a4.jpg",
+    "audiofile": "",
+    "duration": 1154
+  },
+  {
+    "id": 3115798,
+    "titleExecutorFull": "Akademie für Alte Musik Berlin, Mayumi Hirasaki",
+    "titleTrack": "Concerto grosso in D Major, Op. 6 No. 1 [A. Corelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/2/4/0/f/cb240f71178e71abd0f44234fd39cf9d.jpg",
+    "audiofile": "",
+    "duration": 732
+  },
+  {
+    "id": 3115795,
+    "titleExecutorFull": "Akademie für Alte Musik Berlin, Georg Kallweit",
+    "titleTrack": "Concerto grosso in F Major, Op. 6 No. 6 [A. Corelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/2/4/0/f/cb240f71178e71abd0f44234fd39cf9d.jpg",
+    "audiofile": "",
+    "duration": 717
+  },
+  {
+    "id": 3115794,
+    "titleExecutorFull": "Akademie für Alte Musik Berlin, Georg Kallweit",
+    "titleTrack": "Concerto grosso in F Major, Op. 6 No. 2 [A. Corelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/2/4/0/f/cb240f71178e71abd0f44234fd39cf9d.jpg",
+    "audiofile": "",
+    "duration": 636
+  },
+  {
+    "id": 1042252,
+    "titleExecutorFull": "Severino Gazzelloni, I Musici",
+    "titleTrack": "Concerto for Flute and Strings in G, Op.10, No.6, RV437 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/a/b/b/8/d5abb84709c4ac377519ae869744bf47.png",
+    "audiofile": "",
+    "duration": 528
+  },
+  {
+    "id": 3115797,
+    "titleExecutorFull": "Akademie für Alte Musik Berlin, Mayumi Hirasaki",
+    "titleTrack": "Concerto grosso in C Minor, Op. 6 No. 3 [A. Corelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/2/4/0/f/cb240f71178e71abd0f44234fd39cf9d.jpg",
+    "audiofile": "",
+    "duration": 630
+  },
+  {
+    "id": 3115796,
+    "titleExecutorFull": "Akademie für Alte Musik Berlin, Mayumi Hirasaki",
+    "titleTrack": "Concerto grosso in B-Flat Major, Op. 6 No. 5 [A. Corelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/2/4/0/f/cb240f71178e71abd0f44234fd39cf9d.jpg",
+    "audiofile": "",
+    "duration": 609
+  },
+  {
+    "id": 3115793,
+    "titleExecutorFull": "Akademie für Alte Musik Berlin, Georg Kallweit",
+    "titleTrack": "Concerto grosso in D Major, Op. 6 No. 4 [A. Corelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/2/4/0/f/cb240f71178e71abd0f44234fd39cf9d.jpg",
+    "audiofile": "",
+    "duration": 549
+  },
+  {
+    "id": 3123380,
+    "titleExecutorFull": "Rachel Brown, Brandenburg Consort, Roy Goodman",
+    "titleTrack": "Concerto for flute & orchestra, No 216 in C minor [J.J. Quantz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/3/7/4/8/8d3748d5093df13535ad10c26d240aee.jpg",
+    "audiofile": "",
+    "duration": 995
+  },
+  {
+    "id": 3123383,
+    "titleExecutorFull": "Rachel Brown, Brandenburg Consort, Roy Goodman",
+    "titleTrack": "Concerto for flute & orchestra, No 5 in B minor [J.J. Quantz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/3/7/4/8/8d3748d5093df13535ad10c26d240aee.jpg",
+    "audiofile": "",
+    "duration": 859
+  },
+  {
+    "id": 3123382,
+    "titleExecutorFull": "Rachel Brown, Brandenburg Consort, Roy Goodman",
+    "titleTrack": "Concerto for flute & orchestra, No 290 in G minor [J.J. Quantz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/3/7/4/8/8d3748d5093df13535ad10c26d240aee.jpg",
+    "audiofile": "",
+    "duration": 939
+  },
+  {
+    "id": 3123381,
+    "titleExecutorFull": "Rachel Brown, Brandenburg Consort, Roy Goodman",
+    "titleTrack": "Concerto for flute & orchestra, No 29 in G major [J.J. Quantz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/3/7/4/8/8d3748d5093df13535ad10c26d240aee.jpg",
+    "audiofile": "",
+    "duration": 723
+  },
+  {
+    "id": 3123384,
+    "titleExecutorFull": "Sally Jackson, Rachel Brown, Brandenburg Consort, Roy Goodman",
+    "titleTrack": "Concerto for flute & orchestra, No 256 in A major [J.J. Quantz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/3/7/4/8/8d3748d5093df13535ad10c26d240aee.jpg",
+    "audiofile": "",
+    "duration": 1049
+  },
+  {
+    "id": 3129960,
+    "titleExecutorFull": "Saskia Giorgini, Per Ivarsson, Trondheim Soloists",
+    "titleTrack": "Concerto for Piano, Trumpet and String Orchestra Op. 35 [D. Shostakovich]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/8/e/c/e348ece3a912a4f6669c82525dffd4c6.jpg",
+    "audiofile": "",
+    "duration": 1344
+  },
+  {
+    "id": 3129961,
+    "titleExecutorFull": "Saskia Giorgini, Trondheim Soloists",
+    "titleTrack": "Piano Concerto No. 12 in A Major, K. 414 [W.A. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/8/e/c/e348ece3a912a4f6669c82525dffd4c6.jpg",
+    "audiofile": "",
+    "duration": 1529
+  },
+  {
+    "id": 3129956,
+    "titleExecutorFull": "Midori, Festival Strings Lucerne, Daniel Dodds",
+    "titleTrack": "Violin Concerto in D minor, WoO 23 [R. Schumann]",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/b/6/e/4/c2b6e46ea2657b88eb043ee30d178dd1.jpg",
+    "audiofile": "",
+    "duration": 1924
+  },
+  {
+    "id": 3136164,
+    "titleExecutorFull": "Tommaso Rossi, Compagnia de Violini, Alessandro Ciccolini",
+    "titleTrack": "Flute Concerto in E Minor, RV 432 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/5/5/6/a/e2556abf8b53a0b4efd9916c6d7abce0.jpg",
+    "audiofile": "",
+    "duration": 729
+  },
+  {
+    "id": 3136161,
+    "titleExecutorFull": "Giovanni Battista Graziadio, Compagnia de Violini, Alessandro Ciccolini",
+    "titleTrack": "Bassoon Concerto in C Major, RV 468 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/5/5/6/a/e2556abf8b53a0b4efd9916c6d7abce0.jpg",
+    "audiofile": "",
+    "duration": 522
+  },
+  {
+    "id": 3136162,
+    "titleExecutorFull": "Giovanni Battista Graziadio, Compagnia de Violini, Alessandro Ciccolini",
+    "titleTrack": "Bassoon Concerto in D Minor, RV 482 [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/5/5/6/a/e2556abf8b53a0b4efd9916c6d7abce0.jpg",
+    "audiofile": "",
+    "duration": 640
+  },
+  {
+    "id": 3157179,
+    "titleExecutorFull": "Kurpfälzisches Kammerorchester, Paul Meyer",
+    "titleTrack": "Concerto for Clarinet and Orchestra No. 11 in E flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/8/6/9/8/b68698c442eb3a15540fa7737d28d5a4.jpg",
+    "audiofile": "",
+    "duration": 864
+  },
+  {
+    "id": 3157180,
+    "titleExecutorFull": "Kurpfälzisches Kammerorchester, Paul Meyer",
+    "titleTrack": "Concerto for Clarinet and Orchestra No. 9 in B flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/8/6/9/8/b68698c442eb3a15540fa7737d28d5a4.jpg",
+    "audiofile": "",
+    "duration": 835
+  },
+  {
+    "id": 3157177,
+    "titleExecutorFull": "Kurpfälzisches Kammerorchester, Paul Meyer",
+    "titleTrack": "Concerto for Clarinet and Orchestra No. 7 in B flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/8/6/9/8/b68698c442eb3a15540fa7737d28d5a4.jpg",
+    "audiofile": "",
+    "duration": 718
+  },
+  {
+    "id": 3157178,
+    "titleExecutorFull": "Kurpfälzisches Kammerorchester, Paul Meyer",
+    "titleTrack": "Concerto for Clarinet and Orchestra No. 10 in B flat major [C. Stamitz]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/8/6/9/8/b68698c442eb3a15540fa7737d28d5a4.jpg",
+    "audiofile": "",
+    "duration": 942
+  },
+  {
+    "id": 3158524,
+    "titleExecutorFull": "Nikolai Demidenko, The Philharmonia Orchestra, Heinrich Schiff",
+    "titleTrack": "Piano Concerto No. 1 in E minor, Op. 11",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/6/5/4/2/8d65424c551b892bb12bb59b9049d343.jpg",
+    "audiofile": "",
+    "duration": 2457
+  },
+  {
+    "id": 3158525,
+    "titleExecutorFull": "Nikolai Demidenko, The Philharmonia Orchestra, Heinrich Schiff",
+    "titleTrack": "Piano Concerto No. 2 in F minor, Op. 21",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/6/5/4/2/8d65424c551b892bb12bb59b9049d343.jpg",
+    "audiofile": "",
+    "duration": 1907
+  },
+  {
+    "id": 3162104,
+    "titleExecutorFull": "Maurice André, Berlin Philharmonic Orchestra, Herbert von Karajan",
+    "titleTrack": "Trumpet Concerto in D Major, TWV 51:D7 [G.P. Telemann]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/2/c/5/a/1b2c5a4e084a945ce7f0a90bd2173740.jpg",
+    "audiofile": "",
+    "duration": 552
+  },
+  {
+    "id": 3162672,
+    "titleExecutorFull": "Kammerorchester Basel",
+    "titleTrack": "Concerto in F Major, Op. 8 No. 11 [G. Torelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/4/4/e/9/5e44e957a06f0f581da0bed9a5050948.jpg",
+    "audiofile": "",
+    "duration": 592
+  },
+  {
+    "id": 3162105,
+    "titleExecutorFull": "Maurice André, Berlin Philharmonic Orchestra, Herbert von Karajan",
+    "titleTrack": "Trumpet Concerto in D Major [L. Mozart]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/2/c/5/a/1b2c5a4e084a945ce7f0a90bd2173740.jpg",
+    "audiofile": "",
+    "duration": 687
+  },
+  {
+    "id": 3162107,
+    "titleExecutorFull": "Maurice André, Berlin Philharmonic Orchestra, Herbert von Karajan",
+    "titleTrack": "Trumpet Concerto in A-Flat Major (Orch. Thilde After Violon Sonata, RV 20) [A. Vivaldi]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/2/c/5/a/1b2c5a4e084a945ce7f0a90bd2173740.jpg",
+    "audiofile": "",
+    "duration": 360
+  },
+  {
+    "id": 3162106,
+    "titleExecutorFull": "Maurice André, Berlin Philharmonic Orchestra, Herbert von Karajan",
+    "titleTrack": "Trumpet Concerto in E-Flat Major, WoO 1 [J.N. Hummel]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/2/c/5/a/1b2c5a4e084a945ce7f0a90bd2173740.jpg",
+    "audiofile": "",
+    "duration": 1223
+  },
+  {
+    "id": 3162108,
+    "titleExecutorFull": "Maurice André, Berlin Philharmonic Orchestra, Herbert von Karajan",
+    "titleTrack": "Water Music Suite (Orch. Harty After HWV 348) [G.F. Handel]",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/2/c/5/a/1b2c5a4e084a945ce7f0a90bd2173740.jpg",
+    "audiofile": "",
+    "duration": 1030
+  },
+  {
+    "id": 3162671,
+    "titleExecutorFull": "Kammerorchester Basel",
+    "titleTrack": "Concerto in A minor, Op. 8 No. 2 [G. Torelli]",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/4/4/e/9/5e44e957a06f0f581da0bed9a5050948.jpg",
+    "audiofile": "",
+    "duration": 414
+  },
+  {
+    "id": 3209638,
+    "titleExecutorFull": "Stefan Lindgren, Helsingborgs Synfoniker, David Niemann",
+    "titleTrack": "Concerto pour piano Op. 84 [L. Netzel]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/a/a/8/3/f2aa83adb9de6c728001cbd43f9eaeb5.jpg",
+    "audiofile": "",
+    "duration": 1503
+  }
+]

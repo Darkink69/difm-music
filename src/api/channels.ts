@@ -1,3 +1,4 @@
+// channels.ts
 import type { Channel } from "../types/channel";
 
 export async function fetchChannels(site: string): Promise<Channel[]> {

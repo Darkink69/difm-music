@@ -6,14 +6,15 @@ interface MenuOverlayProps {
 const OTHER_PROJECTS = [
   {
     img: "/quiz.jpg",
-    title: "Сложный музыкальный квиз",
+    title:
+      "Сложный музыкальный квиз. Угадай композицию по случайному фрагменту, обложке, исполнителю",
     url: "https://hard-quiz.vercel.app/",
   },
-  {
-    img: "/difm.jpg",
-    title: "Интернет-радио DI.FM",
-    url: "https://my-difm.netlify.app/",
-  },
+  // {
+  //   img: "/difm.jpg",
+  //   title: "Интернет-радио DI.FM",
+  //   url: "https://my-difm.netlify.app/",
+  // },
 ];
 
 const DONATE_URL = "https://pay.cloudtips.ru/p/2fa6b923";
@@ -57,10 +58,10 @@ export default function MenuOverlay({ open, onClose }: MenuOverlayProps) {
         </button>
 
         {/* Основные кнопки */}
-        <div className="flex flex-col items-center gap-4 mt-10">
+        {/* <div className="flex flex-col items-center gap-4 mt-10">
           <button
             onClick={() => {
-              /* TODO: настройки */
+
             }}
             className="px-8 py-3 rounded-full bg-neutral-900 hover:bg-neutral-800 border border-neutral-800 text-white text-base font-medium transition-colors min-w-55"
           >
@@ -68,13 +69,13 @@ export default function MenuOverlay({ open, onClose }: MenuOverlayProps) {
           </button>
           <button
             onClick={() => {
-              /* TODO: подробнее */
+
             }}
             className="px-8 py-3 rounded-full bg-neutral-900 hover:bg-neutral-800 border border-neutral-800 text-white text-base font-medium transition-colors min-w-55"
           >
             Подробнее
           </button>
-        </div>
+        </div> */}
 
         {/* Другие проекты */}
         <div className="w-full max-w-3xl mt-14">

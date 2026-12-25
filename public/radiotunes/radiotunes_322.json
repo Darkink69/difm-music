@@ -1,0 +1,3727 @@
+[
+  {
+    "id": 889337,
+    "titleExecutorFull": "Trey Lorenz",
+    "titleTrack": "Someone to Hold",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/b/d/e/4/64bde451ea7d40303e5be21971edbbf1.jpg",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 732743,
+    "titleExecutorFull": "Roberta Flack",
+    "titleTrack": "Killing Me Softly",
+    "coverOriginal": "/201408/f22ce042d5587a4ab03f87864f9137d1.jpg",
+    "audiofile": "/201408/b7261dcb4edaa8a92eea243a8fcc2391.mp3",
+    "duration": 171
+  },
+  {
+    "id": 888852,
+    "titleExecutorFull": "Force M.D.'s",
+    "titleTrack": "Tender Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/9/d/6/3/8d9d6345200dcca9bc6627bf5ed6a08d.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 520604,
+    "titleExecutorFull": "The Commodores",
+    "titleTrack": "Just To Be Close To You",
+    "coverOriginal": "/201508/c010a3eaf7c9477aa6384764f83a48f0.png",
+    "audiofile": "/201508/c48e19ebb597e7190a4e6943ce719518.mp3",
+    "duration": 375,
+    "albumTitle": "Hot On The Tracks",
+    "year": "1976"
+  },
+  {
+    "id": 885440,
+    "titleExecutorFull": "Anita Baker",
+    "titleTrack": "Angel",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/6/2/4/4/2962443197bc5ccd212d0bb011412b60.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 838828,
+    "titleExecutorFull": "Lionel Richie",
+    "titleTrack": "You Are",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/9/7/f/d/6597fd2dfb5810e8230577d6394f8647.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 359118,
+    "titleExecutorFull": "SWV",
+    "titleTrack": "Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/8/7/d/9/5d87d9aab7a8fd9cadda896ccf3a9d32.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 960923,
+    "titleExecutorFull": "Phil Perry",
+    "titleTrack": "Call Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/4/0/0/6/0b4006a4c226a8130daed317548856ea.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 1019306,
+    "titleExecutorFull": "Diana Ross",
+    "titleTrack": "Missing You",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/3/e/b/1/0/33eb106fe17f41ba9eb50930086a1cd1.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 732712,
+    "titleExecutorFull": "Ray, Goodman & Brown",
+    "titleTrack": "Special Lady",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/e/d/5/0/e/aed50e9fbbe422dbaadecf0982859a99.png",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 358689,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Stay",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/a/7/2/e/e4a72e062c4ceec2194d8479317602d8.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 888839,
+    "titleExecutorFull": "Donell Jones",
+    "titleTrack": "I Wanna Luv U",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/2/7/6/2/902762b89fc4e140dc02e47df9abf609.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 774494,
+    "titleExecutorFull": "Avant",
+    "titleTrack": "Makin' Good Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/0/0/5/9/96005931f6bf0582eefc3692fbfb8195.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 888905,
+    "titleExecutorFull": "Lillo Thomas",
+    "titleTrack": "Wanna Make Love (All Night Long)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/4/1/4/0/f04140dd30613ccfcb84b6dd6fe8c75c.png",
+    "audiofile": "",
+    "duration": 290
+  },
+  {
+    "id": 378846,
+    "titleExecutorFull": "Klymaxx",
+    "titleTrack": "I Miss You",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/8/6/1/9/aa86193b981ead04d60e24ec4d777d1b.jpg",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 785799,
+    "titleExecutorFull": "Aaliyah",
+    "titleTrack": "I Care 4 U",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/6/7/5/1/d0675194b4357c13d68f7acff531b93d.png",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 889092,
+    "titleExecutorFull": "Shirley Murdock",
+    "titleTrack": "As We Lay",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/5/e/8/8/425e88959d89fcf40446069990211285.jpg",
+    "audiofile": "",
+    "duration": 354
+  },
+  {
+    "id": 888838,
+    "titleExecutorFull": "Destiny's Child",
+    "titleTrack": "No, No, No, Part 1",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/2/0/e/1/9820e192401c95a078a26ba34e8dd698.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 378795,
+    "titleExecutorFull": "The Commodores",
+    "titleTrack": "Sweet Love",
+    "coverOriginal": "/201508/d70a524609550163e7818421def65c81.jpg",
+    "audiofile": "/201508/98878ac5267476a48c39837f5abbaa21.mp3",
+    "duration": 392,
+    "albumTitle": "Movin' On",
+    "year": "1975"
+  },
+  {
+    "id": 889346,
+    "titleExecutorFull": "Wiz Khalifa",
+    "titleTrack": "Very Special",
+    "coverOriginal": "/201807/31/57896d06aab5af45ad082efcab0a8b02.jpeg",
+    "audiofile": "/201807/31/e300ec625ec8408369751b740ff3c556.mp3",
+    "duration": 166,
+    "albumTitle": "Rolling Papers 2",
+    "year": "2018"
+  },
+  {
+    "id": 244001,
+    "titleExecutorFull": "Maxi Priest",
+    "titleTrack": "Close To You",
+    "coverOriginal": "/201809/39/c2c64589d7f2b18b914e51af082ad4db.jpeg",
+    "audiofile": "/201809/39/50f50f03280d1843663f5e4c15b0d5cf.mp3",
+    "duration": 224,
+    "albumTitle": "Close To You",
+    "year": "1990"
+  },
+  {
+    "id": 889214,
+    "titleExecutorFull": "Maze Feat. Frankie Beverly",
+    "titleTrack": "Reason",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/d/1/9/f/13d19f15bf20765f5f944b71d822df85.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 898204,
+    "titleExecutorFull": "Enchantment",
+    "titleTrack": "It's You That I Need",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/0/3/d/4/ac03d480f323bf5f45d5a01d0b3cb336.png",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 888946,
+    "titleExecutorFull": "O'Bryan",
+    "titleTrack": "Lady I Love You",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/4/8/0/0/bb4800b0bc000233836ac3cfb7772514.png",
+    "audiofile": "",
+    "duration": 330
+  },
+  {
+    "id": 888899,
+    "titleExecutorFull": "Lakeside",
+    "titleTrack": "Real Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/3/9/9/9/9a399944edec5e68af8821948607c578.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 782106,
+    "titleExecutorFull": "Jagged Edge",
+    "titleTrack": "He Can't Love U",
+    "coverOriginal": "/202202/07/53dc26d33b0715e72f663eea311f9dc7.jpeg",
+    "audiofile": "/202202/07/3a7fc84e8c56a797307e82a6887d2f91.mp3",
+    "duration": 237,
+    "albumTitle": "J.E. Heartbreak",
+    "year": "1999"
+  },
+  {
+    "id": 776487,
+    "titleExecutorFull": "Maxwell",
+    "titleTrack": "Lifetime",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/7/5/2/1/d87521abe60734c84b7672c1e89948f0.png",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 715842,
+    "titleExecutorFull": "Teddy Pendergrass",
+    "titleTrack": "Love T.K.O.",
+    "coverOriginal": "/202209/36/691bdeacc0c17b5d7a4843480a7c87c9.jpeg",
+    "audiofile": "/202209/36/9c9627982a5148b37abea4b12d657531.mp3",
+    "duration": 274,
+    "albumTitle": "Classic Funk & Soul Tracks",
+    "year": "2014"
+  },
+  {
+    "id": 889335,
+    "titleExecutorFull": "Tracie Spencer",
+    "titleTrack": "Love Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/0/d/1/f/cc0d1ff5bd6e3b72f71a5185c06f39a2.jpg",
+    "audiofile": "",
+    "duration": 305
+  },
+  {
+    "id": 357882,
+    "titleExecutorFull": "Deborah Cox",
+    "titleTrack": "Sentimental",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/4/9/7/6/02497629a0bb896bec8a5b908419a7cc.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 516123,
+    "titleExecutorFull": "En Vogue",
+    "titleTrack": "Don't Let Go (Love)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/a/8/0/0/6ba80048b463c5125cd6a6a47e3a1792.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 730451,
+    "titleExecutorFull": "Joe",
+    "titleTrack": "All The Things",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/1/e/3/7/5/91e375e4353276fe04d031b131331a8f.png",
+    "audiofile": "",
+    "duration": 397
+  },
+  {
+    "id": 889003,
+    "titleExecutorFull": "Roberta Flack & Donny Hathaway",
+    "titleTrack": "The Closer I Get To You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/f/c/e/8/40fce83a8c18cf91f5097bb2e2e02241.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 730607,
+    "titleExecutorFull": "SWV",
+    "titleTrack": "Use Your Heart",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/8/9/6/8/e38968bae0b5166d55834a68d5a49c74.png",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 888954,
+    "titleExecutorFull": "James Ingram",
+    "titleTrack": "Baby, Come to Me",
+    "coverOriginal": "/201509/14e915142996a91b258579dc2d8b4bbd.jpg",
+    "audiofile": "/201509/2dde8ba9a9d48935334f4a14b866d3e8.mp3",
+    "duration": 209,
+    "albumTitle": "The Power of Great Music",
+    "year": "1991"
+  },
+  {
+    "id": 358198,
+    "titleExecutorFull": "Total",
+    "titleTrack": "Kissin' You (Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/c/1/7/d/8ac17d4aff81cb9f801953a11ed1ba25.png",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 889345,
+    "titleExecutorFull": "Vanessa Williams",
+    "titleTrack": "Save The Best For Last",
+    "coverOriginal": "/201812/52/c2f0c1c1e00cc5830ccdb12c678f153f.jpeg",
+    "audiofile": "/201812/52/623b8f15b9e9288c2c35b8bceb198215.mp3",
+    "duration": 217,
+    "albumTitle": "Save The Best For Last",
+    "year": "1991"
+  },
+  {
+    "id": 730107,
+    "titleExecutorFull": "702",
+    "titleTrack": "Get It Together",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/c/5/b/f/59c5bf7198e6ed6ad9ae672f87ccb3ae.png",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 378981,
+    "titleExecutorFull": "Rose Royce",
+    "titleTrack": "I'm Going Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/7/a/4/6/cf7a4621462648562f1d084c55878e1c.png",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 732898,
+    "titleExecutorFull": "The Deele",
+    "titleTrack": "Two Occasions",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/a/2/c/9/5ea2c9075c23c546ee0f7b2d5021d162.png",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 733077,
+    "titleExecutorFull": "Zapp",
+    "titleTrack": "I Want To Be Your Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/c/3/7/c/acc37c9b59d0e9858425a26bc17bd12a.png",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 732821,
+    "titleExecutorFull": "Shalamar",
+    "titleTrack": "This Is For The Lover In You",
+    "coverOriginal": "/201607/9d91360f1b28e7e8df805c484608561f.jpg",
+    "audiofile": "/201607/4e9f5f88354fd2e75762d9906aaed996.mp3",
+    "duration": 296,
+    "albumTitle": "Three For Love",
+    "year": "1980"
+  },
+  {
+    "id": 378884,
+    "titleExecutorFull": "Rose Royce",
+    "titleTrack": "Ooh Boy",
+    "coverOriginal": "/201805/21/12dd5cec60c87a602f28b0e8aacc5345.jpeg",
+    "audiofile": "/201805/21/ab6933f6744e3b851df6edef442f0168.mp3",
+    "duration": 246,
+    "albumTitle": "In Full Bloom",
+    "year": "1977"
+  },
+  {
+    "id": 889296,
+    "titleExecutorFull": "The Stylistics",
+    "titleTrack": "Pay Back Is A Dog",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/8/1/0/d/a2810d5bba5cde88fcc280dfc734a374.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 893298,
+    "titleExecutorFull": "Marvin, Teddy & Luther",
+    "titleTrack": "Turn Out The Lights",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/d/b/8/7/81db87f8be3f3b43828b8cb5d23089f4.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 889251,
+    "titleExecutorFull": "The Deele",
+    "titleTrack": "Shoot 'em Up Movies",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/0/c/f/4/cf0cf45178f129f0b464a0c728b44ea6.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 891767,
+    "titleExecutorFull": "Donell Jones",
+    "titleTrack": "Shorty (Got Her Eyes On Me)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/f/8/9/6/acf896f6429a7e34f6f634645210c329.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 888884,
+    "titleExecutorFull": "Joe",
+    "titleTrack": "How Soon",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/1/2/a/5/1412a58a77a814580229a293a619b5ba.jpg",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 889141,
+    "titleExecutorFull": "Stevie Wonder",
+    "titleTrack": "You and I",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/a/4/6/7/ffa4672c4064c1ddc3e08ecb8de53c07.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 888893,
+    "titleExecutorFull": "Kelly Price",
+    "titleTrack": "Its Gonna Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/5/e/c/5/405ec53154638f9fe463859d153ffb99.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 357812,
+    "titleExecutorFull": "D'Angelo",
+    "titleTrack": "Lady",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/1/4/e/e/1814eeca678857173daae17e8ee860fe.png",
+    "audiofile": "",
+    "duration": 366
+  },
+  {
+    "id": 889211,
+    "titleExecutorFull": "Teddy Pendergrass",
+    "titleTrack": "I Can't Live Without Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/d/d/1/8/24dd18fd178cf7fd76f5e2b8d58f14d4.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 730458,
+    "titleExecutorFull": "Jon B",
+    "titleTrack": "Someone To Love feat. Babyface",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/7/c/2/a/687c2a7d7414ce56a76eb4bf3720c955.png",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 778265,
+    "titleExecutorFull": "Robin Thicke",
+    "titleTrack": "Lost Without U",
+    "coverOriginal": "/201310/80faa98483934773cf254fdcc9e1f1da.jpg",
+    "audiofile": "/201709/37/e2268a9e227c054f8c20f59482e7797f.mp3",
+    "duration": 248,
+    "albumTitle": "The Evolution Of Robin Thicke",
+    "year": "2007"
+  },
+  {
+    "id": 730102,
+    "titleExecutorFull": "3T",
+    "titleTrack": "Anything",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/0/b/6/e/800b6ea5c6636ed0e4647397a818f231.png",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 889287,
+    "titleExecutorFull": "The O'Jays",
+    "titleTrack": "Cry Together",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/3/1/7/f/0d317f8ae3cb0d8fa9014ee69160edab.jpg",
+    "audiofile": "",
+    "duration": 334
+  },
+  {
+    "id": 730265,
+    "titleExecutorFull": "Dru Hill",
+    "titleTrack": "Never Make A Promise",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/b/6/5/b/74b65bd9ec37176a7070dc9ff4924660.png",
+    "audiofile": "",
+    "duration": 345
+  },
+  {
+    "id": 960925,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "Don't Say Goodnight (It's Time For Love) (Parts 1 & 2)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/7/d/9/b/7e7d9b8026d86c4879aaf601a51123af.jpg",
+    "audiofile": "",
+    "duration": 348
+  },
+  {
+    "id": 730706,
+    "titleExecutorFull": "Divine",
+    "titleTrack": "Lately",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/5/4/b/c/e/f54bce6374ccc771f1fee4d71126eff9.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 358730,
+    "titleExecutorFull": "D'Angelo",
+    "titleTrack": "Brown Sugar",
+    "coverOriginal": "/201709/38/11e806db27f8e1e86cc7846cb4fde812.jpg",
+    "audiofile": "/201709/38/ab639a32c869b2feb53805a882261b45.mp3",
+    "duration": 226,
+    "albumTitle": "The Best of Smooth Jazz...Ever CD2",
+    "year": "2003"
+  },
+  {
+    "id": 772717,
+    "titleExecutorFull": "Alexander O'Neal",
+    "titleTrack": "Sunshine",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/b/3/3/7/11b337467328a17bbc940fc511ae231d.jpg",
+    "audiofile": "",
+    "duration": 361
+  },
+  {
+    "id": 888923,
+    "titleExecutorFull": "Maxwell",
+    "titleTrack": "Luxury: Cococure",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/4/0/e/5/8b40e5a3e50e09fd2c968261ae222884.jpg",
+    "audiofile": "",
+    "duration": 368
+  },
+  {
+    "id": 730453,
+    "titleExecutorFull": "Johnny Gill",
+    "titleTrack": "My, My, My",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/0/0/4/3/850043baf83ac1dfdade20e001a197ca.png",
+    "audiofile": "",
+    "duration": 333
+  },
+  {
+    "id": 357556,
+    "titleExecutorFull": "CHANGING FACES",
+    "titleTrack": "G.H.E.T.T.O.U.T.",
+    "coverOriginal": "/202004/16/922b388ff33101321d313344e471ffa1.jpeg",
+    "audiofile": "/202004/16/912e8f25c7decd4fb02e6398f3134955.mp3",
+    "duration": 230,
+    "albumTitle": "Collide",
+    "year": "2020"
+  },
+  {
+    "id": 773861,
+    "titleExecutorFull": "D' Angelo",
+    "titleTrack": "Untitled (How Does It Feel)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/1/5/6/4/651564079682d2a4a97065edb27653d0.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 775180,
+    "titleExecutorFull": "Ciara",
+    "titleTrack": "Promise",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/4/f/6/8/bb4f68b571ad54328eeea25ac0dc3f12.png",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 686767,
+    "titleExecutorFull": "Bobby Caldwell",
+    "titleTrack": "What You Won't Do For Love",
+    "coverOriginal": "/201805/21/449f07ba7b9e6a63deb529e2c27a15b4.jpeg",
+    "audiofile": "/201805/21/39e84dea47d75f53d99782bd013ea140.mp3",
+    "duration": 236,
+    "albumTitle": "Bobby Caldwell",
+    "year": "1978"
+  },
+  {
+    "id": 247487,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Come & Talk to Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/a/7/2/e/e4a72e062c4ceec2194d8479317602d8.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 888892,
+    "titleExecutorFull": "Kelly Price",
+    "titleTrack": "As We Lay",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/5/e/c/5/405ec53154638f9fe463859d153ffb99.jpg",
+    "audiofile": "",
+    "duration": 383
+  },
+  {
+    "id": 889000,
+    "titleExecutorFull": "Rene & Angela",
+    "titleTrack": "Your Smile (12\" version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/0/6/d/e/7606de3ebc79791ec44cae3f93e814dc.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 960891,
+    "titleExecutorFull": "Atlantic Starr",
+    "titleTrack": "When Love Calls",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/d/2/2/c/3bd22c3d3873648d49c4d6647f1f4d43.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 357615,
+    "titleExecutorFull": "Tevin Campbell",
+    "titleTrack": "I'm Ready",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/8/9/3/e/5d893e96cc48604f64c45a30ccd2ce38.png",
+    "audiofile": "",
+    "duration": 293
+  },
+  {
+    "id": 932911,
+    "titleExecutorFull": "Brandy",
+    "titleTrack": "Angel In Disguise",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/e/0/2/7/1be02740bd54a8a1371e2b89e477943b.jpg",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 897152,
+    "titleExecutorFull": "GQ",
+    "titleTrack": "Sitting In The Park",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/f/b/e/f/e/1fbefe475d89aba24ecf0bb394abe318.jpg",
+    "audiofile": "",
+    "duration": 204
+  },
+  {
+    "id": 888979,
+    "titleExecutorFull": "Ralph Tresvant",
+    "titleTrack": "Do What I Gotta Do",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/0/e/0/6/450e06ebda7d7bbb6e4ef4715c2eef45.jpg",
+    "audiofile": "",
+    "duration": 370
+  },
+  {
+    "id": 893272,
+    "titleExecutorFull": "Barry White",
+    "titleTrack": "Practice What You Preach",
+    "coverOriginal": "/201805/21/1522053407fc920cf4498729cf0603d2.jpeg",
+    "audiofile": "/201805/21/235a26e6f927fb8d5eaf827a8bcba365.mp3",
+    "duration": 351,
+    "albumTitle": "Practice What You Preach",
+    "year": "1994"
+  },
+  {
+    "id": 245245,
+    "titleExecutorFull": "Surface",
+    "titleTrack": "The First Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/d/f/0/6/29df066d0a60ebb0972e3380330208cb.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 893236,
+    "titleExecutorFull": "Silk",
+    "titleTrack": "Lose Control",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/3/9/d/e/5039de1b159c1fef419ece14cfb28387.jpg",
+    "audiofile": "",
+    "duration": 320
+  },
+  {
+    "id": 888917,
+    "titleExecutorFull": "Marvin Gaye",
+    "titleTrack": "Distant Lover",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/b/d/a/7/a2bda7485da65b11b14397909618f7c1.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 733063,
+    "titleExecutorFull": "Zapp",
+    "titleTrack": "Computer Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/c/3/7/c/acc37c9b59d0e9858425a26bc17bd12a.png",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 889260,
+    "titleExecutorFull": "The Delfonics",
+    "titleTrack": "La La Means I Love You",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/8/7/0/8/24870833ff63c549e93ffa14ac51c7c6.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 888846,
+    "titleExecutorFull": "Enchantment",
+    "titleTrack": "Sunshine",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/e/9/5/5/13e955d27f321103b4a60733f156cfb0.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 364154,
+    "titleExecutorFull": "Immature",
+    "titleTrack": "Never Lie",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/4/8/d/a/4b48da39acff8d2eb8a4b88b9794fe9d.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 732962,
+    "titleExecutorFull": "The Detroit Spinners",
+    "titleTrack": "I'll Be Around",
+    "coverOriginal": "/201805/21/fee4ee6dfbe1450aee0802d192cba7e7.jpeg",
+    "audiofile": "/201805/21/2e03ef8eb96dcbe1329771b7b6e8ea20.mp3",
+    "duration": 186,
+    "albumTitle": "The Detroit Spinners",
+    "year": "1973"
+  },
+  {
+    "id": 889137,
+    "titleExecutorFull": "Stevie Wonder",
+    "titleTrack": "Overjoyed",
+    "coverOriginal": "/201805/21/864450f3c07eee92ae34769400313598.jpeg",
+    "audiofile": "/201805/21/5388b14ea92b02a2f0c9e4154ff96b51.mp3",
+    "duration": 223,
+    "albumTitle": "Overjoyed",
+    "year": "1984"
+  },
+  {
+    "id": 732582,
+    "titleExecutorFull": "Kool & The Gang",
+    "titleTrack": "Cherish",
+    "coverOriginal": "/201805/21/5db6f50e0588844e72615b9a5ede97ac.jpeg",
+    "audiofile": "/201811/46/638cf2eb76a84446c92fc07a36c81649.mp3",
+    "duration": 188,
+    "albumTitle": "The Very Best Of Kool & The Gang",
+    "year": "1999"
+  },
+  {
+    "id": 730709,
+    "titleExecutorFull": "Lo-Key?",
+    "titleTrack": "I Got A Thang 4 Ya!",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/1/6/1/7/3/716173707be0961a39e580df5258ffe5.jpg",
+    "audiofile": "",
+    "duration": 345
+  },
+  {
+    "id": 888890,
+    "titleExecutorFull": "Keith Sweat",
+    "titleTrack": "Only Wanna Please You",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/3/0/a/5/b/330a5b60e73591006593bdd566fe87a6.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 730534,
+    "titleExecutorFull": "P.M. DAWN",
+    "titleTrack": "I'd Die Without You",
+    "coverOriginal": "/201503/4c9a604f6a64ab65d2c99b9d3b1983ab.jpg",
+    "audiofile": "/201408/7ac70249f3df16e5b34aa09411891c15.mp3",
+    "duration": 220
+  },
+  {
+    "id": 732790,
+    "titleExecutorFull": "Sade",
+    "titleTrack": "Smooth Operator",
+    "coverOriginal": "/201607/952d253a7c907d654015dd5a8312471c.png",
+    "audiofile": "/201607/8e3bc691e66116296ba44afafe90c7ba.mp3",
+    "duration": 252,
+    "albumTitle": "The Best",
+    "year": "2002"
+  },
+  {
+    "id": 772508,
+    "titleExecutorFull": "Debra Laws",
+    "titleTrack": "Very Special",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/a/9/b/2/07a9b22140a1b6d48b7ac657d31d3c7d.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 767512,
+    "titleExecutorFull": "Smokey Robinson",
+    "titleTrack": "Cruisin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/6/7/d/a/d967da10d3408dbbecca08fa7d5e6bde.jpg",
+    "audiofile": "",
+    "duration": 357
+  },
+  {
+    "id": 781891,
+    "titleExecutorFull": "Donell Jones",
+    "titleTrack": "Where I Wanna Be",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/2/7/6/2/902762b89fc4e140dc02e47df9abf609.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 724895,
+    "titleExecutorFull": "Lisa Fischer",
+    "titleTrack": "How Can I Ease The Pain",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/9/f/7/1/2a9f71ce79f290c50842d941de4e1b79.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 888921,
+    "titleExecutorFull": "Mary J. Blige",
+    "titleTrack": "Share My World",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/d/2/6/4/a6d26489eb4bda4cc7c0f38005e59e71.jpg",
+    "audiofile": "",
+    "duration": 311
+  },
+  {
+    "id": 893240,
+    "titleExecutorFull": "Kut Klose",
+    "titleTrack": "I Like",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/d/5/9/7/20d597ecd5fd60e126619eec5ff016cd.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 724979,
+    "titleExecutorFull": "Monica",
+    "titleTrack": "For You I Will",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/6/0/5/4/e/c6054e650a2a823e549304ec9b12fa01.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 378943,
+    "titleExecutorFull": "Keith Sweat",
+    "titleTrack": "Make It Last Forever",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/d/5/1/7/dbd5171a75a7e0a9f89d4431f29b7f2e.png",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 730531,
+    "titleExecutorFull": "NEW EDITION",
+    "titleTrack": "I'm Still In Love With You",
+    "coverOriginal": "/201805/19/97ad0a7f58dce140346a8bb27275931c.jpeg",
+    "audiofile": "/201805/19/120bed6b5233907328712b41ceb7af98.mp3",
+    "duration": 220,
+    "albumTitle": "Home Again",
+    "year": "1996"
+  },
+  {
+    "id": 889297,
+    "titleExecutorFull": "The Stylistics",
+    "titleTrack": "You Are Everything",
+    "coverOriginal": "/202007/28/08298ad90dbc57cb48801e5fad14f986.jpeg",
+    "audiofile": "/202007/28/f2d43909eadb3dfc7d5f0d2314cb9834.mp3",
+    "duration": 170,
+    "albumTitle": "Free Soul. The Classic Of The Stylistics",
+    "year": "2014"
+  },
+  {
+    "id": 889143,
+    "titleExecutorFull": "Stevie Wonder",
+    "titleTrack": "You Are The Sunshine Of My Life",
+    "coverOriginal": "/201903/10/2e9e4f2dae188a68d3b1faa94ecc6c8a.jpeg",
+    "audiofile": "/201903/10/0ed5ecb56e82f744a75f4a289a74682b.mp3",
+    "duration": 176,
+    "albumTitle": "The Definitive Collection",
+    "year": "2002"
+  },
+  {
+    "id": 715845,
+    "titleExecutorFull": "Silk",
+    "titleTrack": "Girl U For Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/8/7/f/9/0187f9444c9eb9a141cabeddec4857b5.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 358790,
+    "titleExecutorFull": "LL Cool J",
+    "titleTrack": "Hey Lover",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/0/9/d/9/db09d94b85af117b595bf69367dad9f5.png",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 889125,
+    "titleExecutorFull": "Stacy Lattisaw",
+    "titleTrack": "Love On A Two Way Street",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/a/4/6/0/d8a460aa76c2889660578ff2d19ebdc6.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 715857,
+    "titleExecutorFull": "Rome",
+    "titleTrack": "Do You Like This",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/a/8/4/b/83a84b3542b17ad941e462d3cb325348.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 730109,
+    "titleExecutorFull": "Aaliyah",
+    "titleTrack": "4 Page Letter",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/4/6/6/8/0b4668784c3768dbe9a77be19b327145.png",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 893289,
+    "titleExecutorFull": "Jaheim",
+    "titleTrack": "Heaven In Your Eyes",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/a/4/e/b/67a4eb5d92178b5479befae53e27bc5a.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 360425,
+    "titleExecutorFull": "H-Town",
+    "titleTrack": "Knockin' Da Boots",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/e/7/2/4/dfe724d3a180cc915d3fac0b6a0a1830.png",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 888888,
+    "titleExecutorFull": "Johnny Gill",
+    "titleTrack": "Maybe",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/9/f/0/f/d/d9f0fdf7d05e64cb7fe5081dc67a4254.jpg",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 31016,
+    "titleExecutorFull": "Atlantic Starr",
+    "titleTrack": "Secret Lovers",
+    "coverOriginal": "/201812/51/26678132a2494369c950a6c3f5a1b94b.jpeg",
+    "audiofile": "/201812/51/17817640b489649be933a30ae632ce5c.mp3",
+    "duration": 240,
+    "albumTitle": "Secret Lovers: The Best Of Atlantic Starr",
+    "year": "1986"
+  },
+  {
+    "id": 719998,
+    "titleExecutorFull": "The S.O.S. Band",
+    "titleTrack": "No One's Gonna Love You",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/c/f/6/e/b4cf6ea31e68be2bc43c2ed41388bba8.jpg",
+    "audiofile": "",
+    "duration": 426
+  },
+  {
+    "id": 888828,
+    "titleExecutorFull": "Con Funk Shun",
+    "titleTrack": "Make It Last",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/4/5/8/1/214581c868cf00b4025aa4da37e36940.png",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 888857,
+    "titleExecutorFull": "Gerald Levert",
+    "titleTrack": "Mr. Too Damn Good",
+    "coverOriginal": "/202008/34/a766287e898b030b91a6eafcb515fee1.jpeg",
+    "audiofile": "/202008/34/6016d7d0e8f70f72a7b19847c51474d3.mp3",
+    "duration": 266,
+    "albumTitle": "Made to Love Ya",
+    "year": "2020"
+  },
+  {
+    "id": 838837,
+    "titleExecutorFull": "Terence Trent D'Arby",
+    "titleTrack": "Sign Your Name",
+    "coverOriginal": "/201607/6a3b71ed72eb0c53eff5a29b08ddd6b5.jpg",
+    "audiofile": "/201607/c644b7a4060c0843bfc3d1c4d31be5c6.mp3",
+    "duration": 269,
+    "albumTitle": "Introducing The Hardline According To Terence Trent D'Arby",
+    "year": "1987"
+  },
+  {
+    "id": 888830,
+    "titleExecutorFull": "Corinne Bailey Rae",
+    "titleTrack": "Like a Star",
+    "coverOriginal": "/201411/0dba45016e40b369c69e0e40a60ce17a.jpg",
+    "audiofile": "/201411/728caf6437bd3f9d1b70439c6e844ecd.mp3",
+    "duration": 234
+  },
+  {
+    "id": 888908,
+    "titleExecutorFull": "Luther Vandross & Mariah Carey",
+    "titleTrack": "Endless Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/e/7/d/b/43e7db37979157a07640f12b543fc501.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 889139,
+    "titleExecutorFull": "Stevie Wonder",
+    "titleTrack": "Ribbon In The Sky",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/b/3/8/f/00b38fc66ef8c7d065d395df89f6e5ee.jpg",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 363538,
+    "titleExecutorFull": "Deborah Cox",
+    "titleTrack": "Nobody's Supposed to Be Here",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/7/4/0/e/01740e6a391b9f130cd70d86d3138f9d.jpg",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 363766,
+    "titleExecutorFull": "Mint Condition",
+    "titleTrack": "U Send Me Swingin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/c/4/0/a/f/9c40af6a4154d06c116a2e6a9c61a25c.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 893241,
+    "titleExecutorFull": "Aaliyah",
+    "titleTrack": "Come Over",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/8/8/8/9/a4888908e7628fcb95161e8545ce8121.png",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 889004,
+    "titleExecutorFull": "Roberta Flack",
+    "titleTrack": "Feel Like Makin' Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/f/c/e/8/40fce83a8c18cf91f5097bb2e2e02241.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 960918,
+    "titleExecutorFull": "Teri DeSario",
+    "titleTrack": "Yes I'm Ready",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/c/0/0/a/e3c00ae62df79bfdf4507239932eab6c.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 889062,
+    "titleExecutorFull": "Shai",
+    "titleTrack": "Come With Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/7/8/2/4/e/e7824eaf39e46a7e424d7c7b6659635b.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 725121,
+    "titleExecutorFull": "Regina Belle",
+    "titleTrack": "Baby Come To Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/7/a/8/8/097a88586d5a38711a8e3aa7ad619070.jpg",
+    "audiofile": "",
+    "duration": 344
+  },
+  {
+    "id": 893310,
+    "titleExecutorFull": "Toni Braxton",
+    "titleTrack": "How Many Ways",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/e/0/2/6/82e026bc1ca011d056b500e55d951d07.jpg",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 888922,
+    "titleExecutorFull": "Maxwell",
+    "titleTrack": "...Til The Cops Come Knockin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/d/b/e/c/2adbecce93c09c5b86b826f9aea28baf.jpg",
+    "audiofile": "",
+    "duration": 435
+  },
+  {
+    "id": 888918,
+    "titleExecutorFull": "Marvin Gaye",
+    "titleTrack": "Sexual Healing",
+    "coverOriginal": "/201606/f941441ae7bb0c05df8558727786f81b.jpg",
+    "audiofile": "/201606/cffb54aaa5b40c891cd7fc5296ce6fad.mp3",
+    "duration": 235,
+    "albumTitle": "Midnight Love (CD 1)",
+    "year": "2007"
+  },
+  {
+    "id": 885428,
+    "titleExecutorFull": "Al Green",
+    "titleTrack": "I'm Still In Love With You",
+    "coverOriginal": "/201805/21/f8b5134ae1f75382dcc81969499c5d9a.jpeg",
+    "audiofile": "/201805/21/4bbaf4a50e4d23d45a23d2b7bed03b9d.mp3",
+    "duration": 187,
+    "albumTitle": "The Love Songs Collection",
+    "year": "1972"
+  },
+  {
+    "id": 888831,
+    "titleExecutorFull": "D'Angelo",
+    "titleTrack": "Cruisin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/d/f/9/a/a/cdf9aa8549cd5ece94ad0f9f3990bd1b.jpg",
+    "audiofile": "",
+    "duration": 389
+  },
+  {
+    "id": 730665,
+    "titleExecutorFull": "TLC",
+    "titleTrack": "Red Light Special",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/c/f/8/f/eccf8f19b8281eb23207d2c228f6de12.png",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 898203,
+    "titleExecutorFull": "Enchantment",
+    "titleTrack": "Gloria",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/d/4/d/2/ccd4d2f1290c4fb483b668a8b02f67bc.png",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 516289,
+    "titleExecutorFull": "Whitney Houston",
+    "titleTrack": "Heartbreak Hotel",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/9/6/2/1/72962117da4e22b2b7423c20d9fb6f34.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 838824,
+    "titleExecutorFull": "Isley Jasper Isley",
+    "titleTrack": "Caravan Of Love",
+    "coverOriginal": "/201805/21/65723154a3df5f66f86b90b882ae5917.jpeg",
+    "audiofile": "/201805/21/a519086665a7c52668dd51acd0f31cff.mp3",
+    "duration": 289,
+    "albumTitle": "100 Hits Soul",
+    "year": "2007"
+  },
+  {
+    "id": 888897,
+    "titleExecutorFull": "L.T.D.",
+    "titleTrack": "We Both Deserve Each Others Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/3/5/2/b/5/3352b5f694516488a8a27bc2d03687e2.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 960917,
+    "titleExecutorFull": "Jeffrey Osborne",
+    "titleTrack": "On The Wings Of Love",
+    "coverOriginal": "/201812/51/b97fc2f93207f78bc0c4718a13126860.jpeg",
+    "audiofile": "/201812/51/8c111f0657087d942cb0d71c45a41e18.mp3",
+    "duration": 242,
+    "albumTitle": "Love Ballads",
+    "year": "1984"
+  },
+  {
+    "id": 897149,
+    "titleExecutorFull": "Deniece Williams",
+    "titleTrack": "Too Much, Too Little, Too Late",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/a/5/4/0/1aa54083efb91274bd3c6a0d223ca34d.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 725383,
+    "titleExecutorFull": "Ideal",
+    "titleTrack": "Get Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/f/2/5/0/1/5f2501aec0c7bb189319faeda4b3702f.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 888900,
+    "titleExecutorFull": "Lalah Hathaway",
+    "titleTrack": "Long After U Have Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/f/d/5/a/c2fd5a1ffe2ee9aa5218f7e0a5dcfd7b.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 889279,
+    "titleExecutorFull": "The Manhattans",
+    "titleTrack": "Let's Start All Over Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/d/b/d/2/8/edbd28ad124078dc83264100e33027f0.png",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 889089,
+    "titleExecutorFull": "Sheila E.",
+    "titleTrack": "Hold Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/9/5/b/2/e295b2f963ed67bae31dc4adcb5e91ef.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 724805,
+    "titleExecutorFull": "Terry Ellis",
+    "titleTrack": "Where Ever You Are",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/a/d/6/6/34ad6617509f86213f8655922a03f566.jpg",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 893254,
+    "titleExecutorFull": "Keyshia Cole",
+    "titleTrack": "You Complete Me",
+    "coverOriginal": "/201809/39/f58a714fad406c57fadde9983c609e6d.jpeg",
+    "audiofile": "/201809/39/832c0b010261e049bf98f5a79fec55b5.mp3",
+    "duration": 227,
+    "albumTitle": "A Different Me",
+    "year": "2008"
+  },
+  {
+    "id": 360563,
+    "titleExecutorFull": "Voices of Theory",
+    "titleTrack": "Say It",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/0/a/f/7/db0af7f53585167cc25085a99a5e5b57.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 732479,
+    "titleExecutorFull": "Champaign",
+    "titleTrack": "How 'Bout Us",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/2/2/a/4/ec22a42d166af48131a9f03a5e885458.png",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 888967,
+    "titleExecutorFull": "Quincy Jones",
+    "titleTrack": "The Secret Garden (Sweet Seduction Suite)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/1/0/4/0/ca104063d548b02aee709ee5812cd9fb.jpg",
+    "audiofile": "",
+    "duration": 399
+  },
+  {
+    "id": 932925,
+    "titleExecutorFull": "Immature",
+    "titleTrack": "Feel The Funk",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/6/0/5/b/df605bdbb1a067c5e868b5de175cfbf3.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 889001,
+    "titleExecutorFull": "Rick James",
+    "titleTrack": "Happy",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/1/9/1/d/5/7191d527e88b9416bd4139de918550d6.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 889244,
+    "titleExecutorFull": "The Chi-Lites",
+    "titleTrack": "Have You Seen Her",
+    "coverOriginal": "/201805/21/364ecd9180330cc7d2bc8c8dafa4b9ac.jpeg",
+    "audiofile": "/201805/21/c82141483f6d00eb363348ae10493b92.mp3",
+    "duration": 303,
+    "albumTitle": "(For God's Sake) Give More Power To The People",
+    "year": "2012"
+  },
+  {
+    "id": 363564,
+    "titleExecutorFull": "Allure",
+    "titleTrack": "All Cried Out",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/d/0/1/1/90d011e73f82742f105993e0d1e25c41.png",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 767471,
+    "titleExecutorFull": "Peaches & Herb",
+    "titleTrack": "Reunited",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/d/9/e/3/e/ad9e3eeaa9120e1c74e6d1dfab112901.jpg",
+    "audiofile": "",
+    "duration": 348
+  },
+  {
+    "id": 730151,
+    "titleExecutorFull": "Blackstreet",
+    "titleTrack": "Don't Leave Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/4/a/1/2/694a126997f1215f12c68c7b72c49c7f.png",
+    "audiofile": "",
+    "duration": 361
+  },
+  {
+    "id": 516244,
+    "titleExecutorFull": "Subway",
+    "titleTrack": "This Lil' Game We Play feat. 702",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/2/e/1/7/432e17e67b4d7b5a3904446842dc2cc8.png",
+    "audiofile": "",
+    "duration": 358
+  },
+  {
+    "id": 730148,
+    "titleExecutorFull": "Blackstreet",
+    "titleTrack": "Before I Let You Go",
+    "coverOriginal": "/201812/51/7b42de38ab5043d0a2356806137f62ef.jpeg",
+    "audiofile": "/201812/51/04904dcb8a353173fc0164acc7efa809.mp3",
+    "duration": 186,
+    "albumTitle": "Blackstreet",
+    "year": "1994"
+  },
+  {
+    "id": 893278,
+    "titleExecutorFull": "Chante Moore",
+    "titleTrack": "Candlelight & You feat. Keith Washington",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/6/4/a/c/6f64accda7dc2b8fbc760267abe8c74e.jpg",
+    "audiofile": "",
+    "duration": 322
+  },
+  {
+    "id": 897154,
+    "titleExecutorFull": "George Duke",
+    "titleTrack": "Love Ballad",
+    "coverOriginal": "/201709/37/017faa748f363ca573274fc6c656927b.jpg",
+    "audiofile": "/201709/37/2d75a4e046e4c2328212f172f2dba7c2.mp3",
+    "duration": 277,
+    "albumTitle": "Night After Night",
+    "year": "1989"
+  },
+  {
+    "id": 889347,
+    "titleExecutorFull": "War",
+    "titleTrack": "Baby, It's Cold Outside",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/6/b/4/c/9/d6b4c98621038b2e37ed22fe1ee2ff1f.jpg",
+    "audiofile": "",
+    "duration": 352
+  },
+  {
+    "id": 889336,
+    "titleExecutorFull": "Trey Lorenz",
+    "titleTrack": "Just to Be Close to You",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/b/d/e/4/64bde451ea7d40303e5be21971edbbf1.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 889307,
+    "titleExecutorFull": "The Whispers",
+    "titleTrack": "In The Mood",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/0/7/6/8/2/10768254ab2c717cfd5398710082ebb9.jpg",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 889273,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "Choosey Lovers",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/9/f/c/9/279fc957a720be207b3f631060000d51.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 888881,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Lately",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/6/1/3/e/63613e0ebf3911ce8fa81d9555a0ec37.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 378959,
+    "titleExecutorFull": "Atlantic Starr",
+    "titleTrack": "Touch A Four Leaf Clover",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/c/c/2/5/b1cc25906d0cae6aac52fcb14ebb406e.jpg",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 888926,
+    "titleExecutorFull": "Maze",
+    "titleTrack": "Family",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/4/e/7/b/1c4e7b9e8235ca7aa73e80f8fbf5c583.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 885439,
+    "titleExecutorFull": "Angie Stone",
+    "titleTrack": "No More Rain (In This Cloud)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/4/b/e/5/3/44be53a618ff4dedb30dff5e2b64b934.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 888818,
+    "titleExecutorFull": "Case",
+    "titleTrack": "Happily Ever After",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/5/4/7/a/c/f547ac12f521b69a79b9e0adc68b8cc9.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 893228,
+    "titleExecutorFull": "Intro",
+    "titleTrack": "Ribbon In The Sky",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/d/5/9/7/20d597ecd5fd60e126619eec5ff016cd.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 888841,
+    "titleExecutorFull": "Dorothy Moore",
+    "titleTrack": "Misty Blue",
+    "coverOriginal": "/202008/34/1c5612da1c288d16c0c29d8663a7be72.jpeg",
+    "audiofile": "/202008/34/5149d5f69967aed15446fbef29b94c9d.mp3",
+    "duration": 648,
+    "albumTitle": "Gittin' Down Live!",
+    "year": "2003"
+  },
+  {
+    "id": 888940,
+    "titleExecutorFull": "Mint Condition",
+    "titleTrack": "You Don't Have To Hurt No More",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/b/3/b/5/6db3b5e25ee4df14c70ca4465dc38ac9.jpg",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 730225,
+    "titleExecutorFull": "Changing Faces",
+    "titleTrack": "Stroke You Up",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/6/d/7/3/6d6d73c64eb03292d5d634207470ba59.png",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 888960,
+    "titleExecutorFull": "Peabo Bryson",
+    "titleTrack": "If Ever You're In My Arms Again",
+    "coverOriginal": "/201812/51/4d98980b17d7ced7a5cec61bbcbd4e91.jpeg",
+    "audiofile": "/201812/51/6443c60d01b203a6f4c0c37b4e7288dd.mp3",
+    "duration": 249,
+    "albumTitle": "If Ever You're In My Arms Again",
+    "year": "1984"
+  },
+  {
+    "id": 897147,
+    "titleExecutorFull": "Deniece Williams",
+    "titleTrack": "Silly",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/6/0/b/7/5d60b74523e1694b0fff7e71ef8ad155.jpg",
+    "audiofile": "",
+    "duration": 358
+  },
+  {
+    "id": 724741,
+    "titleExecutorFull": "Toni Braxton",
+    "titleTrack": "Let It Flow",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/c/7/a/6/1cc7a6dfd1f382638c2c3574c734f937.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 888909,
+    "titleExecutorFull": "Luther Vandross",
+    "titleTrack": "A House Is Not A Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/a/2/7/b/05a27b9217d769303836bf84db4c5da5.jpg",
+    "audiofile": "",
+    "duration": 430
+  },
+  {
+    "id": 898205,
+    "titleExecutorFull": "Maze Feat. Frankie Beverly",
+    "titleTrack": "Never Let You Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/8/1/5/7/b/e8157b234f04fb61c3e60afa9e807324.png",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 889094,
+    "titleExecutorFull": "Shirley Murdock",
+    "titleTrack": "Go On Without You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/5/e/8/8/425e88959d89fcf40446069990211285.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 885432,
+    "titleExecutorFull": "Alexander O'Neal",
+    "titleTrack": "If You Were Here Tonight",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/5/5/0/2/875502a250f24d297768f948ac880719.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 942147,
+    "titleExecutorFull": "Lionel Richie & The Commodores",
+    "titleTrack": "Zoom",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/b/e/d/c/a7bedc4fe4482a903ef898820efb898c.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 888786,
+    "titleExecutorFull": "Babyface",
+    "titleTrack": "Soon as I Get Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/1/c/f/9/981cf952c5ffd9ad8a68fec2e1540dd8.jpg",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 775202,
+    "titleExecutorFull": "Avant",
+    "titleTrack": "Separated",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/5/d/c/e/5c5dce5207cc5b8529c1d7a0d1980b71.png",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 888919,
+    "titleExecutorFull": "Mary J. Blige",
+    "titleTrack": "I Never Wanna Live Without You",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/a/8/3/1/90a8318951370d6ff90c6d27bee7c8a6.jpg",
+    "audiofile": "",
+    "duration": 383
+  },
+  {
+    "id": 730141,
+    "titleExecutorFull": "Babyface",
+    "titleTrack": "Whip Appeal",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/9/7/9/0/159790fe2e4b2924d950969c1311fc34.png",
+    "audiofile": "",
+    "duration": 365
+  },
+  {
+    "id": 888999,
+    "titleExecutorFull": "Rene & Angela",
+    "titleTrack": "My First Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/2/5/a/7/2725a73447a522159f3a23549451eebe.png",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 730280,
+    "titleExecutorFull": "Faith Evans",
+    "titleTrack": "Soon as I Get Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/1/c/f/9/981cf952c5ffd9ad8a68fec2e1540dd8.jpg",
+    "audiofile": "",
+    "duration": 331
+  },
+  {
+    "id": 888925,
+    "titleExecutorFull": "Maxwell",
+    "titleTrack": "Whenever Wherever Whatever",
+    "coverOriginal": "/201703/11/8860de4429e44f9575707e05e5817e13.jpg",
+    "audiofile": "/201703/11/1e5c06c1b3b5c22de2467dd2dbc2d64f.mp3",
+    "duration": 285,
+    "albumTitle": "MTV Unplugged",
+    "year": "1997"
+  },
+  {
+    "id": 358207,
+    "titleExecutorFull": "Jon B.",
+    "titleTrack": "They Don't Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/2/c/b/9/522cb9af69387636423be6cf2b9c34a8.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 520620,
+    "titleExecutorFull": "The Floaters",
+    "titleTrack": "Float On",
+    "coverOriginal": "/201804/15/0d4374a5102a932b7a967f7057d9b230.jpeg",
+    "audiofile": "/201804/15/92b6e24aa815530e4d90f5668d6ba0c8.mp3",
+    "duration": 246,
+    "albumTitle": "The Floaters",
+    "year": "1977"
+  },
+  {
+    "id": 838802,
+    "titleExecutorFull": "The Manhattans",
+    "titleTrack": "Shining Star",
+    "coverOriginal": "/202209/36/691bdeacc0c17b5d7a4843480a7c87c9.jpeg",
+    "audiofile": "/202209/36/6a546d450c1b9aa8e1afcc472b0fe491.mp3",
+    "duration": 264,
+    "albumTitle": "Classic Funk & Soul Tracks",
+    "year": "2014"
+  },
+  {
+    "id": 893234,
+    "titleExecutorFull": "Raphael Saadiq",
+    "titleTrack": "Ask Of You",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/1/6/d/0/6916d03b15b4b6f1ab4f3fa36948cdc6.png",
+    "audiofile": "",
+    "duration": 409
+  },
+  {
+    "id": 730219,
+    "titleExecutorFull": "Case",
+    "titleTrack": "Missing You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/4/5/8/5/45458584a3241f50a544119e9384f6dc.png",
+    "audiofile": "",
+    "duration": 336
+  },
+  {
+    "id": 889270,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "(At Your Best) You Are Love",
+    "coverOriginal": "/202105/20/b399cb9cb89fb8787be5abf1f0d0db45.jpeg",
+    "audiofile": "/202105/20/845498a222d42147b5edb4f189f15f7f.mp3",
+    "duration": 317,
+    "albumTitle": "Best Of The Isley Brothers. CD2",
+    "year": "2007"
+  },
+  {
+    "id": 889291,
+    "titleExecutorFull": "The Detroit Spinners",
+    "titleTrack": "Could It Be I'm Falling in Love",
+    "coverOriginal": "/201805/21/fee4ee6dfbe1450aee0802d192cba7e7.jpeg",
+    "audiofile": "/201805/21/1798ac0d63bf04d26f8e0bcb51a4eb7e.mp3",
+    "duration": 248,
+    "albumTitle": "The Detroit Spinners",
+    "year": "1973"
+  },
+  {
+    "id": 303169,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Forever My Lady",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/a/7/2/e/e4a72e062c4ceec2194d8479317602d8.jpg",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 358648,
+    "titleExecutorFull": "Xscape",
+    "titleTrack": "Understanding",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/4/7/b/9/6d47b9ba74073fd6e039182f4b21f23c.png",
+    "audiofile": "",
+    "duration": 360
+  },
+  {
+    "id": 363612,
+    "titleExecutorFull": "Shai",
+    "titleTrack": "The Place Where You Belong",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/7/b/0/1/317b0137624543d809036879e627717f.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 358487,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Cry for You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/e/d/d/c/41eddc13376460099ef9376093e41771.jpg",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 838799,
+    "titleExecutorFull": "Michael Cooper",
+    "titleTrack": "Shoop Shoop (Never Stop Givin' You Love)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/9/c/b/0/7a9cb07fa8d6b99c37c2eb2863d2899c.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 888794,
+    "titleExecutorFull": "Bloodstone",
+    "titleTrack": "Natural High",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/7/8/1/7/777817bb74eb903beda6d4cfa5cff3b3.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 730445,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Freek'n You",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/b/e/6/6/58be669b730f9d6dd6d039ff83dfd39b.png",
+    "audiofile": "",
+    "duration": 402
+  },
+  {
+    "id": 942145,
+    "titleExecutorFull": "Lionel Richie & The Commodores",
+    "titleTrack": "Still",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/b/e/d/c/a7bedc4fe4482a903ef898820efb898c.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 889302,
+    "titleExecutorFull": "Boyz II Men",
+    "titleTrack": "Just My Imagination (Running Away With Me)",
+    "coverOriginal": "/201407/eb87ae3b356fb09b5cec6d77c6cff606.jpg",
+    "audiofile": "/201407/9e5c3952e5508570e50336fbe621f2ea.mp3",
+    "duration": 195,
+    "albumTitle": "Motown A Journey Through Hitsville Usa",
+    "year": "2007"
+  },
+  {
+    "id": 889161,
+    "titleExecutorFull": "Surface",
+    "titleTrack": "Never Gonna Let You Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/e/1/b/9/84e1b9e1a2626f59a6503a3273c5097c.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 776941,
+    "titleExecutorFull": "Aaliyah",
+    "titleTrack": "Miss You",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/e/9/8/5/39e98523e8aaa2f17d3e17d53032489e.png",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 888815,
+    "titleExecutorFull": "Cameo",
+    "titleTrack": "Why Have I Lost You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/5/1/e/5/4b51e5deafbebf59a7920c11252a0920.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 885445,
+    "titleExecutorFull": "Aretha Franklin",
+    "titleTrack": "Until You Come Back To Me (That's What I'm Gonna Do)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/9/6/a/7/7796a789e2324da07207000a5d3b7df4.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 730441,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Feenin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/e/d/d/c/41eddc13376460099ef9376093e41771.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 775112,
+    "titleExecutorFull": "Next",
+    "titleTrack": "Wifey",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/4/8/a/0/1a48a00b0b051999003cab13a6e8cf41.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 732682,
+    "titleExecutorFull": "Patrice Rushen",
+    "titleTrack": "Remind Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/c/5/6/a/f7c56ad2b3e88330f55c264f75a641fb.jpg",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 889278,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "Voyage To Atlantis",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/5/1/2/0/6d512016e7052d4d4af498460f671532.jpg",
+    "audiofile": "",
+    "duration": 279
+  },
+  {
+    "id": 358378,
+    "titleExecutorFull": "All-4-One",
+    "titleTrack": "So Much In Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/c/b/2/d/6fcb2d4d9b0435ffef8c02783d89f51b.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 898207,
+    "titleExecutorFull": "Teddy Pendergrass",
+    "titleTrack": "Close The Door",
+    "coverOriginal": "/201805/21/09d55f266a17147305f885a6f124909e.jpeg",
+    "audiofile": "/201805/21/a745cd0db96ca50b0f9ef313e51481d4.mp3",
+    "duration": 321,
+    "albumTitle": "Life Is A Song Worth Singing",
+    "year": "1978"
+  },
+  {
+    "id": 889288,
+    "titleExecutorFull": "The O'Jays",
+    "titleTrack": "Lovin' You",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/3/1/7/f/0d317f8ae3cb0d8fa9014ee69160edab.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 960915,
+    "titleExecutorFull": "Christopher Williams",
+    "titleTrack": "Promises, Promises",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/7/5/1/61c751e6b2faa75e4b15748eddc83675.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 725453,
+    "titleExecutorFull": "Monica",
+    "titleTrack": "Why I Love You So Much",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/5/7/e/5/b557e5562e57c9ff09e0ce89415b909a.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 888835,
+    "titleExecutorFull": "Dave Hollister",
+    "titleTrack": "We've Come To Far",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/5/6/d/5/0f56d54d0efc71d5021c3e171549fa41.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 888949,
+    "titleExecutorFull": "O'Bryan",
+    "titleTrack": "You And I",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/4/9/7/9/224979f4a16bc9d0598936f76eb907fc.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 889264,
+    "titleExecutorFull": "The Dramatics",
+    "titleTrack": "Drama V",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/e/8/a/1/67e8a144185c4c027ac44c9ef9e9921a.png",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 960913,
+    "titleExecutorFull": "Bobby Womack",
+    "titleTrack": "If You Think You're Lonely Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/3/5/a/9/2b35a974b8fe40bcd1d536b3e3552c90.jpg",
+    "audiofile": "",
+    "duration": 332
+  },
+  {
+    "id": 889266,
+    "titleExecutorFull": "The Dramatics",
+    "titleTrack": "You're The Best Thing In My Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/c/7/9/1/5bc791ae48e6c217dbffe360d0ce90e5.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 724775,
+    "titleExecutorFull": "Case",
+    "titleTrack": "Faded Pictures",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/0/b/b/3/790bb37f72880935ee16fbfdc79deb40.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 732767,
+    "titleExecutorFull": "Rufus & Chaka Khan",
+    "titleTrack": "Sweet Thing",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/4/4/5/a/6f445abe305cc39d483e2859c50e8b5e.png",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 775528,
+    "titleExecutorFull": "Keyshia Cole",
+    "titleTrack": "I Remember",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/7/3/d/a/d873da41a8eaa70062c92d231b0ba1d5.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 732650,
+    "titleExecutorFull": "James Mtume",
+    "titleTrack": "Juicy Fruit",
+    "coverOriginal": "/201805/21/caf24ef60a0e0e0bf4d55b81882c9601.jpeg",
+    "audiofile": "/201805/21/b0aedf5736d2d00530f7c12261425504.mp3",
+    "duration": 220,
+    "albumTitle": "100 Hits Soul Cd 1",
+    "year": "2007"
+  },
+  {
+    "id": 732613,
+    "titleExecutorFull": "Marvin Gaye",
+    "titleTrack": "Sexual Healing",
+    "coverOriginal": "/201606/f941441ae7bb0c05df8558727786f81b.jpg",
+    "audiofile": "/201606/cffb54aaa5b40c891cd7fc5296ce6fad.mp3",
+    "duration": 235,
+    "albumTitle": "Midnight Love (CD 1)",
+    "year": "2007"
+  },
+  {
+    "id": 777554,
+    "titleExecutorFull": "Jagged Edge",
+    "titleTrack": "Promise",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/1/4/f/9/0d14f9ea5bd42afaef302fc2f677289b.png",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 898208,
+    "titleExecutorFull": "The Chi-Lites",
+    "titleTrack": "Oh Girl",
+    "coverOriginal": "/201504/995fc730e879c5519b4436d18ae96b39.png",
+    "audiofile": "/201504/aed0d22a54c8b2948a64b1f379d6c44f.mp3",
+    "duration": 174,
+    "albumTitle": "Soul Classics",
+    "year": "2007"
+  },
+  {
+    "id": 888829,
+    "titleExecutorFull": "Con Funk Shun",
+    "titleTrack": "Straight From The Heart",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/1/5/3/7/3/f15373ca390d3a6813f08b90e249d61f.png",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 838829,
+    "titleExecutorFull": "Luther Vandross",
+    "titleTrack": "Here And Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/a/3/0/3/7/5a3037df4c94e6cd9f80d13265fe08fc.jpg",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 357774,
+    "titleExecutorFull": "Faith Evans",
+    "titleTrack": "You Used to Love Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/1/4/7/3/1/f1473106f255bdec641c8e0a3ed0bc3b.png",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 889348,
+    "titleExecutorFull": "Whitney Houston",
+    "titleTrack": "You Give Good Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/e/5/4/f/8ce54f7d92116c5b580c4ee1113d0e22.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 730268,
+    "titleExecutorFull": "Dru Hill",
+    "titleTrack": "We're Not Making Love No More",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/6/4/9/b/b1649b29eed2c1d590717ade6970c61f.png",
+    "audiofile": "",
+    "duration": 310
+  },
+  {
+    "id": 885430,
+    "titleExecutorFull": "Al Green",
+    "titleTrack": "Let's Stay Together",
+    "coverOriginal": "/201504/2e40179789caf3e6ba7a8265c15ad481.jpg",
+    "audiofile": "/201504/8762f7a7760a02c2a8e3493af2aca053.mp3",
+    "duration": 192,
+    "albumTitle": "Let's Stay Together",
+    "year": "1972"
+  },
+  {
+    "id": 772319,
+    "titleExecutorFull": "Surface",
+    "titleTrack": "Closer Than Friends",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/d/c/a/5/e6dca5a9b2fb440836c144c172b48774.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 358588,
+    "titleExecutorFull": "Michel'le",
+    "titleTrack": "Something In My Heart",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/6/2/6/8/7d6268304b1e86f5f16f04dad749c3af.png",
+    "audiofile": "",
+    "duration": 367
+  },
+  {
+    "id": 719931,
+    "titleExecutorFull": "Sade",
+    "titleTrack": "The Sweetest Taboo",
+    "coverOriginal": "/201708/34/56394fd074d7dabf309ec66a5721ae2d.jpg",
+    "audiofile": "/201708/34/d96e783876d0e2f72e2fcb7fe80187cc.mp3",
+    "duration": 262,
+    "albumTitle": "Promise",
+    "year": "1985"
+  },
+  {
+    "id": 732651,
+    "titleExecutorFull": "New Edition",
+    "titleTrack": "Can You Stand The Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/7/b/b/9/9/e7bb998833cdfc79244cae45684f88d8.png",
+    "audiofile": "",
+    "duration": 314
+  },
+  {
+    "id": 889276,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "How Lucky I Am, Parts 1 & 2",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/7/d/6/5/3/37d653b627043e513b0accca0b46d17a.png",
+    "audiofile": "",
+    "duration": 338
+  },
+  {
+    "id": 888788,
+    "titleExecutorFull": "Barry White",
+    "titleTrack": "Staying Power",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/4/5/4/c/ea454ca313aa43b343cc65e568b2de0c.jpg",
+    "audiofile": "",
+    "duration": 376
+  },
+  {
+    "id": 893296,
+    "titleExecutorFull": "Mariah Carey & Boyz II Men",
+    "titleTrack": "One Sweet Day",
+    "coverOriginal": "/201809/39/782f992f38ef21c881026ec6b1d8bd9f.jpeg",
+    "audiofile": "/201809/39/677829dab5a9ec005ba5fd0f678fe05b.mp3",
+    "duration": 276,
+    "albumTitle": "One Sweet Day",
+    "year": "1995"
+  },
+  {
+    "id": 516335,
+    "titleExecutorFull": "Rome",
+    "titleTrack": "I Belong To You (Every Time I See Your Face)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/a/8/4/b/83a84b3542b17ad941e462d3cb325348.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 641356,
+    "titleExecutorFull": "Atlantic Starr",
+    "titleTrack": "Masterpiece",
+    "coverOriginal": "/201809/39/29528ce927882050a418090ad4677069.jpeg",
+    "audiofile": "/201809/39/f7716fcee19812ab3d04e18fdac8e3d5.mp3",
+    "duration": 285,
+    "albumTitle": "Masterpiece",
+    "year": "1991"
+  },
+  {
+    "id": 893306,
+    "titleExecutorFull": "Sade",
+    "titleTrack": "Kiss Of Life",
+    "coverOriginal": "/201607/952d253a7c907d654015dd5a8312471c.png",
+    "audiofile": "/201607/95caf1d6a1694ccc837dc6570ac9aa07.mp3",
+    "duration": 222,
+    "albumTitle": "The Best",
+    "year": "2002"
+  },
+  {
+    "id": 378880,
+    "titleExecutorFull": "Rose Royce",
+    "titleTrack": "I Wanna Get Next to You",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/d/e/8/6/2/ede862a6f9e1c89691ad15aff8d80804.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 889258,
+    "titleExecutorFull": "The Delfonics",
+    "titleTrack": "Didn't I (Blow Your Mind This Time)",
+    "coverOriginal": "/201805/21/29dbe37e499ee0a79d4317dbaa88b6e9.jpeg",
+    "audiofile": "/201805/21/843a870d610fa914cd129592866d8c77.mp3",
+    "duration": 196,
+    "albumTitle": "The Delfonics",
+    "year": "1970"
+  },
+  {
+    "id": 888787,
+    "titleExecutorFull": "Barbara Mason",
+    "titleTrack": "From His Woman To You",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/9/b/a/d/3c9badc138bb3908689a2e9d1fc80acc.png",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 893293,
+    "titleExecutorFull": "Kut Klose",
+    "titleTrack": "Surrender",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/3/5/c/7/2135c78def5469859f42ee0f28522a74.jpg",
+    "audiofile": "",
+    "duration": 320
+  },
+  {
+    "id": 732885,
+    "titleExecutorFull": "The Commodores",
+    "titleTrack": "Sail On",
+    "coverOriginal": "/201508/27acd891ab379a128ca4292b05ba6439.jpg",
+    "audiofile": "/201508/d059b840c9cc89490c670c38ea13a174.mp3",
+    "duration": 325,
+    "albumTitle": "Midnight Magic",
+    "year": "1979"
+  },
+  {
+    "id": 520371,
+    "titleExecutorFull": "Con Funk Shun",
+    "titleTrack": "Love's Train",
+    "coverOriginal": "/202209/36/691bdeacc0c17b5d7a4843480a7c87c9.jpeg",
+    "audiofile": "/202209/36/174136ed281a694dca631c917cad0bdf.mp3",
+    "duration": 307,
+    "albumTitle": "Classic Funk & Soul Tracks",
+    "year": "2014"
+  },
+  {
+    "id": 732563,
+    "titleExecutorFull": "Karyn White",
+    "titleTrack": "Superwoman",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/a/0/a/2/12a0a214904947e710b5139a5284b58c.png",
+    "audiofile": "",
+    "duration": 382
+  },
+  {
+    "id": 893280,
+    "titleExecutorFull": "Chante Moore",
+    "titleTrack": "Old School Lovin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/d/0/5/8/6cd0586b4c7d8ad84a3cfbef5b163e6b.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 1019307,
+    "titleExecutorFull": "Janet Jackson",
+    "titleTrack": "No Sleeep",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/3/2/7/e/b6327e58909fd66c48188d2d6ee74fb6.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 730609,
+    "titleExecutorFull": "SWV",
+    "titleTrack": "Weak",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/a/7/2/f/2ca72fcc27313b5ac0ac22f2d8a065df.png",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 730474,
+    "titleExecutorFull": "Keith Sweat",
+    "titleTrack": "Nobody feat. Athena Cage",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/8/8/3/e/40883e1cc928c3ccc02553e108df4234.png",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 774162,
+    "titleExecutorFull": "Glenn Lewis",
+    "titleTrack": "Don't You Forget It",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/5/b/9/d/985b9d9719031fe9bafa2ca939c09ef1.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 888810,
+    "titleExecutorFull": "Brook Benton",
+    "titleTrack": "Rainy Night In Georgia",
+    "coverOriginal": "/201711/44/d3a4fcffb75c6b3448fa2ee23f88dcfa.jpeg",
+    "audiofile": "/201711/44/2b3dbff2cc687fbc59ce0a8e9d107620.mp3",
+    "duration": 226,
+    "albumTitle": "Rainy Night In Georgia"
+  },
+  {
+    "id": 730447,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "Love U 4 Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/b/e/6/6/58be669b730f9d6dd6d039ff83dfd39b.png",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 775493,
+    "titleExecutorFull": "Jagged Edge",
+    "titleTrack": "Walked Outta Heaven",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/9/2/e/6/2f92e67cafed170a52c13607b04724ba.png",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 378766,
+    "titleExecutorFull": "The Commodores",
+    "titleTrack": "Easy",
+    "coverOriginal": "/201508/7741c46bfa1522703788fe4e859b8110.png",
+    "audiofile": "/201508/26fa9131b2c52c571abbaa6197a12049.mp3",
+    "duration": 282,
+    "albumTitle": "Commodores",
+    "year": "1977"
+  },
+  {
+    "id": 357588,
+    "titleExecutorFull": "Tevin Campbell",
+    "titleTrack": "Can We Talk",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/8/9/3/e/5d893e96cc48604f64c45a30ccd2ce38.png",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 733081,
+    "titleExecutorFull": "Zapp & Roger Sanchez",
+    "titleTrack": "Slow And Easy",
+    "coverOriginal": "/201805/21/bf798a7d038740d71c841527df8ab5fd.jpeg",
+    "audiofile": "/201805/21/a5c6fe586e3967b9e150be90162a4026.mp3",
+    "duration": 307,
+    "albumTitle": "All The Greatest Hits",
+    "year": "1993"
+  },
+  {
+    "id": 889327,
+    "titleExecutorFull": "Toni Braxton",
+    "titleTrack": "Un-Break My Heart",
+    "coverOriginal": "/201812/52/2cdf07ceb278ba229fa35ad0e425c6b3.jpeg",
+    "audiofile": "/201812/52/bc2d207047dc2ff04c4fe15ed69003b7.mp3",
+    "duration": 263,
+    "albumTitle": "The Essential Toni Braxton",
+    "year": "2007"
+  },
+  {
+    "id": 888885,
+    "titleExecutorFull": "Joe",
+    "titleTrack": "Somebody Gotta Be on Top",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/d/a/f/6/2bdaf624fe286722c084925ce8092d3e.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 888911,
+    "titleExecutorFull": "Luther Vandross",
+    "titleTrack": "Superstar/Until You Come Back To Me (That's What I'm Gonna Do)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/0/b/c/7/4b0bc7b69c2a4778d4036efb9742b7de.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 520637,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "For the Love of You, Pts. 1 & 2",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/b/6/4/f/22b64f99e8b5ad1386a8c114a4b70ed3.png",
+    "audiofile": "",
+    "duration": 353
+  },
+  {
+    "id": 730329,
+    "titleExecutorFull": "H-Town & Jodeci",
+    "titleTrack": "Part Time Lover",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/3/e/7/e/c23e7ee4cea5aefd6c6e53a533149a90.png",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 889265,
+    "titleExecutorFull": "The Dramatics",
+    "titleTrack": "Treat Me Right",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/1/7/8/f/04178fdb75be188951953fcb77d88d75.png",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 363548,
+    "titleExecutorFull": "Babyface",
+    "titleTrack": "Never Keeping Secrets",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/f/c/e/4/a3fce44a4ebc8e027cab5c549c94c6ae.png",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 776310,
+    "titleExecutorFull": "Jaheim",
+    "titleTrack": "Just In Case",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/6/5/c/c/4d65cc581a4962145f23ca5a731b264f.png",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 888879,
+    "titleExecutorFull": "Jagged Edge",
+    "titleTrack": "Let's Get Married",
+    "coverOriginal": "/202202/07/53dc26d33b0715e72f663eea311f9dc7.jpeg",
+    "audiofile": "/202202/07/7ddcf8e53c183afe4eba4edf039b54de.mp3",
+    "duration": 262,
+    "albumTitle": "J.E. Heartbreak",
+    "year": "1999"
+  },
+  {
+    "id": 730518,
+    "titleExecutorFull": "Monica & Usher",
+    "titleTrack": "Slow Jam",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/6/4/9/b/b1649b29eed2c1d590717ade6970c61f.png",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 888795,
+    "titleExecutorFull": "Bobby Brown",
+    "titleTrack": "Rock Wit'cha",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/6/e/e/e/956eee601a68b86216e5a99c08465bfe.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 888837,
+    "titleExecutorFull": "DeBarge",
+    "titleTrack": "I Like It",
+    "coverOriginal": "/202012/53/34076fb9ad633ec568fd869ec74899f1.jpeg",
+    "audiofile": "/202012/53/6c8536daf8b5b5e07638ea813fa6f8a8.mp3",
+    "duration": 346
+  },
+  {
+    "id": 268384,
+    "titleExecutorFull": "After 7",
+    "titleTrack": "Ready or Not",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/4/c/f/f/304cff3a351b17a371b583effeaba8d6.png",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 960911,
+    "titleExecutorFull": "Atlantic Starr",
+    "titleTrack": "Send For Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/c/6/1/7/8bc6179c305311a4245e11e83005eacb.jpg",
+    "audiofile": "",
+    "duration": 339
+  },
+  {
+    "id": 732647,
+    "titleExecutorFull": "Midnight Star",
+    "titleTrack": "Slow Jam",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/8/0/a/8/9480a80779bcba89fd49f424e6824027.png",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 885441,
+    "titleExecutorFull": "Anita Baker",
+    "titleTrack": "Body And Soul",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/3/3/c/0/cc33c0bcd406a0e63342d7354f8ebc92.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 724697,
+    "titleExecutorFull": "Ol' Skool",
+    "titleTrack": "Am I Dreaming",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/5/0/4/7/7850477221462a054c1a503a8f1d63f0.jpg",
+    "audiofile": "",
+    "duration": 351
+  },
+  {
+    "id": 888859,
+    "titleExecutorFull": "Glenn Jones",
+    "titleTrack": "Here I Go Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/7/5/4/3/aa7543923e7344bd05cfc345b3646c69.jpg",
+    "audiofile": "",
+    "duration": 290
+  },
+  {
+    "id": 834311,
+    "titleExecutorFull": "Joe",
+    "titleTrack": "I Wanna Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/4/8/a/3/6348a39b7bb754f2d76d41c342fcbb99.png",
+    "audiofile": "",
+    "duration": 314
+  },
+  {
+    "id": 888851,
+    "titleExecutorFull": "Faze",
+    "titleTrack": "Cold Sweat",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/7/5/0/3/2075035b8c7a54504b69ff05d1a15315.png",
+    "audiofile": "",
+    "duration": 348
+  },
+  {
+    "id": 715936,
+    "titleExecutorFull": "Maxwell",
+    "titleTrack": "Ascension (Don't Ever Wonder)",
+    "coverOriginal": "/201703/11/4a31dadccfdd1be63ca54845fe3932f1.jpg",
+    "audiofile": "/201703/11/aff62fa09db9491a3bebb0149b821673.mp3",
+    "duration": 343,
+    "albumTitle": "Maxwell's Urban Hang Suite",
+    "year": "1996"
+  },
+  {
+    "id": 1019302,
+    "titleExecutorFull": "Billy Ocean",
+    "titleTrack": "Suddenly",
+    "coverOriginal": "/201805/21/c7eabda416f8d2c2fe4acba62f5bc299.jpeg",
+    "audiofile": "/201805/21/bef93cafd0c2d910a3102351de4bef2d.mp3",
+    "duration": 226,
+    "albumTitle": "Suddenly",
+    "year": "1984"
+  },
+  {
+    "id": 888834,
+    "titleExecutorFull": "Dave Hollister",
+    "titleTrack": "I'm Sorry (My Favorite Girl Remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/0/4/7/2/0604726f259a1405487f07cc023c2a5b.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 893302,
+    "titleExecutorFull": "Quincy Jones",
+    "titleTrack": "Sweet Seduction Suite (Part I) feat. Al B. Sure!, Barry White, El DeBarge, and James Ingram",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/a/8/a/3/7/ca8a37902800340151598c4936d5c8cb.jpg",
+    "audiofile": "",
+    "duration": 405
+  },
+  {
+    "id": 888920,
+    "titleExecutorFull": "Mary J. Blige",
+    "titleTrack": "Seven Days (LP Version with George Benson)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/d/9/0/8/18d908ad1ce3fe7ff2b96daa3c5c7668.jpg",
+    "audiofile": "",
+    "duration": 311
+  },
+  {
+    "id": 888861,
+    "titleExecutorFull": "Grover Washington Jr.",
+    "titleTrack": "Just The Two Of Us",
+    "coverOriginal": "/201903/09/e4d2185d26b551d2a7d2656e7d74aff5.jpeg",
+    "audiofile": "/201903/09/3b838ca78874294b315114760a4778a6.mp3",
+    "duration": 204,
+    "albumTitle": "Anthology Of Grover Washington Jr.",
+    "year": "1985"
+  },
+  {
+    "id": 885447,
+    "titleExecutorFull": "Atlantic Starr",
+    "titleTrack": "Always",
+    "coverOriginal": "/201812/51/390414cba6ee3d45f5f863bda9dbc871.jpeg",
+    "audiofile": "/201812/51/5acc7473b7f5af1cab2fb1f868565990.mp3",
+    "duration": 281,
+    "albumTitle": "Always",
+    "year": "1987"
+  },
+  {
+    "id": 775991,
+    "titleExecutorFull": "Maxwell",
+    "titleTrack": "This Woman's Work",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/7/5/2/1/d87521abe60734c84b7672c1e89948f0.png",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 364160,
+    "titleExecutorFull": "Az Yet",
+    "titleTrack": "Last Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/f/e/8/6/2/5fe862c810a21806b21a2a6301867534.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 772511,
+    "titleExecutorFull": "Full Force",
+    "titleTrack": "All In My Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/7/c/8/5/4e7c850f9de34ddc85ca0e2795585756.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 888943,
+    "titleExecutorFull": "New Edition",
+    "titleTrack": "Lost In Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/8/f/6/b/cc8f6bd48e6807929a6a5702eb236b43.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 724828,
+    "titleExecutorFull": "Silk",
+    "titleTrack": "If You",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/6/0/3/f/b0603f857309be8e0cb7afd5b586a61b.jpg",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 893237,
+    "titleExecutorFull": "Silk",
+    "titleTrack": "Meeting In My Bedroom",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/6/1/f/2/e661f253cd1512e10d438757ef8392c4.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 724959,
+    "titleExecutorFull": "Groove Theory",
+    "titleTrack": "Keep Tryin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/a/1/7/61ca17f8314bf6b25aca1377eca1e483.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 898211,
+    "titleExecutorFull": "The Stylistics",
+    "titleTrack": "Betcha By Golly, Wow",
+    "coverOriginal": "/202007/28/08298ad90dbc57cb48801e5fad14f986.jpeg",
+    "audiofile": "/202007/28/1bb0ba376fa92bfb020bafa0582527e6.mp3",
+    "duration": 222,
+    "albumTitle": "Free Soul. The Classic Of The Stylistics",
+    "year": "2014"
+  },
+  {
+    "id": 516145,
+    "titleExecutorFull": "H-Town",
+    "titleTrack": "A Thin Line Between Love And Hate",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/e/9/6/3/1/de96316eea9e717e84285b5ed427c773.png",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 363763,
+    "titleExecutorFull": "After 7",
+    "titleTrack": "'Til You Do Me Right",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/1/b/8/2/521b826d4bd71b4e2ea5824ee0d86c75.png",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 838797,
+    "titleExecutorFull": "Cherrelle",
+    "titleTrack": "Everything I Miss At Home feat. Alexander O'Neal",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/4/d/e/f/f84defd994319ab2c4ea61ade2dabd8f.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 767425,
+    "titleExecutorFull": "GQ",
+    "titleTrack": "I Do Love You (7 Inch Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/0/4/6/1/4904613771c2ee010a8fd0c6ee2c9404.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 893304,
+    "titleExecutorFull": "Regina Belle",
+    "titleTrack": "Oooh Boy",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/9/4/f/b/3c94fbbb63828a2c7e48fd2bc6dc4450.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 775743,
+    "titleExecutorFull": "Jaheim",
+    "titleTrack": "Anything feat. Next",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/a/8/d/c/9/5a8dc9005b141e6f66c6d4b1b0f209ea.png",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 888910,
+    "titleExecutorFull": "Luther Vandross",
+    "titleTrack": "Since I Lost My Baby",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/1/f/4/f/7/71f4f72923fd9893ad0b80e8418e20ce.jpg",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 889224,
+    "titleExecutorFull": "Tevin Campbell",
+    "titleTrack": "Always In My Heart",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/e/e/a/1/6aeea1b415b3054760929c1e5befd543.png",
+    "audiofile": "",
+    "duration": 346
+  },
+  {
+    "id": 1019294,
+    "titleExecutorFull": "Jodeci",
+    "titleTrack": "What About Us",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/7/d/1/4/5c7d142eb24c6ac5ea0b324c2ab3206a.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 932944,
+    "titleExecutorFull": "Toni Braxton",
+    "titleTrack": "You Mean The World To Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/e/0/2/6/82e026bc1ca011d056b500e55d951d07.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 889216,
+    "titleExecutorFull": "Teena Marie",
+    "titleTrack": "Dear Lover",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/8/3/9/b/b/4839bb5124d8bd9ad1bbe2ab9d6e4f91.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 889134,
+    "titleExecutorFull": "Stevie Wonder",
+    "titleTrack": "Knocks Me Off My Feet",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/e/4/0/7/e3e407643bee42d4d3b3d2f33081bbf3.jpg",
+    "audiofile": "",
+    "duration": 128
+  },
+  {
+    "id": 893281,
+    "titleExecutorFull": "Chante Moore",
+    "titleTrack": "Wey U",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/d/5/d/b/fdd5db6d9ca057ae57884f9d20849adb.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 888941,
+    "titleExecutorFull": "Natalie Cole",
+    "titleTrack": "Inseparable",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/e/3/5/b/e5e35b6d9edb48f4f9e649905000dd3b.jpg",
+    "audiofile": "",
+    "duration": 150
+  },
+  {
+    "id": 893253,
+    "titleExecutorFull": "Keyshia Cole & MONICA",
+    "titleTrack": "Trust",
+    "coverOriginal": "/201809/39/f58a714fad406c57fadde9983c609e6d.jpeg",
+    "audiofile": "/201809/39/768059b1b071102810c08427e55fa16d.mp3",
+    "duration": 202,
+    "albumTitle": "A Different Me",
+    "year": "2008"
+  },
+  {
+    "id": 889091,
+    "titleExecutorFull": "Shirley Brown",
+    "titleTrack": "Woman To Woman",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/8/9/4/b/f/8894bf97540da8ba15b4f8ad8669bc18.png",
+    "audiofile": "",
+    "duration": 233
+  },
+  {
+    "id": 838804,
+    "titleExecutorFull": "Aretha Franklin",
+    "titleTrack": "A Natural Woman",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/0/f/e/7/010fe7c36350ab07dfd165c5c6f7d41c.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 888816,
+    "titleExecutorFull": "Carl Anderson",
+    "titleTrack": "Friends And Lovers",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/d/1/e/a/43d1eae7bff69b311125ef9cc04a1a7d.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 730457,
+    "titleExecutorFull": "Jon B",
+    "titleTrack": "Pretty Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/7/c/2/a/687c2a7d7414ce56a76eb4bf3720c955.png",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 730611,
+    "titleExecutorFull": "SWV",
+    "titleTrack": "You're Always on My Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/a/7/2/f/2ca72fcc27313b5ac0ac22f2d8a065df.png",
+    "audiofile": "",
+    "duration": 348
+  },
+  {
+    "id": 775975,
+    "titleExecutorFull": "Bobby Valentino",
+    "titleTrack": "Slow Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/7/9/b/f/5779bf2cd57523fd8f803b1cf4f3fcea.png",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 932919,
+    "titleExecutorFull": "Donell Jones",
+    "titleTrack": "Knocks Me Off My Feet",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/5/5/0/d/cf550db2c563a5cc09e720805477627e.png",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 774033,
+    "titleExecutorFull": "Alicia Keys",
+    "titleTrack": "Like You'll Never See Me Again",
+    "coverOriginal": "/201812/51/137f84f3bff0d87c2724079a529b5413.jpeg",
+    "audiofile": "/201812/51/a2314bcf89929a31cc20821197151300.mp3",
+    "duration": 237,
+    "albumTitle": "Like You'll Never See Me Again",
+    "year": "2007"
+  },
+  {
+    "id": 724711,
+    "titleExecutorFull": "Keith Sweat",
+    "titleTrack": "I'm Not Ready",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/9/3/3/1/2c933133594ab5a39f907f6d33fc5e8d.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 520548,
+    "titleExecutorFull": "Rose Royce",
+    "titleTrack": "Wishing on a Star",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/7/a/4/6/cf7a4621462648562f1d084c55878e1c.png",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 888880,
+    "titleExecutorFull": "James Ingram",
+    "titleTrack": "I Don't Have The Heart",
+    "coverOriginal": "/201509/80685470e57d8e3fa1331e9d3910f63c.jpg",
+    "audiofile": "/201509/5b4dd145e0123fe05d4ced95e5691f02.mp3",
+    "duration": 239,
+    "albumTitle": "It's Real",
+    "year": "1989"
+  },
+  {
+    "id": 834277,
+    "titleExecutorFull": "Carl Thomas",
+    "titleTrack": "I Wish",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/7/1/6/5/0/071650cfaea8b5d95c9495abf6b42ddf.png",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 359111,
+    "titleExecutorFull": "Tracie Spencer",
+    "titleTrack": "Tender Kisses",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/5/e/d/6/475ed610a7201fc23a4fb40273e427c4.jpg",
+    "audiofile": "",
+    "duration": 331
+  },
+  {
+    "id": 888692,
+    "titleExecutorFull": "Billy Paul",
+    "titleTrack": "Me And Mrs Jones",
+    "coverOriginal": "/202209/36/691bdeacc0c17b5d7a4843480a7c87c9.jpeg",
+    "audiofile": "/202209/36/dbf71771b02ffc5c46b0fab1b98eab34.mp3",
+    "duration": 289,
+    "albumTitle": "Classic Funk & Soul Tracks",
+    "year": "2014"
+  },
+  {
+    "id": 360444,
+    "titleExecutorFull": "Erykah Badu",
+    "titleTrack": "On & On",
+    "coverOriginal": "/201806/23/dd765dff05120f901f317e88f5e5dd5c.jpeg",
+    "audiofile": "/201806/23/fcc54b84b326ecc9963577333a82c905.mp3",
+    "duration": 416,
+    "albumTitle": "On & On",
+    "year": "2017"
+  },
+  {
+    "id": 888809,
+    "titleExecutorFull": "Brian McKnight",
+    "titleTrack": "One Last Cry",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/5/7/7/f/87577f0dd076b3f22a88d8c8dcb8422b.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 932910,
+    "titleExecutorFull": "Brandy",
+    "titleTrack": "Almost Doesn't Count",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/e/0/2/7/1be02740bd54a8a1371e2b89e477943b.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 732398,
+    "titleExecutorFull": "The Jets",
+    "titleTrack": "You Got It All",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/5/a/1/3/9a5a13f3c71d56aef14e9bc8b2f2c56b.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 730408,
+    "titleExecutorFull": "Janet Jackson",
+    "titleTrack": "Come Back to Me",
+    "coverOriginal": "/201411/e8e2c14e059eda453efa74edeeddd49c.jpg",
+    "audiofile": "/201411/d38439c6970154d1d1ad430f0f427627.mp3",
+    "duration": 332,
+    "albumTitle": "Janet Jackson’s Rhythm Nation 1814",
+    "year": "1989"
+  },
+  {
+    "id": 732508,
+    "titleExecutorFull": "Delegation",
+    "titleTrack": "Oh Honey",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/b/5/6/3/d0b5636031d1e06e97867eb8c9afb72c.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 893307,
+    "titleExecutorFull": "Teddy Pendergrass",
+    "titleTrack": "Turn Off The Lights",
+    "coverOriginal": "/201805/21/300aaaec1f9c91f7c7c8394497aee7fe.jpeg",
+    "audiofile": "/201805/21/8d753d7209c259f1ce79fd6b112910cf.mp3",
+    "duration": 351,
+    "albumTitle": "Turn Off The Lights (The Best Of Teddy Pendergrass)",
+    "year": "1998"
+  },
+  {
+    "id": 732524,
+    "titleExecutorFull": "Freddie Jackson",
+    "titleTrack": "You Are My Lady",
+    "coverOriginal": "/201812/51/c5ffac375d57f16f19860e3eae55c796.jpeg",
+    "audiofile": "/201812/51/c81b2ab5a075cec69ef5b718fbfdfbdd.mp3",
+    "duration": 312,
+    "albumTitle": "You Are My Lady",
+    "year": "1985"
+  },
+  {
+    "id": 888891,
+    "titleExecutorFull": "Keith Sweat",
+    "titleTrack": "Right And A Wrong Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/c/0/7/c/5dc07cea48ab7568dd05ca88f0be5947.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 888844,
+    "titleExecutorFull": "Earth, Wind & Fire",
+    "titleTrack": "Love's Holiday",
+    "coverOriginal": "/201607/aedb0da10edd991e736f9a1fed1a5276.jpg",
+    "audiofile": "/201607/23b06386375c4c07e04ea05abf9de5e3.mp3",
+    "duration": 258,
+    "albumTitle": "All 'N All",
+    "year": "1977"
+  },
+  {
+    "id": 885433,
+    "titleExecutorFull": "Alicia Keys",
+    "titleTrack": "Un‐Thinkable (I’m Ready)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/c/c/3/5/0bcc3530e3ee0428b49df6865bc9a3b5.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 893235,
+    "titleExecutorFull": "Silk",
+    "titleTrack": "Let's Make Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/6/1/f/2/e661f253cd1512e10d438757ef8392c4.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 62563,
+    "titleExecutorFull": "Anita Baker",
+    "titleTrack": "Sweet Love",
+    "coverOriginal": "/201812/51/3120ab718b6ebe865c214bd4c48c03de.jpeg",
+    "audiofile": "/201812/51/d1d90d7cea96b86afd1156089a02703f.mp3",
+    "duration": 253,
+    "albumTitle": "Sweet Love (The Very Best Of Anita Baker)",
+    "year": "2002"
+  },
+  {
+    "id": 889294,
+    "titleExecutorFull": "The Stylistics",
+    "titleTrack": "Hurry Up This Way Again",
+    "coverOriginal": "/202007/28/08298ad90dbc57cb48801e5fad14f986.jpeg",
+    "audiofile": "/202007/28/fb404236d9d0f8c00f650f0e47567c09.mp3",
+    "duration": 347,
+    "albumTitle": "Free Soul. The Classic Of The Stylistics",
+    "year": "2014"
+  },
+  {
+    "id": 893277,
+    "titleExecutorFull": "Chaka Khan",
+    "titleTrack": "Through The Fire",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/6/8/c/3/8/368c384843ad7f3be9c865d28456a0de.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 932938,
+    "titleExecutorFull": "Shai",
+    "titleTrack": "Comforter",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/e/7/4/7/9/be7479874e27b13655985e2f550c85dd.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 378765,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "Groove With You",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/b/6/4/f/22b64f99e8b5ad1386a8c114a4b70ed3.png",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 960924,
+    "titleExecutorFull": "The Commodores",
+    "titleTrack": "Still",
+    "coverOriginal": "/201508/27acd891ab379a128ca4292b05ba6439.jpg",
+    "audiofile": "/201508/57b500acdb0c36984131fd14274de721.mp3",
+    "duration": 340,
+    "albumTitle": "Midnight Magic",
+    "year": "1979"
+  },
+  {
+    "id": 730482,
+    "titleExecutorFull": "Keith Washington",
+    "titleTrack": "I Love You (Duet With Chanté Moore)",
+    "coverOriginal": "/201812/51/44d50e44a53033b08bbf3875cb49e871.jpeg",
+    "audiofile": "/201812/51/256930b9ac6dba087e4c9d0c867fe50a.mp3",
+    "duration": 344,
+    "albumTitle": "Keith Washington",
+    "year": "1998"
+  },
+  {
+    "id": 898213,
+    "titleExecutorFull": "The Whispers",
+    "titleTrack": "Lady",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/4/6/0/4/af46045cc916e375e63b84eb9d02710b.png",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 889135,
+    "titleExecutorFull": "Stevie Wonder",
+    "titleTrack": "My Cherie Amour",
+    "coverOriginal": "/201411/394c1bfdd9e11a8e4bab8b9ec65944b1.jpg",
+    "audiofile": "/201411/02b2ed92a1c275ebab9d4fc40cec3168.mp3",
+    "duration": 172,
+    "albumTitle": "My Cherie Amour",
+    "year": "1969"
+  },
+  {
+    "id": 888789,
+    "titleExecutorFull": "Beau Williams",
+    "titleTrack": "There's Just Something About You",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/d/d/c/4/0dddc43f3d2207fea89b99a74420a290.jpg",
+    "audiofile": "",
+    "duration": 326
+  },
+  {
+    "id": 772588,
+    "titleExecutorFull": "Deniece Williams",
+    "titleTrack": "It's Gonna Take A Miracle",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/c/b/7/1/c1cb713ce9ab596079c26a8735922e43.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 730695,
+    "titleExecutorFull": "Whitney Houston",
+    "titleTrack": "Exhale (Shoop Shoop)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/d/8/9/e34d898678cbc8190b1af7635cac91a2.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 889167,
+    "titleExecutorFull": "Switch",
+    "titleTrack": "I Wanna Be Closer",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/d/2/9/d/d/5d29dd44e6b91d0a908716a76a352971.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 724753,
+    "titleExecutorFull": "Jagged Edge",
+    "titleTrack": "I Gotta Be",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/b/a/e/4/1bbae447cd7323c3bf5b517925105118.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 897174,
+    "titleExecutorFull": "Switch",
+    "titleTrack": "There'll Never Be",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/7/8/6/6/51786617282d51238c85f20d57d8a87e.jpg",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 772322,
+    "titleExecutorFull": "Mtume",
+    "titleTrack": "You, Me And He",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/1/5/4/c/81154c4a94b9daa8b8dd32f11490e500.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 889323,
+    "titleExecutorFull": "Toni Braxton",
+    "titleTrack": "Breathe Again",
+    "coverOriginal": "/201309/032d08cbce85308395b5bbc958077eec.jpg",
+    "audiofile": "/201812/52/7db5767c989675d338945d0ee691a1f9.mp3",
+    "duration": 266,
+    "albumTitle": "Toni Braxton",
+    "year": "1993"
+  },
+  {
+    "id": 897146,
+    "titleExecutorFull": "Deniece Williams",
+    "titleTrack": "Free",
+    "coverOriginal": "/201805/21/4fec7e74e27062e39ea925184b1eb4e8.jpeg",
+    "audiofile": "/201805/21/7ffeb0459707fb65226aff4422fd27bc.mp3",
+    "duration": 164,
+    "albumTitle": "This Is Niecy",
+    "year": "1976"
+  },
+  {
+    "id": 893226,
+    "titleExecutorFull": "Blackstreet",
+    "titleTrack": "Joy",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/1/1/4/c/66114c6cf37fd9f9de9f7f3822eae581.jpg",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 893279,
+    "titleExecutorFull": "Chante Moore",
+    "titleTrack": "Love's Taken Over (Quiet Storm Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/6/4/a/c/6f64accda7dc2b8fbc760267abe8c74e.jpg",
+    "audiofile": "",
+    "duration": 400
+  },
+  {
+    "id": 732473,
+    "titleExecutorFull": "Cameo",
+    "titleTrack": "Sparkle",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/9/2/c/3/c292c31524a120b3a71bb5461d59a9fd.png",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 378941,
+    "titleExecutorFull": "Surface",
+    "titleTrack": "Shower Me With Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/c/b/6/1/f2cb61d271411f3864af620f12b2647e.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 888907,
+    "titleExecutorFull": "Loose Ends",
+    "titleTrack": "The Sweetest Pain",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/e/8/2/f/d0e82fcc3cb63b7c2ff9fa8146088084.jpg",
+    "audiofile": "",
+    "duration": 359
+  },
+  {
+    "id": 888827,
+    "titleExecutorFull": "Cheryl Lynn",
+    "titleTrack": "If This World Were Mine",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/6/6/0/9/bd6609ee186f7b658fdfd52974490549.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 363659,
+    "titleExecutorFull": "Immature",
+    "titleTrack": "Constantly",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/4/8/d/a/4b48da39acff8d2eb8a4b88b9794fe9d.jpg",
+    "audiofile": "",
+    "duration": 348
+  },
+  {
+    "id": 732528,
+    "titleExecutorFull": "Guy",
+    "titleTrack": "Let's Chill",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/a/5/9/8/e5a598e5dac1d7b5a39c599f0dbd3dfd.png",
+    "audiofile": "",
+    "duration": 339
+  },
+  {
+    "id": 888807,
+    "titleExecutorFull": "Brenda K. Starr",
+    "titleTrack": "I Still Believe",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/0/1/b/0/da01b0f47184c98425871c953335727b.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 889277,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "Let Me Down Easy",
+    "coverOriginal": "/202105/20/b399cb9cb89fb8787be5abf1f0d0db45.jpeg",
+    "audiofile": "/202105/20/93e218a06cb8ebbbcf9e0b74e0d31dd2.mp3",
+    "duration": 387,
+    "albumTitle": "Best Of The Isley Brothers. CD2",
+    "year": "2007"
+  },
+  {
+    "id": 371216,
+    "titleExecutorFull": "Brandy",
+    "titleTrack": "Have You Ever",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/b/6/6/8/12b668f25b117b8a4150b5ba22f115ba.png",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 357493,
+    "titleExecutorFull": "Mary J. Blige",
+    "titleTrack": "Not Gon' Cry",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/9/7/b/5/1/397b5199a0c43197b6e2e4f782e1fe9c.png",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 888963,
+    "titleExecutorFull": "Portrait",
+    "titleTrack": "How Deep Is Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/6/4/7/5/e/66475e53009abd95496bbacf813038dd.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 1019301,
+    "titleExecutorFull": "Atlantic Starr",
+    "titleTrack": "Let's Get Closer",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/6/c/4/6/7/36c467ffa2b598673a16a8a568de568c.jpg",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 889037,
+    "titleExecutorFull": "Sade",
+    "titleTrack": "Cherish the Day (Sade remix long version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/8/c/f/4/6a8cf4468087923cb9f978a2fb44bfd0.jpg",
+    "audiofile": "",
+    "duration": 381
+  },
+  {
+    "id": 889039,
+    "titleExecutorFull": "Sade",
+    "titleTrack": "Is It A Crime",
+    "coverOriginal": "/201708/34/56394fd074d7dabf309ec66a5721ae2d.jpg",
+    "audiofile": "/201708/34/377eb6c56b4703a854d5dad0dbb78f68.mp3",
+    "duration": 370,
+    "albumTitle": "Promise",
+    "year": "1985"
+  },
+  {
+    "id": 767480,
+    "titleExecutorFull": "Loose Ends",
+    "titleTrack": "Slow Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/0/8/4/a/60084a1cba6b1f7d9b52e7846099511f.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 889271,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "Between The Sheets",
+    "coverOriginal": "/202105/20/b399cb9cb89fb8787be5abf1f0d0db45.jpeg",
+    "audiofile": "/202105/20/d8ab22c1a9db0f64c1d03cace57d8e54.mp3",
+    "duration": 334,
+    "albumTitle": "Best Of The Isley Brothers. CD1",
+    "year": "2007"
+  },
+  {
+    "id": 888959,
+    "titleExecutorFull": "Peabo Bryson & Roberta Flack",
+    "titleTrack": "Tonight, I Celebrate My Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/1/c/a/e/0e1cae02b85f8d8f12eadda02d146d9b.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 888840,
+    "titleExecutorFull": "Donny Hathaway",
+    "titleTrack": "I Love You More Than You'll Ever Know",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/1/8/4/5/40184574ca84fbb9de872ba2f9ee7ebc.jpg",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 888942,
+    "titleExecutorFull": "Natalie Cole",
+    "titleTrack": "Miss You Like Crazy",
+    "coverOriginal": "/201405/bc38397bdc5535e5453fed9d197e258e.jpg",
+    "audiofile": "/201405/ed629b2aa9ca73c775524d3dce34fd38.mp3",
+    "duration": 228,
+    "albumTitle": "Good To Be Back",
+    "year": "1989"
+  },
+  {
+    "id": 893300,
+    "titleExecutorFull": "Minnie Ripperton",
+    "titleTrack": "Lovin' You",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/5/e/6/2/045e62d7ff44c575725dc5e46476c5a7.png",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 888848,
+    "titleExecutorFull": "Eric Benet",
+    "titleTrack": "Femininity (Album Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/2/0/1/3/fb2013229ab4fd374551b52df6307906.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 893239,
+    "titleExecutorFull": "Tevin Campbell",
+    "titleTrack": "Alone With You",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/4/4/e/7/d/d44e7d92ec13fc5e25c8f96253256817.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 724709,
+    "titleExecutorFull": "SOLO",
+    "titleTrack": "Heaven",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/0/f/b/d/7/e0fbd7b18c069348670cec341888ad0a.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 892261,
+    "titleExecutorFull": "Musiq Soulchild",
+    "titleTrack": "So Beautiful",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/9/f/6/e/8/89f6e86f28abc0c856cfc865ce9a70cb.jpg",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 733022,
+    "titleExecutorFull": "Vanessa Williams",
+    "titleTrack": "Dreamin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/6/4/4/c/6a644c8bc09d59c60118669dbde884b9.png",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 888936,
+    "titleExecutorFull": "Minnie Riperton",
+    "titleTrack": "Inside My Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/9/4/f/f/bc94ffbbfe35deb59e3ded9eef57536b.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 732932,
+    "titleExecutorFull": "The Isley Brothers",
+    "titleTrack": "Footsteps in the Dark, Pts. 1 & 2",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/6/a/8/b/cc6a8b1ba866b118100126c3edc3196f.png",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 888847,
+    "titleExecutorFull": "Enchantment",
+    "titleTrack": "Where Do We Go From Here",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/6/9/6/7/8/469678d7ed032d69007d3a2929418af4.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 730657,
+    "titleExecutorFull": "TLC",
+    "titleTrack": "Diggin' on You",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/c/f/8/f/eccf8f19b8281eb23207d2c228f6de12.png",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 730469,
+    "titleExecutorFull": "Keith Sweat",
+    "titleTrack": "(There You Go) Tellin' Me No Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/3/a/c/9/553ac96b11d44e287890ca7deed9dc6f.png",
+    "audiofile": "",
+    "duration": 330
+  },
+  {
+    "id": 724717,
+    "titleExecutorFull": "Tony Terry",
+    "titleTrack": "With You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/d/1/f/7/4ed1f7f53960ce435877895c8ab090e3.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 360575,
+    "titleExecutorFull": "Joe",
+    "titleTrack": "Don't Wanna Be A Player",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/0/a/6/4/690a643f8129bd2c9874046c09b50dbe.jpg",
+    "audiofile": "",
+    "duration": 379
+  },
+  {
+    "id": 888944,
+    "titleExecutorFull": "New Edition",
+    "titleTrack": "With You All The Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/c/2/5/5/d2c255d8a5f96cb0284f70183534e2f2.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 888945,
+    "titleExecutorFull": "Nu Flavor",
+    "titleTrack": "3 Little Words",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/7/6/9/a/a6769a9398617054f5869276a74b95d3.png",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 898206,
+    "titleExecutorFull": "The Miracles",
+    "titleTrack": "Ooo Baby Baby",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/d/8/9/1/70d89122bccdd0de2a69e09fc3d3e6cc.jpg",
+    "audiofile": "",
+    "duration": 171
+  },
+  {
+    "id": 733019,
+    "titleExecutorFull": "Troop",
+    "titleTrack": "All I Do Is Think Of You",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/4/4/7/8/874478b4f9a7e3bcc551576103a3fd46.png",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 889253,
+    "titleExecutorFull": "The Deele",
+    "titleTrack": "Sweet November",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/1/2/4/0/f41240540518927d4fd533f922c7f42d.png",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 888843,
+    "titleExecutorFull": "Voost feat. KoolKiD",
+    "titleTrack": "Taste Of Your Love",
+    "coverOriginal": "/202106/23/0d2fe2585224dd2f811fceaf11366b67.jpeg",
+    "audiofile": "/202106/23/2fc8805c4ac3d4184bb1a5e05de69269.mp3",
+    "duration": 145
+  },
+  {
+    "id": 960916,
+    "titleExecutorFull": "Dionne Warwick",
+    "titleTrack": "I'll Never Love This Way Again",
+    "coverOriginal": "/201805/21/40102bdb07b8a342672db65289b412e8.jpeg",
+    "audiofile": "/201805/21/b15f25e39939c6be0594f56536506d74.mp3",
+    "duration": 201,
+    "albumTitle": "Legends",
+    "year": "2005"
+  },
+  {
+    "id": 732725,
+    "titleExecutorFull": "Rick James",
+    "titleTrack": "Fire and Desire",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/a/1/a/4/5ba1a4ffdc892f0c05b540e7a6d908b7.png",
+    "audiofile": "",
+    "duration": 455
+  },
+  {
+    "id": 888850,
+    "titleExecutorFull": "Faith Evans",
+    "titleTrack": "Until You Came",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/f/c/3/8/7efc38e69c863fce0c454f57eeb424d8.jpg",
+    "audiofile": "",
+    "duration": 287
+  },
+  {
+    "id": 889289,
+    "titleExecutorFull": "The O'Jays",
+    "titleTrack": "Stairway To Heaven",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/9/a/5/2/739a52dd2926d0e19c58d1c899596740.jpg",
+    "audiofile": "",
+    "duration": 396
+  },
+  {
+    "id": 889042,
+    "titleExecutorFull": "Sade",
+    "titleTrack": "No Ordinary Love",
+    "coverOriginal": "/201809/38/4aa427302aafdcd7dcc48b4704b1a016.jpeg",
+    "audiofile": "/201809/38/e58c4baceb81a3590fac9d524c8f8e72.mp3",
+    "duration": 397,
+    "albumTitle": "Lovers Live [Video/DVD]",
+    "year": "2002"
+  },
+  {
+    "id": 893238,
+    "titleExecutorFull": "Reggie Griffin",
+    "titleTrack": "All Night Long",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/d/5/d/b/fdd5db6d9ca057ae57884f9d20849adb.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 889262,
+    "titleExecutorFull": "The Dramatics",
+    "titleTrack": "Be My Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/c/a/d/2/b/9cad2bcd41d0beb32bc5e1d7b8295d8f.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 724854,
+    "titleExecutorFull": "Miki Howard",
+    "titleTrack": "Ain't Nobody Like You",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/a/9/3/a/6ca93addf05b193aa1a044cf3c0700eb.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 378924,
+    "titleExecutorFull": "Earth, Wind & Fire",
+    "titleTrack": "After The Love Is Gone",
+    "coverOriginal": "/201709/37/ef42d4d7456b26024b7c372969ec37b8.jpg",
+    "audiofile": "/201709/37/fc75a9981808b33491e5c3d137f7da34.mp3",
+    "duration": 229,
+    "albumTitle": "Greatest Hits",
+    "year": "1998"
+  },
+  {
+    "id": 888912,
+    "titleExecutorFull": "Major Harris",
+    "titleTrack": "Love Won't Let Me Wait",
+    "coverOriginal": "/201805/21/65723154a3df5f66f86b90b882ae5917.jpeg",
+    "audiofile": "/201805/21/729157138a57e46c8a9c1d89d19dc6c7.mp3",
+    "duration": 325,
+    "albumTitle": "100 Hits SOUL (CD2)",
+    "year": "2007"
+  },
+  {
+    "id": 358515,
+    "titleExecutorFull": "Dru Hill",
+    "titleTrack": "Tell Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/1/0/8/4/491084e44419199de3ff384999fc71aa.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 520583,
+    "titleExecutorFull": "Stephanie Mills",
+    "titleTrack": "(You're Puttin') A Rush on Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/b/c/3/3/67bc33f48009580a9efcc6ded464a3b3.jpg",
+    "audiofile": "",
+    "duration": 356
+  },
+  {
+    "id": 888792,
+    "titleExecutorFull": "Billy Preston & Syreeta",
+    "titleTrack": "With You I'm Born Again",
+    "coverOriginal": "/202110/43/2cfce57f938a96fe87d39f85dfe894b4.jpeg",
+    "audiofile": "/202110/43/9516dd96d934b7ba4101c525b18a67c7.mp3",
+    "duration": 212,
+    "albumTitle": "Tamla Motown - Big Hits & Hard To Find Classics. Volume 02",
+    "year": "2001"
+  },
+  {
+    "id": 730718,
+    "titleExecutorFull": "The Tony Rich Project",
+    "titleTrack": "Nobody Knows",
+    "coverOriginal": "/201812/52/2e667a42815efc2e3f5320e2a8e01e35.jpeg",
+    "audiofile": "/201812/52/f227317241884a71a1f501a40cd59e3b.mp3",
+    "duration": 306,
+    "albumTitle": "Nobody Knows",
+    "year": "1996"
+  },
+  {
+    "id": 960920,
+    "titleExecutorFull": "Larry Graham",
+    "titleTrack": "One In A Million You",
+    "coverOriginal": "/201812/51/f2e8d9bad93936c0d0a6943cc7cef23a.jpeg",
+    "audiofile": "/201812/51/f3acf19ba66f44c17e97e4f47f17950b.mp3",
+    "duration": 245,
+    "albumTitle": "One In A Million You",
+    "year": "1980"
+  },
+  {
+    "id": 889282,
+    "titleExecutorFull": "The Moments",
+    "titleTrack": "Love On A Two-Way Street",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/d/f/e/8/c0dfe8c7a247b2b442d3501a1ced3b48.png",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 357995,
+    "titleExecutorFull": "Mint Condition",
+    "titleTrack": "What Kind Of A Man Would I Be",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/1/9/9/1/e/71991e731b0d40ae91cb592842f5b5d7.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 730589,
+    "titleExecutorFull": "SWV",
+    "titleTrack": "Anything",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/a/7/2/f/2ca72fcc27313b5ac0ac22f2d8a065df.png",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 772478,
+    "titleExecutorFull": "Keni Burke",
+    "titleTrack": "Risin' To The Top",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/a/f/3/f/3caf3fcac2cd08426c8cdca5acc7760e.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 932921,
+    "titleExecutorFull": "Dru Hill",
+    "titleTrack": "Beauty",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/3/2/1/d/01321d809454cba7a5d29766114fc879.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 889115,
+    "titleExecutorFull": "Smokey Robinson",
+    "titleTrack": "Baby Come Close",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/6/e/2/c/b/46e2cba4d51c668a627e4947479515ab.jpg",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 360487,
+    "titleExecutorFull": "Total",
+    "titleTrack": "Kissin' You",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/c/d/3/d/d/9cd3dd9bfd4392b11669607833cd9800.jpg",
+    "audiofile": "",
+    "duration": 287
+  },
+  {
+    "id": 893291,
+    "titleExecutorFull": "Kut Klose",
+    "titleTrack": "Don't Change",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/3/5/c/7/2135c78def5469859f42ee0f28522a74.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 889079,
+    "titleExecutorFull": "Shalamar",
+    "titleTrack": "Somewhere There's A Love",
+    "coverOriginal": "/201607/9d91360f1b28e7e8df805c484608561f.jpg",
+    "audiofile": "/201607/ee916c6f7c70c9341b162a49131b0f24.mp3",
+    "duration": 256,
+    "albumTitle": "Three For Love",
+    "year": "1980"
+  },
+  {
+    "id": 358670,
+    "titleExecutorFull": "Mokenstef",
+    "titleTrack": "He's Mine",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/a/2/2/a/e4a22a2584f38b8e13f29546ccf0074d.png",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 893313,
+    "titleExecutorFull": "Usher",
+    "titleTrack": "Slow Jam",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/e/1/d/b/15e1db30c9502ae7a4c30ca7d13028a2.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 43921,
+    "titleExecutorFull": "Seal",
+    "titleTrack": "Kiss from a Rose",
+    "coverOriginal": "/202004/16/6a9ea77be90eda472e24aa81ce4a9909.jpeg",
+    "audiofile": "/202004/16/9387b4ca06a5909a18014ac27c173e5c.mp3",
+    "duration": 282,
+    "albumTitle": "Best 1991 - 2004",
+    "year": "2004"
+  },
+  {
+    "id": 888808,
+    "titleExecutorFull": "Brenda Russell",
+    "titleTrack": "Piano In The Dark",
+    "coverOriginal": "/201812/51/6a4db9a8174c392f9c82fa17c963189b.jpeg",
+    "audiofile": "/201812/51/3ecaa8bc2665e42943575462809e8090.mp3",
+    "duration": 315,
+    "albumTitle": "Piano In The Dark",
+    "year": "1988"
+  },
+  {
+    "id": 893263,
+    "titleExecutorFull": "Tamia",
+    "titleTrack": "Can't Get Enough",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/a/4/3/c/6ca43c32904309e0564eb06ee521d2af.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 888862,
+    "titleExecutorFull": "Guy",
+    "titleTrack": "Piece Of My Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/f/5/2/a/f/3f52af852e483b193a6b48bcd98ff54c.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 776927,
+    "titleExecutorFull": "Avant",
+    "titleTrack": "Read Your Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/d/c/4/0/8/3dc4087b291b06ed415899d283965fd2.png",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 888817,
+    "titleExecutorFull": "Carrie Lucas",
+    "titleTrack": "Just A Memory",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/c/7/b/e34c7b668a229e0b6b4ec0a51af41104.jpg",
+    "audiofile": "",
+    "duration": 353
+  },
+  {
+    "id": 720003,
+    "titleExecutorFull": "Janet Jackson",
+    "titleTrack": "Let's Wait Awhile",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/3/e/7/4/603e74fa425d5865b1a8f43bcb92b2ac.png",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 730212,
+    "titleExecutorFull": "Brian McKnight",
+    "titleTrack": "Anytime",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/e/b/0/f/41eb0f1e9755cb74415d84764f6a805d.png",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 888961,
+    "titleExecutorFull": "Percy Sledge",
+    "titleTrack": "When a Man Loves a Woman",
+    "coverOriginal": "/201512/2e10d318d7667ac9d19f4ad95148dcb8.jpg",
+    "audiofile": "/202207/30/a8a76ede0cbe2371c8197ce724a7d693.mp3",
+    "duration": 172,
+    "albumTitle": "That's Soul. Volume 1",
+    "year": "1967"
+  },
+  {
+    "id": 834366,
+    "titleExecutorFull": "Usher",
+    "titleTrack": "U Got It Bad",
+    "coverOriginal": "/201306/e294b2c76542380a2dec2331f16d984f.jpg",
+    "audiofile": "/201306/fb727ea32ed233392015194f240551a5.mp3",
+    "duration": 246,
+    "albumTitle": "8701",
+    "year": "2001"
+  },
+  {
+    "id": 732883,
+    "titleExecutorFull": "The Commodores",
+    "titleTrack": "Oh No",
+    "coverOriginal": "/201508/267ccef7aff8fe81bce85bebf3060145.jpg",
+    "audiofile": "/201508/8099917c3d2b0576e8afac5bdc33f483.mp3",
+    "duration": 174,
+    "albumTitle": "In The Pocket",
+    "year": "1981"
+  },
+  {
+    "id": 893284,
+    "titleExecutorFull": "Gerald Levert & Eddie Levert",
+    "titleTrack": "Baby Hold On To Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/d/5/9/7/20d597ecd5fd60e126619eec5ff016cd.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 960912,
+    "titleExecutorFull": "Blue Magic",
+    "titleTrack": "Sideshow",
+    "coverOriginal": "/202209/35/e237b984c881e20efd9f7adb84cc6b7e.jpeg",
+    "audiofile": "/202209/35/126524c84c0396c156b914dc8723079f.mp3",
+    "duration": 245,
+    "albumTitle": "That's Soul, Volume 6",
+    "year": "1977"
+  },
+  {
+    "id": 891768,
+    "titleExecutorFull": "Maxwell",
+    "titleTrack": "Sumthin' Sumthin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/2/1/a/a/3/b21aa387ccead341b824deec6090c30d.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 732599,
+    "titleExecutorFull": "Kool & The Gang",
+    "titleTrack": "Too Hot",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/9/f/0/5/4d9f0500f5a147576e291d9f56cae8ef.png",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 364144,
+    "titleExecutorFull": "All-4-One",
+    "titleTrack": "I Can Love You Like That",
+    "coverOriginal": "/201410/f0fb8f3c6cc3dd20cb18993aa131bda4.jpg",
+    "audiofile": "/201410/2e058cfdab2330116c444f9eafcfdff3.mp3",
+    "duration": 250,
+    "albumTitle": "And the Music Speaks",
+    "year": "1995"
+  },
+  {
+    "id": 520395,
+    "titleExecutorFull": "Earth, Wind & Fire",
+    "titleTrack": "Reasons",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/2/9/d/8/5129d858bcda379f0a901905aaffeba7.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 720014,
+    "titleExecutorFull": "The System",
+    "titleTrack": "Don't Disturb This Groove",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/f/5/c/e/14f5ce0dfadf0eac23f4c4d9ee81041d.png",
+    "audiofile": "",
+    "duration": 333
+  },
+  {
+    "id": 888793,
+    "titleExecutorFull": "Blackstreet",
+    "titleTrack": "Let's Stay In Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/7/3/a/1/9773a167ca51267f3cf8bec463408f7f.png",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 893249,
+    "titleExecutorFull": "Goapele",
+    "titleTrack": "Closer",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/7/8/6/4/1d78644518bb2366a819b48f9e6e45df.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 885442,
+    "titleExecutorFull": "Anita Baker",
+    "titleTrack": "Fairy Tales",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/f/e/c/c/7/9fecc71df8acd0a7aabd1db963d7343b.jpg",
+    "audiofile": "",
+    "duration": 476
+  },
+  {
+    "id": 725458,
+    "titleExecutorFull": "Ginuwine",
+    "titleTrack": "So Anxious",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/7/0/6/3/2b7063e0b15ac404ccc32c4dfe456743.jpg",
+    "audiofile": "",
+    "duration": 279
+  },
+  {
+    "id": 364095,
+    "titleExecutorFull": "AZ YET",
+    "titleTrack": "Hard To Say I'm Sorry",
+    "coverOriginal": "/201809/39/4632ba73a769d7b8e3f4a1456c7e6801.jpeg",
+    "audiofile": "/201809/39/9eb066d26865879f38ca9b001ac320d0.mp3",
+    "duration": 192,
+    "albumTitle": "Az Yet",
+    "year": "1996"
+  }
+]

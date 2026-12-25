@@ -1,3 +1,4 @@
+// NetworkBlock.tsx
 import type { NetworkConfig, Channel } from "../types/channel";
 import { useChannels } from "../hooks/useChannels";
 import ChannelGrid from "./ChannelGrid";

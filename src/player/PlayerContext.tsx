@@ -1,3 +1,5 @@
+// PlayerContext.tsx
+
 import {
   createContext,
   useCallback,
@@ -39,6 +41,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const playerRef = useRef<H5AudioPlayer>(null);
   const { favorites } = useFavorites();
   const initializedRef = useRef(false);
+  const baseFaviconRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (initializedRef.current) return;
@@ -117,6 +120,34 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     if (audio.paused) audio.play().catch(() => {});
     else audio.pause();
   }, []);
+
+  useEffect(() => {
+    if (currentTrack) {
+      document.title = `${currentTrack.titleExecutorFull} - ${currentTrack.titleTrack}`;
+    } else {
+      document.title = "difm music";
+    }
+  }, [currentTrack]);
+
+  useEffect(() => {
+    const link = document.querySelector<HTMLLinkElement>('link[rel~="icon"]');
+    baseFaviconRef.current = link?.href ?? null;
+  }, []);
+
+  useEffect(() => {
+    let link = document.querySelector<HTMLLinkElement>('link[rel~="icon"]');
+    if (!link) {
+      link = document.createElement("link");
+      link.rel = "icon";
+      document.head.appendChild(link);
+    }
+
+    if (currentTrack) {
+      link.href = buildImageUrl(currentTrack.coverOriginal);
+    } else if (baseFaviconRef.current) {
+      link.href = baseFaviconRef.current;
+    }
+  }, [currentTrack]);
 
   useEffect(() => {
     if (!pipWindow) return;

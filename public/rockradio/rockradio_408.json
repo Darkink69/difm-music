@@ -1,0 +1,5156 @@
+[
+  {
+    "id": 1056089,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Truth",
+    "coverOriginal": "/201311/3f012d85e4f735c0b0bbd418c35e29ac.jpg",
+    "audiofile": "/201311/267538bb0fef60159e33028fb3d78ebf.mp3",
+    "duration": 225,
+    "albumTitle": "Karma And Effect",
+    "year": "2005"
+  },
+  {
+    "id": 1055816,
+    "titleExecutorFull": "Good Charlotte",
+    "titleTrack": "Predictable",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/f/4/d/1/6ef4d1c5a3658d04583d234935d740bf.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 1056190,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "You're Gonna Go Far, Kid",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/3/c/c/5/043cc5787a1ba53cd80cc3a5340fb6fd.jpg",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 1055630,
+    "titleExecutorFull": "Avenged Sevenfold",
+    "titleTrack": "Almost Easy",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/2/e/6/2/802e62c4572c71950c2ad9f327cc7ba6.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 1055647,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "I Miss You",
+    "coverOriginal": "/201406/33f27e339680e45412f9c77dcd049b2a.png",
+    "audiofile": "/201406/8d9a900fafbd5ff150445df92c13187f.mp3",
+    "duration": 222,
+    "albumTitle": "Blink-182",
+    "year": "2003"
+  },
+  {
+    "id": 1055852,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "The Reason",
+    "coverOriginal": "/201812/51/2b8cf15927c18cbc0cec54f6f537fb29.jpeg",
+    "audiofile": "/201812/51/e3c2a0a60a047181b0ffab65416824be.mp3",
+    "duration": 228,
+    "albumTitle": "The Reason",
+    "year": "2003"
+  },
+  {
+    "id": 1055603,
+    "titleExecutorFull": "Anberlin",
+    "titleTrack": "The Feel Good Drag",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/7/3/6/8/e973685ce0f7d86948f17b0dc73f93db.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 1055817,
+    "titleExecutorFull": "Good Charlotte",
+    "titleTrack": "The Anthem",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/5/d/7/c/aa5d7c565d17de96676a9a886ea6b16e.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 1056065,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "Californication",
+    "coverOriginal": "/201307/30a9821426aa31de356945285719cbc2.png",
+    "audiofile": "/201707/28/02b68dd43d2c0a1e89f88accae6ec6a1.mp3",
+    "duration": 327,
+    "albumTitle": "Californication",
+    "year": "1999"
+  },
+  {
+    "id": 1055884,
+    "titleExecutorFull": "Kings Of Leon",
+    "titleTrack": "Sex On Fire",
+    "coverOriginal": "/201307/76a53546b567e336d6d6b7a2ae5f6b4c.jpg",
+    "audiofile": "/201806/26/b8c946aa5fe2827d4fcd8d702f040daf.mp3",
+    "duration": 202,
+    "albumTitle": "Only By The Night",
+    "year": "2008"
+  },
+  {
+    "id": 1056034,
+    "titleExecutorFull": "Paramore",
+    "titleTrack": "Misery Business",
+    "coverOriginal": "/201309/37fd8c1abad2f1c1ac1a3b06189bb463.jpg",
+    "audiofile": "/201309/6e092b0a27592c81e8bab7bca8951684.mp3",
+    "duration": 209,
+    "albumTitle": "Riot!",
+    "year": "2007"
+  },
+  {
+    "id": 1055878,
+    "titleExecutorFull": "Jimmy Eat World",
+    "titleTrack": "Work",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/8/4/0/0/6/484006e0a4790185714b8e630353223c.png",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 1056029,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Time And Time Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/6/a/4/1/496a41a7908f76a9da5f7e915b1ad8c5.png",
+    "audiofile": "",
+    "duration": 178
+  },
+  {
+    "id": 965390,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Crawling",
+    "coverOriginal": "/201406/a4246e766122254f8dd6ec6de53a56ea.png",
+    "audiofile": "/201406/4460d8b5bd6281da09d179bfe5699d9f.mp3",
+    "duration": 203,
+    "albumTitle": "Hybrid Theory",
+    "year": "2000"
+  },
+  {
+    "id": 958752,
+    "titleExecutorFull": "Kings Of Leon",
+    "titleTrack": "Use Somebody",
+    "coverOriginal": "/201307/76a53546b567e336d6d6b7a2ae5f6b4c.jpg",
+    "audiofile": "/201806/26/7d0612bd1c65506f6d13ac9652e26590.mp3",
+    "duration": 229,
+    "albumTitle": "Only By The Night",
+    "year": "2008"
+  },
+  {
+    "id": 1056142,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "Still Waiting",
+    "coverOriginal": "/201804/15/48827c3544ba32a3ce55230e7ed866e5.jpeg",
+    "audiofile": "/201805/21/bf343f5c573a84a598cf2d3f280f3347.mp3",
+    "duration": 157,
+    "albumTitle": "Does This Look Infected?",
+    "year": "2002"
+  },
+  {
+    "id": 1055598,
+    "titleExecutorFull": "All That Remains",
+    "titleTrack": "Two Weeks",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/3/d/8/7/c43d87ae6846702887542448381b7153.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 1055615,
+    "titleExecutorFull": "Beatles Styles Uk Rock",
+    "titleTrack": "I Bet You Look Good On The Dancefloor",
+    "coverOriginal": "/201903/11/ce03809f40ff2f80b261aebb9f2f8d5a.jpeg",
+    "audiofile": "/201903/11/4ceaf825b29a4efd3fd29a1e3dfa3cad.mp3",
+    "duration": 244,
+    "albumTitle": "Beatles Style Uk Rock",
+    "year": "2012"
+  },
+  {
+    "id": 1055751,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Voices",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/e/f/c/f/fdefcf002d3e41d4df64c9bcca56acdc.png",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 594266,
+    "titleExecutorFull": "Lifehouse",
+    "titleTrack": "Hanging By A Moment",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/e/2/8/e/84e28ee55c8077dfba8f7a814932368c.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 1055963,
+    "titleExecutorFull": "Mudvayne",
+    "titleTrack": "Not Falling",
+    "coverOriginal": "/201811/46/106b22c289f6dd00618f1e4c3fd95e82.jpeg",
+    "audiofile": "/201811/46/ae9290e190a34ff55f5113f32ed4324d.mp3",
+    "duration": 240,
+    "albumTitle": "Not Falling",
+    "year": "2002"
+  },
+  {
+    "id": 1055753,
+    "titleExecutorFull": "Drowning Pool",
+    "titleTrack": "Bodies",
+    "coverOriginal": "/201803/12/4fb8d0a1e8803899fc707bc4cc50d370.jpeg",
+    "audiofile": "/201805/21/34216029aca9e07f45eede9ade41f9b8.mp3",
+    "duration": 199,
+    "albumTitle": "Sinner",
+    "year": "2001"
+  },
+  {
+    "id": 1055944,
+    "titleExecutorFull": "Metallica",
+    "titleTrack": "Frantic",
+    "coverOriginal": "/201406/a4bd9296055b840e93a9caa449bf9455.jpg",
+    "audiofile": "/201406/06bd6949067015c87e7fe6a908202bbd.mp3",
+    "duration": 346,
+    "albumTitle": "St. Anger",
+    "year": "2003"
+  },
+  {
+    "id": 1056204,
+    "titleExecutorFull": "The White Stripes",
+    "titleTrack": "Seven Nation Army",
+    "coverOriginal": "/201803/12/7af6bc1a7f0e17156cdda40d0b8a0faf.jpeg",
+    "audiofile": "/201803/12/45ec3a02549da27baa7c2a552a04f133.mp3",
+    "duration": 229,
+    "albumTitle": "Elephant",
+    "year": "2003"
+  },
+  {
+    "id": 1055621,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "I Am The Highway",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/f/4/8/7/2ef487c9b0143751fe834b333503900a.jpg",
+    "audiofile": "",
+    "duration": 338
+  },
+  {
+    "id": 1023408,
+    "titleExecutorFull": "The Strokes",
+    "titleTrack": "Last Nite",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/2/0/e/8/bb20e813d3009d27026622ba160264bb.png",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 959043,
+    "titleExecutorFull": "The Killers",
+    "titleTrack": "Somebody Told Me",
+    "coverOriginal": "/201212/f79e1eb9875c99d77dfe4f4885195cc5.png",
+    "audiofile": "/201803/12/6f1a7e7c8fc2f1b0fc45cb0828f3140e.mp3",
+    "duration": 194,
+    "albumTitle": "Somebody Told Me",
+    "year": "2005"
+  },
+  {
+    "id": 1049784,
+    "titleExecutorFull": "The Calling",
+    "titleTrack": "Wherever You Will Go",
+    "coverOriginal": "/201804/17/c137d3d1a953f9781764bc7a1d3d298c.jpeg",
+    "audiofile": "/201804/17/e4412c55c411e7cf3075f51a2737d886.mp3",
+    "duration": 203,
+    "albumTitle": "Camino Palmero",
+    "year": "2001"
+  },
+  {
+    "id": 1055602,
+    "titleExecutorFull": "Anberlin",
+    "titleTrack": "Breaking",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/b/3/e/9/0fb3e94b7c8c383ca770aa67a10433a4.png",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 1056179,
+    "titleExecutorFull": "The Killers",
+    "titleTrack": "Smile Like You Mean It",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/e/9/e/e/bce9eecaaeaf65c733c56116c7c7297a.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 1056023,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Broken Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/1/6/3/d/58163d755b87ccf9f1c893fc6b233bca.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 1055660,
+    "titleExecutorFull": "Breaking Benjamin",
+    "titleTrack": "So Cold",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/4/1/0/7/804107c1e648836357d06f6012ed0572.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 1055764,
+    "titleExecutorFull": "Fall Out Boy",
+    "titleTrack": "A Little Less Sixteen Candles, A Little More 'Touch Me'",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/1/7/4/4/641744a4faa239ab1e645c41202e0bbb.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 1055599,
+    "titleExecutorFull": "American Hi-Fi",
+    "titleTrack": "Flavor Of The Weak",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/9/5/6/4/20956496816a5dcf64b645ecc330aa12.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 2833623,
+    "titleExecutorFull": "Slipknot",
+    "titleTrack": "Dead Memories",
+    "coverOriginal": "/201406/f9ada2b10504b4da99faf86a5c260c19.jpg",
+    "audiofile": "/201406/0e2e86ef48d8d99c630b0b696c676935.mp3",
+    "duration": 265,
+    "albumTitle": "All Hope Is Gone",
+    "year": "2008"
+  },
+  {
+    "id": 1055760,
+    "titleExecutorFull": "Evanescence",
+    "titleTrack": "Lithium",
+    "coverOriginal": "/201311/b886c65b9d8e516203b6ccd7bb98db01.jpg",
+    "audiofile": "/201311/2eb8405de891f6465be76cb89831c12b.mp3",
+    "duration": 218,
+    "albumTitle": " The Open Door",
+    "year": "2006"
+  },
+  {
+    "id": 1056231,
+    "titleExecutorFull": "Trapt",
+    "titleTrack": "Waiting",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/9/e/b/3/6f9eb3babd9a66a103fb674289450702.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 1055658,
+    "titleExecutorFull": "Breaking Benjamin",
+    "titleTrack": "I Will Not Bow",
+    "coverOriginal": "/201805/21/7d6f3ed009cb996af2f729e7a4663af7.jpeg",
+    "audiofile": "/201805/21/111d728d2c9caad013b17774bd3921fb.mp3",
+    "duration": 214,
+    "albumTitle": "Dear Agony",
+    "year": "2009"
+  },
+  {
+    "id": 1055995,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Rockstar",
+    "coverOriginal": "/201410/ac980b6377e893b32a6cf8caf9b002cc.jpg",
+    "audiofile": "/201410/4d679dd76ec89a3cb8ad5af748722841.mp3",
+    "duration": 250,
+    "albumTitle": "All the Right Reasons",
+    "year": "2005"
+  },
+  {
+    "id": 1056041,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Light Years",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/d/2/9/b/6cd29baa95c8c84193c644e100591fed.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 1056055,
+    "titleExecutorFull": "Queens Of The Stone Age",
+    "titleTrack": "No One Knows",
+    "coverOriginal": "/201805/20/6e13fc7e32fbcc47256e195f4fa5119c.jpeg",
+    "audiofile": "/201805/20/50e73cd1bddefaff6b47454a9ee3984e.mp3",
+    "duration": 253,
+    "albumTitle": "Songs For The Deaf",
+    "year": "2002"
+  },
+  {
+    "id": 1055641,
+    "titleExecutorFull": "Blindside",
+    "titleTrack": "Pitiful",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/7/6/7/6/d87676b433f5d71b40adfe37e20be5d7.png",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 1056083,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Fake It",
+    "coverOriginal": "/201311/b6cafa3f36d7a74057808035885abda9.jpg",
+    "audiofile": "/201805/21/3aa9939a297c329f4ebc070101b8a36e.mp3",
+    "duration": 190,
+    "albumTitle": "Finding Beauty In Negative Spaces",
+    "year": "2007"
+  },
+  {
+    "id": 662832,
+    "titleExecutorFull": "Alter Bridge",
+    "titleTrack": "Before Tomorrow Comes",
+    "coverOriginal": "/201805/21/cdf7b10a5f0f203d785b22a7dbd1dd48.jpeg",
+    "audiofile": "/201805/21/410d0ffafca368fb71b7f7e0ebd59cae.mp3",
+    "duration": 244,
+    "albumTitle": "Blackbird",
+    "year": "2007"
+  },
+  {
+    "id": 1055789,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Times Like These",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/e/5/f/8/a2e5f8364a43a5c9d2086098b144db6d.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 1055801,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Awake",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/e/b/b/2/4/0ebb2423765e21a901852db7d7466300.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 1055812,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "The Enemy",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/6/5/d/4/5865d4963b6592f090518b9e9d3d4e3d.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 1055830,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Wake Me Up When September Ends",
+    "coverOriginal": "/201311/e2cc330ec2a05ba5b89d3684e5522cf1.jpg",
+    "audiofile": "/201803/12/b60e3fb552df590186d2f1c84abdd275.mp3",
+    "duration": 276,
+    "albumTitle": "American Idiot",
+    "year": "2004"
+  },
+  {
+    "id": 1055655,
+    "titleExecutorFull": "Bowling for Soup",
+    "titleTrack": "1985",
+    "coverOriginal": "/201805/21/15f6161896b61a289d3153468421d1f8.jpeg",
+    "audiofile": "/201805/21/4baefe00b596f179f05de5fb037eaa1d.mp3",
+    "duration": 192,
+    "albumTitle": "A Hangover You Don't Deserve",
+    "year": "2004"
+  },
+  {
+    "id": 1055567,
+    "titleExecutorFull": "30 Seconds To Mars",
+    "titleTrack": "From Yesterday",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/5/4/2/e/bd542e8c9e8eaacd997ae3e9c9be0a6a.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 1055897,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Y'all Want A Single",
+    "coverOriginal": "/201803/12/0363fa2bba6051f34af9e4fac07729ab.jpeg",
+    "audiofile": "/201803/12/9a122efe82391ad4e55b49d672daa9c7.mp3",
+    "duration": 197,
+    "albumTitle": "The Essential Korn",
+    "year": "2011"
+  },
+  {
+    "id": 1055933,
+    "titleExecutorFull": "Lostprophets",
+    "titleTrack": "Rooftops (A Liberation Broadcast)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/4/8/6/e/9e486ec033b8a4308cb564b7229d5c10.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 1055779,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Best Of You",
+    "coverOriginal": "/201805/21/d89d6004c70c58b1aefdeb47956a1726.jpeg",
+    "audiofile": "/201805/21/bf09f9f762fd29cb0f89dc5a58e553b9.mp3",
+    "duration": 253,
+    "albumTitle": "In Your Honor",
+    "year": "2005"
+  },
+  {
+    "id": 1056127,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "Price To Play",
+    "coverOriginal": "/201805/21/916432076dde602d4d4ac8718d002397.jpeg",
+    "audiofile": "/201805/21/77ca94a2e7f44150a36896e614771502.mp3",
+    "duration": 214,
+    "albumTitle": "14 Shades Of Grey",
+    "year": "2003"
+  },
+  {
+    "id": 1056200,
+    "titleExecutorFull": "The White Stripes",
+    "titleTrack": "Dead Leaves And The Dirty Ground",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/7/7/7/c/f/b777cfa6a88ff078a76b845e56a2c829.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 1056100,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "Burning Bright",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/3/a/8/3/973a83cd9bdadfd6c51b77f59f550a3f.png",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 1056082,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Broken",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/1/3/2/e/31132e0c1153234bd7c45dd430caefd7.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 1056144,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "With Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/3/7/4/b/7/3374b7e6573bdf4046f5ffe02fc73c23.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 1055711,
+    "titleExecutorFull": "Daughtry",
+    "titleTrack": "It's Not Over",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/9/5/f/0/af95f0aca73d0c5320c3d8459edaafab.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 1055555,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Be Like That",
+    "coverOriginal": "/201407/9302157624ccf6adac1d830a9fe01736.jpg",
+    "audiofile": "/201407/fda230cdbd793249f36b8b89f102899d.mp3",
+    "duration": 263,
+    "albumTitle": "The Better Life",
+    "year": "2000"
+  },
+  {
+    "id": 1056104,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "I Dare You",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/f/8/f/f/3/8f8ff39b1cf1a3aba66bd5805291b1c3.png",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 1055894,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Thoughtless",
+    "coverOriginal": "/201410/1dca9597161f192b6c73afe1c845102e.jpeg",
+    "audiofile": "/201410/1979246c88e02d67f879c5eaf7acdf8a.mp3",
+    "duration": 271,
+    "albumTitle": "Untouchables",
+    "year": "2002"
+  },
+  {
+    "id": 594604,
+    "titleExecutorFull": "Nine Days",
+    "titleTrack": "Absolutely (Story of a Girl)",
+    "coverOriginal": "/202202/07/1bedadd5307da5df45dd23eef0d98fc1.jpeg",
+    "audiofile": "/202202/07/adad6cdfda7a8ab9a7f7d16be9821b2d.mp3",
+    "duration": 187,
+    "albumTitle": "The Madding Crowd",
+    "year": "2000"
+  },
+  {
+    "id": 1055765,
+    "titleExecutorFull": "Fall Out Boy",
+    "titleTrack": "Dance, Dance",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/1/7/4/4/641744a4faa239ab1e645c41202e0bbb.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 1055905,
+    "titleExecutorFull": "Limp Bizkit",
+    "titleTrack": "Boiler",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/1/e/a/4/f41ea4c458ba227756e5456d625c1184.png",
+    "audiofile": "",
+    "duration": 355
+  },
+  {
+    "id": 1055581,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Rock 'n Roll Train",
+    "coverOriginal": "/201611/45/5c85bcf638b09e6010b40a7e6800f229.jpg",
+    "audiofile": "/201611/45/d64d24fcb6fe6ab381752a125a341930.mp3",
+    "duration": 258,
+    "albumTitle": "Black Ice",
+    "year": "2008"
+  },
+  {
+    "id": 616085,
+    "titleExecutorFull": "OK Go",
+    "titleTrack": "Get Over It",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/a/f/5/c/28af5c2b85d558d429729bd77b35d03f.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 1055662,
+    "titleExecutorFull": "Breaking Benjamin",
+    "titleTrack": "Until The End",
+    "coverOriginal": "/201805/21/687d6099a5c6fec8aa4aab7db0fc9cc1.jpeg",
+    "audiofile": "/201805/21/8ae435bda122942da34abf04db1927a0.mp3",
+    "duration": 249,
+    "albumTitle": "Phobia",
+    "year": "2006"
+  },
+  {
+    "id": 1055669,
+    "titleExecutorFull": "Bullet For My Valentine",
+    "titleTrack": "Scream Aim Fire",
+    "coverOriginal": "/201805/21/1f2f82122adbd54a0d06c7abe00d6498.jpeg",
+    "audiofile": "/201805/21/8257346b67c59d93dc7596e699d6f91c.mp3",
+    "duration": 303,
+    "albumTitle": "Temper Temper",
+    "year": "2013"
+  },
+  {
+    "id": 958406,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "When I'm Gone",
+    "coverOriginal": "/201407/f47ebba70e7559a871b1a1f984cadc0b.jpg",
+    "audiofile": "/201407/c9ea1f5715c671cc13f718f8ff51ca3d.mp3",
+    "duration": 255,
+    "albumTitle": "Away From The Sun",
+    "year": "2002"
+  },
+  {
+    "id": 1055777,
+    "titleExecutorFull": "Flyleaf",
+    "titleTrack": "I'm So Sick",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/3/c/a/7/a03ca74afe2725670924604332b6f92e.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 665953,
+    "titleExecutorFull": "Fall Out Boy",
+    "titleTrack": "I Don't Care",
+    "coverOriginal": "/201307/2e283ef07230ae6dc02d467ee28b8e19.jpg",
+    "audiofile": "/201804/17/3fb228cebdc57e363a7408ae45448d8a.mp3",
+    "duration": 214,
+    "albumTitle": "Folie a Deux",
+    "year": "2008"
+  },
+  {
+    "id": 1055675,
+    "titleExecutorFull": "Chevelle",
+    "titleTrack": "Jars",
+    "coverOriginal": "/201805/21/64a99f878e9edd823af4d3d127b263d3.jpeg",
+    "audiofile": "/201805/21/5629640408c07b99ffecf2a6b3062000.mp3",
+    "duration": 198,
+    "albumTitle": "Sci-Fi Crimes",
+    "year": "2009"
+  },
+  {
+    "id": 958910,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Scars",
+    "coverOriginal": "/201805/21/58e678a6b6261b04fd3044c11b372c8d.jpeg",
+    "audiofile": "/201805/21/040a3c6e681d49d603cdb9211fb8c19f.mp3",
+    "duration": 204,
+    "albumTitle": "Scars",
+    "year": "2004"
+  },
+  {
+    "id": 1055863,
+    "titleExecutorFull": "Jack Johnson",
+    "titleTrack": "Sitting, Waiting, Wishing",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/b/2/d/b/76b2dbfb5d8cc5575b283e2a1aa0a3f8.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 1055550,
+    "titleExecutorFull": "10 Years",
+    "titleTrack": "Actions & Motives",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/4/6/c/4/4046c49f49a60227ccaade6a3f1eed2d.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 1055839,
+    "titleExecutorFull": "Hinder",
+    "titleTrack": "How Long",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/1/d/4/b/7/71d4b7ceca57ef913c08f0a37256f615.png",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 1056053,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "We Don't Have To Look Back Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/3/a/a/f/f/f3aaffa3fbccb8fd487b52ffb0aebe35.png",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 1055971,
+    "titleExecutorFull": "Beatles Styles Uk Rock",
+    "titleTrack": "Time Is Running Out",
+    "coverOriginal": "/201903/11/ce03809f40ff2f80b261aebb9f2f8d5a.jpeg",
+    "audiofile": "/201903/11/a7bc0b94a6bb423c46e01bbf5d0d44ea.mp3",
+    "duration": 228,
+    "albumTitle": "Beatles Style Uk Rock",
+    "year": "2012"
+  },
+  {
+    "id": 599268,
+    "titleExecutorFull": "The Goo Goo Dolls",
+    "titleTrack": "Here Is Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/6/b/9/4/136b948c261acdb91daaa302411df43f.png",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 1056068,
+    "titleExecutorFull": "Revis",
+    "titleTrack": "Caught In The Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/b/5/d/f/8/3b5df87d110749ad29da746702c00213.png",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 1055672,
+    "titleExecutorFull": "Chad Kroeger feat. Josey Scott",
+    "titleTrack": "Hero",
+    "coverOriginal": "/201805/19/60d49270cf94a14afa6e7d6c7d12fbfd.jpeg",
+    "audiofile": "/201805/19/79421cab6ae3672fc61c6c90166bf10c.mp3",
+    "duration": 187,
+    "albumTitle": "Hero",
+    "year": "2003"
+  },
+  {
+    "id": 1023312,
+    "titleExecutorFull": "Snow Patrol",
+    "titleTrack": "Run",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/a/3/3/b/d/5a33bd15fbaf84692d1af1bb2ee1caec.jpg",
+    "audiofile": "",
+    "duration": 359
+  },
+  {
+    "id": 1055620,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Doesn't Remind Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/8/9/5/e/0b895e0b2c9c9a6b8c02a9b10836c6b5.png",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 1055667,
+    "titleExecutorFull": "Bullet For My Valentine",
+    "titleTrack": "Hearts Burst Into Fire",
+    "coverOriginal": "/201802/06/0fe8c78d7ee1ea070d576b8eab1e83eb.jpg",
+    "audiofile": "/201802/06/dc9a9e0c20fb1c3d0936d40c7ccc4e24.mp3",
+    "duration": 298,
+    "albumTitle": "Scream Aim Fire (Deluxe Edition)",
+    "year": "2008"
+  },
+  {
+    "id": 1055924,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Papercut",
+    "coverOriginal": "/201406/a4246e766122254f8dd6ec6de53a56ea.png",
+    "audiofile": "/201406/d2c9158a00ce368d4da71d9388accef5.mp3",
+    "duration": 184,
+    "albumTitle": "Hybrid Theory",
+    "year": "2000"
+  },
+  {
+    "id": 1055776,
+    "titleExecutorFull": "Flyleaf",
+    "titleTrack": "Fully Alive",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/3/c/a/7/a03ca74afe2725670924604332b6f92e.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 1055609,
+    "titleExecutorFull": "Apocalyptica",
+    "titleTrack": "I'm Not Jesus",
+    "coverOriginal": "/201708/34/ac8c19097e14c648adc58c895a892c6b.jpeg",
+    "audiofile": "/201708/34/ef928e06f6fa62ed8b192a8780589526.mp3",
+    "duration": 211,
+    "albumTitle": "I'm Not Jesus",
+    "year": "2007"
+  },
+  {
+    "id": 1055746,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Remember",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/6/8/a/9/c368a9670d93abeede12044a8afee989.png",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 1056249,
+    "titleExecutorFull": "Weezer",
+    "titleTrack": "Beverly Hills",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/6/5/7/4/2e65748272a7a4597b3feb3e3ff86bc3.png",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 1056074,
+    "titleExecutorFull": "Rob Zombie",
+    "titleTrack": "Never Gonna Stop (The Red Red Kroovy)",
+    "coverOriginal": "/201805/21/de4ebeae36a41c2cc8ca90a1955b1a7c.jpeg",
+    "audiofile": "/201805/21/313a5d5b2f8426c345e4d7c08fbe0222.mp3",
+    "duration": 188,
+    "albumTitle": "Past, Present & Future",
+    "year": "2003"
+  },
+  {
+    "id": 1056103,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "Heroes",
+    "coverOriginal": "/201805/21/dac55890a3845ec25f602c0658052b93.jpeg",
+    "audiofile": "/201805/21/a23c51db1c60ec67a3b15ab8b8db9e45.mp3",
+    "duration": 201,
+    "albumTitle": "The Studio Album Collection",
+    "year": "2013"
+  },
+  {
+    "id": 1056166,
+    "titleExecutorFull": "The Bravery",
+    "titleTrack": "Believe",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/e/7/f/5/dae7f52b3b795e5bd3e936866886bcdf.png",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 1056069,
+    "titleExecutorFull": "Rise Against",
+    "titleTrack": "Prayer Of The Refugee",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/f/9/0/7/01f907486a7d593e3a67061286a0ad3d.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 1056036,
+    "titleExecutorFull": "Paramore",
+    "titleTrack": "That's What You Get",
+    "coverOriginal": "/201309/37fd8c1abad2f1c1ac1a3b06189bb463.jpg",
+    "audiofile": "/201805/21/6e550eee7fc60e789547b0e6ad7a51d1.mp3",
+    "duration": 216,
+    "albumTitle": "Riot!",
+    "year": "2007"
+  },
+  {
+    "id": 1055949,
+    "titleExecutorFull": "Metallica",
+    "titleTrack": "The Day That Never Comes",
+    "coverOriginal": "/201406/41e505800050b013b9574175f5eb19e1.png",
+    "audiofile": "/201406/7c7b4af2a1008c5f4f1e2be2cfde44ce.mp3",
+    "duration": 472,
+    "albumTitle": "Death Magnetic",
+    "year": "2008"
+  },
+  {
+    "id": 1055622,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Like A Stone",
+    "coverOriginal": "/201804/16/a432a5a1fac36424aa0074225bd9bc0d.jpeg",
+    "audiofile": "/201804/16/6765736d91da4fc0143e223e32f29a8a.mp3",
+    "duration": 290,
+    "albumTitle": "Audioslave",
+    "year": "2002"
+  },
+  {
+    "id": 1056151,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "Aerials",
+    "coverOriginal": "/201805/21/909cd039d44763c3cecdc28281ee7054.jpeg",
+    "audiofile": "/201805/21/e97ab21a98c64ea2ba22c4b81ce100c7.mp3",
+    "duration": 230,
+    "albumTitle": "Toxicity",
+    "year": "2001"
+  },
+  {
+    "id": 1056153,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "Chop Suey!",
+    "coverOriginal": "/201805/21/909cd039d44763c3cecdc28281ee7054.jpeg",
+    "audiofile": "/201805/21/7be16724ce8ca3a9f43d1930840463ef.mp3",
+    "duration": 208,
+    "albumTitle": "Toxicity",
+    "year": "2001"
+  },
+  {
+    "id": 617885,
+    "titleExecutorFull": "Kasabian",
+    "titleTrack": "Club Foot",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/5/f/f/9/495ff96aa2ade83ffd965215f1d6423d.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 1055868,
+    "titleExecutorFull": "Jet",
+    "titleTrack": "Cold Hard Bitch",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/3/2/1/0/eb321099779ff94185e76a33fe7c5eac.png",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 1056188,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "Original Prankster",
+    "coverOriginal": "/201803/12/046cbd555adfbfd973c62a82a005321b.jpeg",
+    "audiofile": "/201803/12/b555dc1129c7b71f415db9b4548e440d.mp3",
+    "duration": 219,
+    "albumTitle": "Greatest Hits",
+    "year": "2005"
+  },
+  {
+    "id": 1055831,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Warning",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/5/6/f/a/fb56fa163f59eda0bf4cf79640829192.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 1055819,
+    "titleExecutorFull": "Gorillaz",
+    "titleTrack": "Clint Eastwood",
+    "coverOriginal": "/202406/24/506ca75effa3a7bb5b40b703f70bf524.webp",
+    "audiofile": "/201802/06/ff49cbd1e3f7966eed8f24d415a02e89.mp3",
+    "duration": 346,
+    "albumTitle": "Clint Eastwood (Maxi)",
+    "year": "2001"
+  },
+  {
+    "id": 1056088,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "The Gift",
+    "coverOriginal": "/201311/3f012d85e4f735c0b0bbd418c35e29ac.jpg",
+    "audiofile": "/201805/21/511ac7f63e00e8a319e9bc27f01034a3.mp3",
+    "duration": 260,
+    "albumTitle": "Karma And Effect",
+    "year": "2005"
+  },
+  {
+    "id": 1056167,
+    "titleExecutorFull": "The Calling",
+    "titleTrack": "Adrienne",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/1/3/a/d/b/913adb00f4dcde1f4551a787516b1491.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 1056018,
+    "titleExecutorFull": "P.O.D.",
+    "titleTrack": "Sleeping Awake",
+    "coverOriginal": "/201805/21/71bdb81d04973fae3e50780312679266.jpeg",
+    "audiofile": "/201805/21/108e577e862cd0d346b72f939327763d.mp3",
+    "duration": 199,
+    "albumTitle": "Sleeping Awake",
+    "year": "2003"
+  },
+  {
+    "id": 1055874,
+    "titleExecutorFull": "Jimmy Eat World",
+    "titleTrack": "Futures",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/3/2/f/e/f/332fefcdbce171a535b7c751c038b4c5.png",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 1055587,
+    "titleExecutorFull": "AFI",
+    "titleTrack": "Leaving Song, Pt. 2",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/a/e/2/5/e2ae254086227c95dcf1d03c49e68156.png",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 1055773,
+    "titleExecutorFull": "Flyleaf",
+    "titleTrack": "Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/a/0/8/5/dba0852ed9ec112928c488e95d30628b.jpg",
+    "audiofile": "",
+    "duration": 184
+  },
+  {
+    "id": 1055713,
+    "titleExecutorFull": "Daughtry",
+    "titleTrack": "What About Now",
+    "coverOriginal": "/201803/12/704fb5cb3fcf6dc38acba21174aaa046.jpeg",
+    "audiofile": "/201803/12/a714fcde381edd074ee632a645d772e7.mp3",
+    "duration": 248,
+    "albumTitle": "Daughtry",
+    "year": "2006"
+  },
+  {
+    "id": 1056011,
+    "titleExecutorFull": "8 Mirrors",
+    "titleTrack": "Alive",
+    "coverOriginal": "/201802/08/48124130385998240e167178902d7572.jpeg",
+    "audiofile": "/201802/08/eae90db47911aacfefee9dd14deae155.mp3",
+    "duration": 376,
+    "albumTitle": "Alive",
+    "year": "2015"
+  },
+  {
+    "id": 1055674,
+    "titleExecutorFull": "Chevelle",
+    "titleTrack": "I Get It",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/2/0/c/b/7d20cbaa5b85b35e53b3c1de695152e8.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 1055577,
+    "titleExecutorFull": "A Perfect Circle",
+    "titleTrack": "Passive",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/5/8/7/4/00587401c6439be1ef125abe60be5001.png",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 1023416,
+    "titleExecutorFull": "The Used",
+    "titleTrack": "The Bird And The Worm",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/6/5/b/2/b465b2a58938b078b10442414e42f9f1.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 1056085,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Gasoline",
+    "coverOriginal": "/201311/335a7fa7568031236515cc28cdf3d9e1.jpg",
+    "audiofile": "/201709/37/44ea290761c99ff1326e5658e55219cb.mp3",
+    "duration": 166,
+    "albumTitle": "Disclaimer",
+    "year": "2002"
+  },
+  {
+    "id": 1055790,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Wheels",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/4/5/0/e/c3450e524aabe3aa839a73711e603e7d.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 1055876,
+    "titleExecutorFull": "Jimmy Eat World",
+    "titleTrack": "Sweetness",
+    "coverOriginal": "/201703/11/d32e90700261bb99ba72b8dfca587dd3.jpg",
+    "audiofile": "/201703/11/8cb091d6e20c32a9036922acb7756c24.mp3",
+    "duration": 214,
+    "albumTitle": "Bleed American",
+    "year": "2001"
+  },
+  {
+    "id": 1055848,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "Out Of Control",
+    "coverOriginal": "/201608/33/4f5986cbb9edacb3906d6118ed741291.jpg",
+    "audiofile": "/201608/33/7c8de2419d2e8250518b011d101a1b0a.mp3",
+    "duration": 161,
+    "albumTitle": "The Reason",
+    "year": "2003"
+  },
+  {
+    "id": 1055592,
+    "titleExecutorFull": "Against Me!",
+    "titleTrack": "Thrash Unreal",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/8/b/a/b/8d8bab5de7ed13bc7e9c867314fb2442.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 1055795,
+    "titleExecutorFull": "Fuel",
+    "titleTrack": "Bad Day",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/d/8/0/6/42d806a21c46f133aa1d6947cb38bd8e.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 1056181,
+    "titleExecutorFull": "The Killers",
+    "titleTrack": "When You Were Young",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/5/a/c/1/8/c5ac18e561425908bb5142bfc79dbd44.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 1055606,
+    "titleExecutorFull": "Angels & Airwaves & Airwave",
+    "titleTrack": "Secret Crowds",
+    "coverOriginal": "/201805/21/552edd1c3fa90c31ecda64da57480680.jpeg",
+    "audiofile": "/201805/21/fa6118d3c131dedced5129c3db589d28.mp3",
+    "duration": 302,
+    "albumTitle": "I-Empire Promo",
+    "year": "2007"
+  },
+  {
+    "id": 1055701,
+    "titleExecutorFull": "Creed (Rock Band)",
+    "titleTrack": "My Sacrifice",
+    "coverOriginal": "/201703/10/133f61de51504d9837dd522d400f3a5e.jpg",
+    "audiofile": "/201703/10/e5ddaeba17ae53ab91d746b2945d6c3e.mp3",
+    "duration": 283,
+    "albumTitle": "Weathered",
+    "year": "2001"
+  },
+  {
+    "id": 596009,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "Tell Me Baby",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/b/3/3/2/c1b33241883e0234086b6407d6853563.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 1056162,
+    "titleExecutorFull": "Taproot",
+    "titleTrack": "Calling",
+    "coverOriginal": "/201805/21/90cdd04b9c4e1716a01a92ecc62c8b9f.jpeg",
+    "audiofile": "/201805/21/ce7227a7bcf09b386f8084d662fccd75.mp3",
+    "duration": 228,
+    "albumTitle": "Blue-Sky Research",
+    "year": "2005"
+  },
+  {
+    "id": 1055978,
+    "titleExecutorFull": "My Chemical Romance",
+    "titleTrack": "Welcome To The Black Parade",
+    "coverOriginal": "/201805/21/d9a4bc60ea3b243ac94f0b6c38a3cf05.jpeg",
+    "audiofile": "/201805/21/e0a22b615728d95c59e4e01ab891663f.mp3",
+    "duration": 307,
+    "albumTitle": "The Black Parade",
+    "year": "2006"
+  },
+  {
+    "id": 1055752,
+    "titleExecutorFull": "Drowning Pool",
+    "titleTrack": "37 Stitches",
+    "coverOriginal": "/201805/21/7ec19f3dba615cc226e8eac8dc0c94fe.jpeg",
+    "audiofile": "/201805/21/2712b648efa4f1a8ad051482b14f2f3c.mp3",
+    "duration": 221,
+    "albumTitle": "Full Circle",
+    "year": "2007"
+  },
+  {
+    "id": 1056054,
+    "titleExecutorFull": "Queens Of The Stone Age",
+    "titleTrack": "Little Sister",
+    "coverOriginal": "/201806/26/84779ae0a415e850e0becd971a6f4081.jpeg",
+    "audiofile": "/201806/26/f0f1634315eb66c78b5e0cb8304362df.mp3",
+    "duration": 173,
+    "albumTitle": "Lullabies To Paralyze",
+    "year": "2005"
+  },
+  {
+    "id": 959017,
+    "titleExecutorFull": "The Airborne Toxic Event",
+    "titleTrack": "Sometime Around Midnight",
+    "coverOriginal": "/201805/19/89c73893f89e44c510511a55df11bac0.jpeg",
+    "audiofile": "/201805/19/d875948c7940560d5e169eea1d8fc0f3.mp3",
+    "duration": 298,
+    "albumTitle": "The Airborne Toxic Event",
+    "year": "2009"
+  },
+  {
+    "id": 1055965,
+    "titleExecutorFull": "Muse",
+    "titleTrack": "Hysteria",
+    "coverOriginal": "/201303/63fe2649eb38dcc70a3933b54b771a47.jpg",
+    "audiofile": "/201708/33/c0c7c23811636213cae39ceadbca6e6a.mp3",
+    "duration": 223,
+    "albumTitle": "Absolution",
+    "year": "2001"
+  },
+  {
+    "id": 1056226,
+    "titleExecutorFull": "Tool",
+    "titleTrack": "Schism",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/9/7/9/5/299795ebcb8272d22a34a21682781819.jpg",
+    "audiofile": "",
+    "duration": 408
+  },
+  {
+    "id": 1055761,
+    "titleExecutorFull": "Katra",
+    "titleTrack": "Promise",
+    "coverOriginal": "/202010/44/f51669a5309dbf2231da471cd60bd64c.jpeg",
+    "audiofile": "/202010/44/1a50105e66b8fa6ad33984f7dd7c4a46.mp3",
+    "duration": 258,
+    "albumTitle": "Shades Of Goth: Submissive Edition",
+    "year": "2013"
+  },
+  {
+    "id": 1055781,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "DOA",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/f/a/1/3/85fa13f4be35d45244f839bf358f9711.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 1027703,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "Save Me",
+    "coverOriginal": "/201805/21/0ccf37bf6b539dcc7b6394ca251f4232.jpeg",
+    "audiofile": "/201805/21/1d62a9f84c112eeb56ef2eb8af9ffe4f.mp3",
+    "duration": 208,
+    "albumTitle": "Save MeOnline Single",
+    "year": "2005"
+  },
+  {
+    "id": 1055755,
+    "titleExecutorFull": "Drowning Pool",
+    "titleTrack": "Tear Away",
+    "coverOriginal": "/201805/21/cc5f4fb6ec8aeb6ede1890e6908c1b53.jpeg",
+    "audiofile": "/201805/21/aee331ce28a55beb5e2afc21f2175e5a.mp3",
+    "duration": 266,
+    "albumTitle": "Sinner",
+    "year": "2000"
+  },
+  {
+    "id": 1055698,
+    "titleExecutorFull": "Crazy Town",
+    "titleTrack": "Butterfly",
+    "coverOriginal": "/202406/25/428166477e468b5b9f1e6c1d9c576846.jpg",
+    "audiofile": "/201809/39/66d802cb6494051964a4215ca6d3c81b.mp3",
+    "duration": 210,
+    "albumTitle": "Butterfly",
+    "year": "2001"
+  },
+  {
+    "id": 1023455,
+    "titleExecutorFull": "Wheatus",
+    "titleTrack": "Teenage Dirtbag",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/b/b/9/6/12bb9634ee28047ffb2dd9aedfadf549.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 1056138,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "In Too Deep",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/e/9/3/c/bae93cb7e91c9a17c805444a1abffedd.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 1055785,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Next Year",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/0/e/f/3/670ef3e4c513d4c5a1da41c0249c5699.png",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 1056254,
+    "titleExecutorFull": "Weezer",
+    "titleTrack": "Troublemaker",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/8/6/a/5/7/486a573d2f26cd3cec4e031735f7ae29.png",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 1055757,
+    "titleExecutorFull": "Evanescence",
+    "titleTrack": "Bring Me To Life",
+    "coverOriginal": "/201803/12/fbffca049873089452d1d0d402a31525.jpeg",
+    "audiofile": "/201803/12/c88cc1720f3066d5990462bed13d0123.mp3",
+    "duration": 232,
+    "albumTitle": "Fallen",
+    "year": "2002"
+  },
+  {
+    "id": 1055797,
+    "titleExecutorFull": "Fuel",
+    "titleTrack": "Hemorrhage (In My Hands)",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/d/8/0/6/42d806a21c46f133aa1d6947cb38bd8e.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 1055846,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "Inside Of You",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/9/2/f/0/df92f03ffee525606236818f543ee151.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 1055607,
+    "titleExecutorFull": "Angels & Airwaves",
+    "titleTrack": "The Adventure",
+    "coverOriginal": "/201805/21/9f3a7bc86a4f112c8e10ca1d71f131f5.jpeg",
+    "audiofile": "/201805/21/2cd16872e82da92fadf95753c99ea10a.mp3",
+    "duration": 277,
+    "albumTitle": "We Don't Have To Whisper",
+    "year": "2006"
+  },
+  {
+    "id": 1056147,
+    "titleExecutorFull": "Switchfoot",
+    "titleTrack": "Meant to Live",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/d/0/c/9/6bd0c938cbc3ec60dcb91b327d7a725c.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 1056070,
+    "titleExecutorFull": "Rise Against",
+    "titleTrack": "Re-Education (Through Labor)",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/f/1/0/6/1df10677ad6aca7be2953901261d2b4e.png",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 1055793,
+    "titleExecutorFull": "Franz Ferdinand",
+    "titleTrack": "Take Me Out",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/8/9/e/7/2/089e7272ddb782abbc5571f806a073f9.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 1055625,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Revelations",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/2/e/9/b/2f2e9bc8ef2479d8dd3e9c0d8740f367.png",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 1055782,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Let It Die",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/9/2/9/9/b/19299b60efe9a5581ef98d1435a8c5d6.png",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 1055912,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Faint",
+    "coverOriginal": "/201406/eb68e1f9d99f61ec74576dcc87398d69.jpg",
+    "audiofile": "/201406/1f6bc04a994974e6ce88897d5ab1fec3.mp3",
+    "duration": 160,
+    "albumTitle": "Meteora",
+    "year": "2003"
+  },
+  {
+    "id": 1055787,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Resolve",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/4/3/a/8/7d43a83e13dbadde0064d14a517a80df.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 1055918,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Lying From You",
+    "coverOriginal": "/201406/eb68e1f9d99f61ec74576dcc87398d69.jpg",
+    "audiofile": "/201406/f58c01c9d860727adb054c2bf9801027.mp3",
+    "duration": 174,
+    "albumTitle": "Meteora",
+    "year": "2003"
+  },
+  {
+    "id": 1056257,
+    "titleExecutorFull": "Yellowcard",
+    "titleTrack": "Lights And Sounds",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/5/2/8/9/2652890f892aa822c664263ce8717f4c.png",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 1055927,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "What I've Done",
+    "coverOriginal": "/201406/ef35fddc8d093e2cfe5f37c9bdb4892e.jpg",
+    "audiofile": "/201406/bea00f28766279022f563bf30b8d3ec3.mp3",
+    "duration": 201,
+    "albumTitle": "Minutes to Midnight",
+    "year": "2007"
+  },
+  {
+    "id": 1055611,
+    "titleExecutorFull": "Arctic Monkeys",
+    "titleTrack": "Brianstorm",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/e/d/0/b/a7ed0be1775572fc01c6653479a495e8.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 1056026,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Last Resort",
+    "coverOriginal": "/201805/21/6d49a859565997dd9870ec7f2895e545.jpeg",
+    "audiofile": "/201805/21/434a345ac7405a6e7705ecfce0d15d55.mp3",
+    "duration": 197,
+    "albumTitle": "Last Resort",
+    "year": "2000"
+  },
+  {
+    "id": 1055594,
+    "titleExecutorFull": "Alien Ant Farm",
+    "titleTrack": "Movies",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/5/3/d/6/f/e53d6f28f5b9177f30112dafb1f19427.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 1055926,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Somewhere I Belong",
+    "coverOriginal": "/201406/eb68e1f9d99f61ec74576dcc87398d69.jpg",
+    "audiofile": "/201406/596a46af2dcf8936ade426ebedd96ee5.mp3",
+    "duration": 212,
+    "albumTitle": "Meteora",
+    "year": "2003"
+  },
+  {
+    "id": 1056081,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Breakdown",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/7/2/e/4/9a72e441b99d18179fbf75ce4655b413.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 1055588,
+    "titleExecutorFull": "AFI",
+    "titleTrack": "Love Like Winter",
+    "coverOriginal": "/201409/592f9f1499e8cb2801d5a0e71c4f48d8.jpg",
+    "audiofile": "/201409/3c3d98b7ff25a2911ceb7f2be46b275f.mp3",
+    "duration": 164,
+    "albumTitle": "Decemberunderground ",
+    "year": "2006"
+  },
+  {
+    "id": 2628353,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "Fade",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/a/a/b/b/1caabba99269a4d34e799ebfcf57d990.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 1055756,
+    "titleExecutorFull": "Dust For Life",
+    "titleTrack": "Step Into The Light",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/8/2/2/f/f/2822ff53b4e2120bb33673dd913cc00c.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 1055754,
+    "titleExecutorFull": "Drowning Pool",
+    "titleTrack": "Step Up",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/7/8/4/b/2/1784b272614217bed6c738be004821a4.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 1055881,
+    "titleExecutorFull": "Keane",
+    "titleTrack": "Somewhere Only We Know",
+    "coverOriginal": "/201804/17/ffa3072ab9c3332056afa086fe89c15f.jpeg",
+    "audiofile": "/201812/51/65aa9a6eba73d9065dafca5e657bbf1a.mp3",
+    "duration": 229,
+    "albumTitle": "The Best Of Keane",
+    "year": "2013"
+  },
+  {
+    "id": 1055838,
+    "titleExecutorFull": "Hinder",
+    "titleTrack": "Get Stoned",
+    "coverOriginal": "/201805/21/981cd8dba7582aee49ad44ca61081733.jpeg",
+    "audiofile": "/201805/21/6cf2fd9c72be4603e03a327c2efdf9b8.mp3",
+    "duration": 214,
+    "albumTitle": "Extreme Behavior",
+    "year": "2007"
+  },
+  {
+    "id": 1056049,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Famous",
+    "coverOriginal": "/201805/21/210b74e81d05e88f97da0da5b87e85d8.jpeg",
+    "audiofile": "/201805/21/aa4d2e0ec65d371ffceae3fd8a8d9719.mp3",
+    "duration": 193,
+    "albumTitle": "Famous",
+    "year": "2007"
+  },
+  {
+    "id": 1055815,
+    "titleExecutorFull": "Good Charlotte",
+    "titleTrack": "Lifestyles Of The Rich And Famous",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/5/d/7/c/aa5d7c565d17de96676a9a886ea6b16e.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 1055646,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "First Date",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/b/8/5/1/09b8513e6eefcb6f7b8bf7d2c18adb47.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 1056158,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "Toxicity",
+    "coverOriginal": "/201805/21/909cd039d44763c3cecdc28281ee7054.jpeg",
+    "audiofile": "/201805/21/1f9405c110699fa8100f143e6ddb691a.mp3",
+    "duration": 219,
+    "albumTitle": "Toxicity",
+    "year": "2001"
+  },
+  {
+    "id": 1056205,
+    "titleExecutorFull": "The White Stripes",
+    "titleTrack": "The Hardest Button To Button",
+    "coverOriginal": "/201803/12/7af6bc1a7f0e17156cdda40d0b8a0faf.jpeg",
+    "audiofile": "/201803/12/5bf572956f3b4d545369b612e0995253.mp3",
+    "duration": 210,
+    "albumTitle": "Elephant",
+    "year": "2003"
+  },
+  {
+    "id": 1056015,
+    "titleExecutorFull": "P.O.D.",
+    "titleTrack": "Goodbye For Now",
+    "coverOriginal": "/201805/21/0cc1d8b56df5709b51bcd91de957ac6f.jpeg",
+    "audiofile": "/201805/21/565bf8c2b3159bb4b90fbcbb1f175059.mp3",
+    "duration": 269,
+    "albumTitle": "Goodbye For Now",
+    "year": "2005"
+  },
+  {
+    "id": 1056062,
+    "titleExecutorFull": "Rancid",
+    "titleTrack": "Fall Back Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/3/0/6/c/c/3306cc448b7c6bcf7bce8d9f40329f2d.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1023409,
+    "titleExecutorFull": "The Strokes",
+    "titleTrack": "Reptilia",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/f/2/7/5/11f275f6dfbfb972178573b1cc8addc7.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 1056129,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "So Far Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/5/7/c/9/c457c9f13fa6a99fb8eac1e350881ecb.png",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 1055855,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Megalomaniac",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/f/9/d/a/4bf9daae3fc6e09f62616e89ca29dca9.png",
+    "audiofile": "",
+    "duration": 308
+  },
+  {
+    "id": 1056116,
+    "titleExecutorFull": "Snow Patrol",
+    "titleTrack": "Chasing Cars",
+    "coverOriginal": "/201308/be36b4bbcfb74d29a2f5ea0e18ebb9c8.jpg",
+    "audiofile": "/201709/36/59e8bb4fce5f3abf3adb28d1298c7211.mp3",
+    "duration": 265,
+    "albumTitle": "Up To Now CD1",
+    "year": "2009"
+  },
+  {
+    "id": 1055747,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Stricken",
+    "coverOriginal": "/201803/12/261fb04fd9a4af650fe33e7b17064300.jpg",
+    "audiofile": "/201803/12/436dc05b1f89ff0dc7c02d299a9780b0.mp3",
+    "duration": 241,
+    "albumTitle": "Ten Thousand Fists ",
+    "year": "2005"
+  },
+  {
+    "id": 1055836,
+    "titleExecutorFull": "The Him",
+    "titleTrack": "The Funeral Of Hearts",
+    "coverOriginal": "/201905/21/ba27562ba3966645d4caf256427f8469.jpeg",
+    "audiofile": "/201905/21/bb9dacd22beab685164609febbbf8d04.mp3",
+    "duration": 276,
+    "albumTitle": "Digital Versatile Doom: Live At The Orpheum Theatre XXXVII A.S.",
+    "year": "2008"
+  },
+  {
+    "id": 1023235,
+    "titleExecutorFull": "Muse",
+    "titleTrack": "Supermassive Black Hole",
+    "coverOriginal": "/201303/74684ea98208afdc70691dbefc9a08f2.jpg",
+    "audiofile": "/201708/33/07117832816dd85e29f466b1fe98f546.mp3",
+    "duration": 208,
+    "albumTitle": "Black Holes And Revelations",
+    "year": "2006"
+  },
+  {
+    "id": 1056141,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "Pieces",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/9/0/1/d/ec901da162c8a50f4bb31680b8abd8b7.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 1056250,
+    "titleExecutorFull": "Weezer",
+    "titleTrack": "Hash Pipe",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/0/5/b/b/2505bb959ca2b587e332ea2f782664e3.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 662851,
+    "titleExecutorFull": "Alter Bridge",
+    "titleTrack": "Watch Over You",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/d/2/d/a/60d2da64b16ce73be96bf3db53de5490.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 617165,
+    "titleExecutorFull": "Rise Against",
+    "titleTrack": "Audience Of One",
+    "coverOriginal": "/201803/12/b804ab83522fadfba3e4c6305ff851b2.jpeg",
+    "audiofile": "/201805/21/9b2c7996c95803f4cc484e597407e269.mp3",
+    "duration": 240,
+    "albumTitle": "Appeal To Reason",
+    "year": "2008"
+  },
+  {
+    "id": 1056010,
+    "titleExecutorFull": "P.O.D.",
+    "titleTrack": "Addicted",
+    "coverOriginal": "/201805/21/a0ff3c303ca120f61f593c9e00388ebe.jpeg",
+    "audiofile": "/201805/21/4bd2e67b0eadf99cc0874d5532a0ac04.mp3",
+    "duration": 208,
+    "albumTitle": "When Angels & Serpents Dance",
+    "year": "2008"
+  },
+  {
+    "id": 1055828,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Minority",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/5/6/f/a/fb56fa163f59eda0bf4cf79640829192.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 1056224,
+    "titleExecutorFull": "Tool",
+    "titleTrack": "Lateralus",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/9/7/9/5/299795ebcb8272d22a34a21682781819.jpg",
+    "audiofile": "",
+    "duration": 565
+  },
+  {
+    "id": 1023265,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "The Fixer",
+    "coverOriginal": "/201806/26/4039165fa05d58a40be68085bd58042a.jpeg",
+    "audiofile": "/201806/26/206fdb273df73cbac58b4965d44300d9.mp3",
+    "duration": 171,
+    "albumTitle": "The Fixer",
+    "year": "2009"
+  },
+  {
+    "id": 1055859,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Wish You Were Here",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/7/2/d/4/c172d4540f9ef3c05c156cd3f78cb324.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 1055820,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "21st Century Breakdown",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/2/9/7/d/b/7297db79429d6ab1749298c7284cae35.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 1056139,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "Makes No Difference",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/5/3/e/6/9353e6e73b430e86dfe578a028cd5e85.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 1055814,
+    "titleExecutorFull": "Good Charlotte",
+    "titleTrack": "Girls & Boys",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/5/d/7/c/aa5d7c565d17de96676a9a886ea6b16e.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 1056033,
+    "titleExecutorFull": "Paramore",
+    "titleTrack": "Ignorance",
+    "coverOriginal": "/201309/1f07ddbe9e3f37575f9eb1a7b244a5a7.jpg",
+    "audiofile": "/201805/21/64a839afd41c1d62ec7d35f76bb12a92.mp3",
+    "duration": 216,
+    "albumTitle": "Brand New Eyes",
+    "year": "2009"
+  },
+  {
+    "id": 1055710,
+    "titleExecutorFull": "Daughtry",
+    "titleTrack": "Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/9/5/f/0/af95f0aca73d0c5320c3d8459edaafab.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 1055920,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Numb",
+    "coverOriginal": "/201406/eb68e1f9d99f61ec74576dcc87398d69.jpg",
+    "audiofile": "/201211/a109cbd88fd554e590c94dd49c31c86e.mp3",
+    "duration": 182,
+    "albumTitle": "Meteora",
+    "year": "2003"
+  },
+  {
+    "id": 1055604,
+    "titleExecutorFull": "Angels & Airwaves",
+    "titleTrack": "Everything's Magic",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/9/c/2/f/059c2f4889e97e0e5351da10da230b07.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1055595,
+    "titleExecutorFull": "Alien Ant Farm",
+    "titleTrack": "Smooth Criminal",
+    "coverOriginal": "/201803/12/18f994e08149ff1b14cc9329a0298f64.jpeg",
+    "audiofile": "/201803/12/6c28351bdb7afb420e89531255ac788f.mp3",
+    "duration": 205,
+    "albumTitle": "Anthology",
+    "year": "2001"
+  },
+  {
+    "id": 1027715,
+    "titleExecutorFull": "Velvet Revolver",
+    "titleTrack": "Fall To Pieces",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/4/9/b/d/6849bd767c9e0559b9732d8c498ef7a4.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 1055858,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Warning",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/6/b/9/b/976b9bfefa7d00ec1c3b7bdffe5382cf.png",
+    "audiofile": "",
+    "duration": 290
+  },
+  {
+    "id": 1056234,
+    "titleExecutorFull": "U2",
+    "titleTrack": "The Saints Are Coming",
+    "coverOriginal": "/201608/d04916681b841fa93d0171bdde3d228d.jpeg",
+    "audiofile": "/201608/0cac13efe0898eb0f9da5023f5bda000.mp3",
+    "duration": 197,
+    "albumTitle": "Singles",
+    "year": "2006"
+  },
+  {
+    "id": 1056118,
+    "titleExecutorFull": "Socialburn",
+    "titleTrack": "Down",
+    "coverOriginal": "/201805/21/27c9a88e3f00a4a5b02998844499c8cf.jpeg",
+    "audiofile": "/201805/21/2b494bc7b431cd5d06eed72320683477.mp3",
+    "duration": 192,
+    "albumTitle": "Where You Are",
+    "year": "2003"
+  },
+  {
+    "id": 1056159,
+    "titleExecutorFull": "Taking Back Sunday",
+    "titleTrack": "Makedamnsure",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/7/7/9/c/9/b779c95f5d84bb487d9b80a9b787debe.png",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 1055996,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Savin' Me",
+    "coverOriginal": "/201410/ac980b6377e893b32a6cf8caf9b002cc.jpg",
+    "audiofile": "/201410/a8d5547cf53fd59434954eae5a5be089.mp3",
+    "duration": 212,
+    "albumTitle": "All the Right Reasons",
+    "year": "2005"
+  },
+  {
+    "id": 1055562,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Landing In London",
+    "coverOriginal": "/201407/cd47b13d98a4f64c4609fdac18bcc507.jpg",
+    "audiofile": "/201407/54a82d2785edea548916632b18991024.mp3",
+    "duration": 281,
+    "albumTitle": "Seventeen Days ",
+    "year": "2005"
+  },
+  {
+    "id": 1056076,
+    "titleExecutorFull": "Saliva",
+    "titleTrack": "Always",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/e/9/8/9/5/de989527daf795064f5e8ef328eea9f8.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 666809,
+    "titleExecutorFull": "Saving Abel",
+    "titleTrack": "Drowning (Face Down)",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/8/5/8/f/a0858fbf2114a3738f6b165f4f04311a.png",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 1056114,
+    "titleExecutorFull": "Slipknot",
+    "titleTrack": "Left Behind",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/4/d/1/f/dc4d1fa1f8d912fb0c50fd9c49d83fed.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 1055563,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Let Me Be Myself",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/5/3/d/e/9/f53de90b11189a71f98fdb0fea024a64.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 1056134,
+    "titleExecutorFull": "Stone Sour",
+    "titleTrack": "Through Glass",
+    "coverOriginal": "/201805/21/033eca3ad082c9efa84148fcffb0d499.jpeg",
+    "audiofile": "/201805/21/eeb928ff0c1b5ca9646e4725a848c2d9.mp3",
+    "duration": 277,
+    "albumTitle": "Come What(Ever) May",
+    "year": "2006"
+  },
+  {
+    "id": 1056009,
+    "titleExecutorFull": "Ozzy Osbourne",
+    "titleTrack": "Gets Me Through",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/3/e/2/a/763e2aa96f6762e00b9cdfe1e80b3162.png",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 1056095,
+    "titleExecutorFull": "Sevendust",
+    "titleTrack": "Praise",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/7/b/d/9/d07bd9f31f2d35fc79d71c647fe1675c.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 1055972,
+    "titleExecutorFull": "Muse",
+    "titleTrack": "Uprising",
+    "coverOriginal": "/201303/ef69fbb9197985eb07af1603d789f910.jpg",
+    "audiofile": "/201708/33/bf68237b3621d83d3c3eeaaf942503eb.mp3",
+    "duration": 302,
+    "albumTitle": "The Resistance",
+    "year": "2009"
+  },
+  {
+    "id": 1056221,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "Pain",
+    "coverOriginal": "/201803/12/351554fc20b67566857e0c0075598adc.jpeg",
+    "audiofile": "/201803/12/73f4e860ca5bc3a6dda09daa1ac1313a.mp3",
+    "duration": 198,
+    "albumTitle": "One X",
+    "year": "2006"
+  },
+  {
+    "id": 958598,
+    "titleExecutorFull": "Evanescence",
+    "titleTrack": "Call Me When You're Sober",
+    "coverOriginal": "/201805/21/692d89723407038f8897673eaf860063.jpeg",
+    "audiofile": "/201805/21/8e001531c563129c449b972bf4135ad3.mp3",
+    "duration": 209,
+    "albumTitle": "The Open Door",
+    "year": "2006"
+  },
+  {
+    "id": 1056132,
+    "titleExecutorFull": "Stone Sour",
+    "titleTrack": "Bother",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/6/b/6/0/6/86b60663263371a31710a27c85633177.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 1056035,
+    "titleExecutorFull": "Paramore",
+    "titleTrack": "Pressure",
+    "coverOriginal": "/201805/21/a74907c4f726633ff0fc331926c7e3e5.jpeg",
+    "audiofile": "/201805/21/6e65c57b91888a08dec09c9798c28824.mp3",
+    "duration": 183,
+    "albumTitle": "All We Know Is Falling",
+    "year": "2005"
+  },
+  {
+    "id": 1023174,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Dig",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/1/e/d/3/941ed3751e2501b459afdd4c94f97b66.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 1055968,
+    "titleExecutorFull": "Muse",
+    "titleTrack": "Starlight",
+    "coverOriginal": "/201303/74684ea98208afdc70691dbefc9a08f2.jpg",
+    "audiofile": "/201708/33/39a8ad9dabbedc8e23baa3ec94edba8e.mp3",
+    "duration": 239,
+    "albumTitle": "Black Holes And Revelations",
+    "year": "2006"
+  },
+  {
+    "id": 1056079,
+    "titleExecutorFull": "Saving Abel",
+    "titleTrack": "Addicted",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/8/5/8/f/a0858fbf2114a3738f6b165f4f04311a.png",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 1056024,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Forever",
+    "coverOriginal": "/201410/607b048addf8c6ec0c61a732e4604326.jpg",
+    "audiofile": "/201410/ba9dd9185835f4c7cc21878404fc795c.mp3",
+    "duration": 243,
+    "albumTitle": "The Paramour Sessions",
+    "year": "2006"
+  },
+  {
+    "id": 1056193,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "Stand Inside Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/3/9/3/6/7/23936752bc494ff68317b64946dfff2a.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 1055960,
+    "titleExecutorFull": "Mudvayne",
+    "titleTrack": "Fall Into Sleep",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/d/8/2/4/e/dd824ec3da50dc9c2c2a0358fe5e3d10.png",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 1055735,
+    "titleExecutorFull": "Deftones",
+    "titleTrack": "Minerva",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/f/e/9/2/1/3fe92121234a7ca811f8d9140f6dfca5.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 1023291,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "Can't Stop",
+    "coverOriginal": "/201803/12/82c5f763fcd9e4bb9f01874472484e21.jpeg",
+    "audiofile": "/201803/12/b75c3032148ac545661f8bb5d8c87c4d.mp3",
+    "duration": 267,
+    "albumTitle": "By The Way: Live In Japan",
+    "year": "2007"
+  },
+  {
+    "id": 1055992,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "If Everyone Cared",
+    "coverOriginal": "/202406/24/d559c5568bd60adcbf63f8b690e13945.jpg",
+    "audiofile": "/201410/723a7ae648daee6c8c66b482a64ac15c.mp3",
+    "duration": 214,
+    "albumTitle": "All the Right Reasons",
+    "year": "2005"
+  },
+  {
+    "id": 1056136,
+    "titleExecutorFull": "Story Of The Year",
+    "titleTrack": "Until The Day I Die",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/f/f/2/1/fbff219ec9a137552a04c496cad2efb9.png",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 1056048,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Blurry",
+    "coverOriginal": "/201805/21/2090f5fc63406212317659755611cd5a.jpeg",
+    "audiofile": "/201805/21/f1c3a322c1f9ea353e02d36574bb35d7.mp3",
+    "duration": 295,
+    "albumTitle": "Blurry",
+    "year": "2002"
+  },
+  {
+    "id": 1056150,
+    "titleExecutorFull": "Switchfoot",
+    "titleTrack": "Your Love Is A Song",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/c/b/9/e/0fcb9e3f5f7807e16aed5f7f63cfa524.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 1056096,
+    "titleExecutorFull": "Sevendust",
+    "titleTrack": "Prodigal Son",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/6/7/5/0/c/16750c55bac2818ed0bdfac5df2d8a12.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 1056027,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "She Loves Me Not",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/6/a/4/1/496a41a7908f76a9da5f7e915b1ad8c5.png",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 1055865,
+    "titleExecutorFull": "Jane's Addiction",
+    "titleTrack": "Just Because",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/8/7/9/3/688793804bf1786f22252e24a0ad4836.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 1055738,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Down With The Sickness",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/e/f/c/f/fdefcf002d3e41d4df64c9bcca56acdc.png",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 1055990,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "How You Remind Me",
+    "coverOriginal": "/201410/71c46457c55e680ce02ecf32e46fd520.jpg",
+    "audiofile": "/201410/46f9e3418b4451161797140ee00bbde5.mp3",
+    "duration": 218,
+    "albumTitle": "Silver Side Up",
+    "year": "2001"
+  },
+  {
+    "id": 1055627,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "What You Are",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/1/c/2/d/4e1c2db454a74988f8befa80e735b43d.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 1055976,
+    "titleExecutorFull": "My Chemical Romance",
+    "titleTrack": "I'm Not Okay (I Promise)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/a/2/5/1/d5a251f9eb0b0ab825cb21799e67c1af.png",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 1055788,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "The Pretender",
+    "coverOriginal": "/201308/6ed73ee46b4b0ba2a680090d21ad36bb.jpg",
+    "audiofile": "/201811/46/a85b91b84d9f67c14c03907631871ba4.mp3",
+    "duration": 266,
+    "albumTitle": "Echoes, Silence, Patience & Grace",
+    "year": "2007"
+  },
+  {
+    "id": 1056086,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Remedy",
+    "coverOriginal": "/201311/3f012d85e4f735c0b0bbd418c35e29ac.jpg",
+    "audiofile": "/201805/21/7b746260d6cfffaa79331bee95d6c4da.mp3",
+    "duration": 204,
+    "albumTitle": "Karma And Effect",
+    "year": "2005"
+  },
+  {
+    "id": 1055579,
+    "titleExecutorFull": "A Perfect Circle",
+    "titleTrack": "The Outsider",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/c/a/d/1/8ccad11915db6ebcb786d0d5dab7d40e.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 1027698,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Driven Under",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/8/4/d/a/a984da4bdcabc835534e82f3f10748f6.jpg",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 1055561,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Kryptonite",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/6/6/a/a/dc66aa1d677147c2018d789e773c7c21.png",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 1055982,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Animals",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/d/9/5/2/26d952cf05ae1b8c76110244a0eaf11c.png",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 1056108,
+    "titleExecutorFull": "Silversun Pickups",
+    "titleTrack": "Panic Switch",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/c/4/d/2/4/0c4d247acd493c5a204b93aa5c1a2433.jpg",
+    "audiofile": "",
+    "duration": 347
+  },
+  {
+    "id": 1056233,
+    "titleExecutorFull": "Travis",
+    "titleTrack": "Sing",
+    "coverOriginal": "/201309/c045addd4011885ceb6c4dc4d51ae8d3.jpg",
+    "audiofile": "/201709/36/b80e2b331f93850b48f917637eec3f28.mp3",
+    "duration": 228,
+    "albumTitle": "Singles",
+    "year": "2004"
+  },
+  {
+    "id": 1023281,
+    "titleExecutorFull": "Queens Of The Stone Age",
+    "titleTrack": "Go With The Flow",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/6/6/e/f/1b66ef102973d1600bb260cbdc97e6e8.png",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 1056067,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "Fortune Faded",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/1/f/3/8/541f3804a538e5a290791c14c1235d6a.png",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 1055805,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "I Stand Alone",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/4/7/3/3/524733783348e51bd26e37cbebe3378e.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 1055813,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Touche",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/7/1/b/0/0a71b07a32ffc1f05ec1aac30881843d.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 1056117,
+    "titleExecutorFull": "Snow Patrol",
+    "titleTrack": "You're All I Have",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/e/5/8/e/f/ae58ef13260536f4f96e9547bd8a6a9c.png",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 1055986,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Feelin' Way Too Damn Good",
+    "coverOriginal": "/201410/81a617b1688b9ff03f41b8c6b41255b6.jpg",
+    "audiofile": "/201410/033678dfd58eb85f476acfacd2ca5490.mp3",
+    "duration": 251,
+    "albumTitle": "The Long Road",
+    "year": "2003"
+  },
+  {
+    "id": 1055953,
+    "titleExecutorFull": "Moby",
+    "titleTrack": "Natural Blues",
+    "coverOriginal": "/201307/c0aaa1b32266ab6ef067964eb3ab0298.jpeg",
+    "audiofile": "/201809/39/27073566cd2c3c46f60e8f34b6ad0e05.mp3",
+    "duration": 178,
+    "albumTitle": "Play",
+    "year": "1999"
+  },
+  {
+    "id": 1056125,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "How About You",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/5/7/c/9/c457c9f13fa6a99fb8eac1e350881ecb.png",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 1055900,
+    "titleExecutorFull": "Lenny Kravitz",
+    "titleTrack": "Where Are We Runnin'?",
+    "coverOriginal": "/201803/12/e28c56abdc10b0cbd305f9f55db1a120.jpeg",
+    "audiofile": "/201803/12/7f7cdf024eac8a3be57107dc017a476f.mp3",
+    "duration": 155,
+    "albumTitle": "Golden Hits 2005",
+    "year": "2005"
+  },
+  {
+    "id": 1055645,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "Feeling This",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/b/0/4/a/aab04a4a2153b1ea4ceb9c2a897b237e.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 2865080,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "Black Ice",
+    "coverOriginal": "/201611/45/5c85bcf638b09e6010b40a7e6800f229.jpg",
+    "audiofile": "/201611/45/94b9ed4c81edd1b30527c07abd477d58.mp3",
+    "duration": 201,
+    "albumTitle": "Black Ice",
+    "year": "2008"
+  },
+  {
+    "id": 1056251,
+    "titleExecutorFull": "Weezer",
+    "titleTrack": "Island In The Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/0/5/b/b/2505bb959ca2b587e332ea2f782664e3.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 1055784,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Low",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/5/1/c/5/6/951c568a26126ae745ad94024cebeced.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 2828696,
+    "titleExecutorFull": "Atreyu",
+    "titleTrack": "Storm To Pass",
+    "coverOriginal": "/201805/21/5ed378a36eece3983933271cf9b27d93.jpeg",
+    "audiofile": "/201805/21/e0a0858892711e89b512c433aefb6c35.mp3",
+    "duration": 221,
+    "albumTitle": "Congregation Of The Damned",
+    "year": "2009"
+  },
+  {
+    "id": 1055583,
+    "titleExecutorFull": "Adema",
+    "titleTrack": "Giving In",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/2/d/2/c/5/52d2c58aaf448c1fbd8881713ce3393f.png",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 1055668,
+    "titleExecutorFull": "Bullet For My Valentine",
+    "titleTrack": "Road To Nowhere",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/4/9/5/7/2c4957f581783991e4a2716b442288d1.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 1055883,
+    "titleExecutorFull": "Kings Of Leon",
+    "titleTrack": "Notion",
+    "coverOriginal": "/201307/76a53546b567e336d6d6b7a2ae5f6b4c.jpg",
+    "audiofile": "/201806/26/57272f06fd1dc6c7ce6585c3bcbd6fb3.mp3",
+    "duration": 178,
+    "albumTitle": "Only By The Night",
+    "year": "2008"
+  },
+  {
+    "id": 617176,
+    "titleExecutorFull": "Rise Against",
+    "titleTrack": "Savior",
+    "coverOriginal": "/201803/12/b804ab83522fadfba3e4c6305ff851b2.jpeg",
+    "audiofile": "/201803/12/2d8d8b3a289f46864fac76a2607fb242.mp3",
+    "duration": 238,
+    "albumTitle": "Appeal To Reason",
+    "year": "2008"
+  },
+  {
+    "id": 1056124,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "For You",
+    "coverOriginal": "/201805/21/0ec4da6643a729c7747b0be74c17e035.jpeg",
+    "audiofile": "/201805/21/880305382b45d6cf24bfa00c0ff30840.mp3",
+    "duration": 204,
+    "albumTitle": "Break the Cycle",
+    "year": "2001"
+  },
+  {
+    "id": 1055676,
+    "titleExecutorFull": "Chevelle",
+    "titleTrack": "Send The Pain Below",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/e/2/a/8/7de2a8981e79599f7befd7c0fce1553a.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 1055557,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Citizen/Soldier",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/5/3/d/e/9/f53de90b11189a71f98fdb0fea024a64.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 1055705,
+    "titleExecutorFull": "Crossfade",
+    "titleTrack": "Colors",
+    "coverOriginal": "/201805/21/bf9ac4c0c1f22faca6eca05417353833.jpeg",
+    "audiofile": "/201805/21/d6100b36791e42bb6192652201178e7a.mp3",
+    "duration": 198,
+    "albumTitle": "Crossfade",
+    "year": "2004"
+  },
+  {
+    "id": 1056031,
+    "titleExecutorFull": "Paramore",
+    "titleTrack": "Brick By Boring Brick",
+    "coverOriginal": "/201309/1f07ddbe9e3f37575f9eb1a7b244a5a7.jpg",
+    "audiofile": "/201805/21/39178753144ff9a8ed0b03e33f4d6b4d.mp3",
+    "duration": 250,
+    "albumTitle": "Brand New Eyes",
+    "year": "2009"
+  },
+  {
+    "id": 1055911,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Breaking The Habit",
+    "coverOriginal": "/201406/eb68e1f9d99f61ec74576dcc87398d69.jpg",
+    "audiofile": "/201406/9605ef318b79767c45092fb11c62df55.mp3",
+    "duration": 196,
+    "albumTitle": "Meteora",
+    "year": "2003"
+  },
+  {
+    "id": 1055553,
+    "titleExecutorFull": "10 Years",
+    "titleTrack": "Wasteland",
+    "coverOriginal": "/201805/21/25b1d17d96e033cc0bfeac56509b836c.png",
+    "audiofile": "/201805/21/216cd14de83cdad7fdd726ac09483c9f.mp3",
+    "duration": 229,
+    "albumTitle": "The Autumn Effect",
+    "year": "2005"
+  },
+  {
+    "id": 1055892,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Politics",
+    "coverOriginal": "/201410/22935b6564629e139ff1c3eee4cd4f91.jpg",
+    "audiofile": "/201410/46e85a519697a895c3049361f9cdad76.mp3",
+    "duration": 195,
+    "albumTitle": "See You on the Other Side",
+    "year": "2005"
+  },
+  {
+    "id": 72123,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "(Can't Get My) Head Around You",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/c/c/9/3/18cc9386abb1ac6fc4f847a9264b65b8.jpg",
+    "audiofile": "",
+    "duration": 137
+  },
+  {
+    "id": 1055656,
+    "titleExecutorFull": "Bowling For Soup",
+    "titleTrack": "Girl All The Bad Guys Want",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/5/5/2/6/a/35526a9eda9a2b48398947056b48e923.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 1055745,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Prayer",
+    "coverOriginal": "/201805/21/4b7894fa497b8ed3bc28bfc14e140853.jpeg",
+    "audiofile": "/201805/21/75e57af928ff01c3bac73d0ec5a5f4f8.mp3",
+    "duration": 217,
+    "albumTitle": "Disturbed",
+    "year": "2010"
+  },
+  {
+    "id": 1055800,
+    "titleExecutorFull": "Garbage",
+    "titleTrack": "Why Do You Love Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/b/f/1/2/7/abf12785be322485c832fd33bc3484c4.png",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 1055569,
+    "titleExecutorFull": "30 Seconds To Mars",
+    "titleTrack": "The Kill",
+    "coverOriginal": "/201709/39/43556fc71356f395ce4e1ec852fc46ce.jpeg",
+    "audiofile": "/201709/39/c51f324239d2316fdd0ed202c2d2b928.mp3",
+    "duration": 226,
+    "albumTitle": "A Beautiful Lie (Limited Deluxe Edition)",
+    "year": "2007"
+  },
+  {
+    "id": 1056099,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "45",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/d/e/f/e/97defe4e8fa0f61d9e56d2150f2ae57f.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 607215,
+    "titleExecutorFull": "Depeche Mode",
+    "titleTrack": "Precious",
+    "coverOriginal": "/201412/6be805c73ddeb34f75ba5038024ddb09.png",
+    "audiofile": "/201412/c13dd5ee2559c372c7114d18d4e2158e.mp3",
+    "duration": 240,
+    "albumTitle": "Playing The Angel",
+    "year": "2005"
+  },
+  {
+    "id": 1055678,
+    "titleExecutorFull": "Chevelle",
+    "titleTrack": "The Red",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/e/2/a/8/7de2a8981e79599f7befd7c0fce1553a.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 1056217,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "Home",
+    "coverOriginal": "/201805/21/4e85ecfaaa40608f1327a5f512b128ae.jpeg",
+    "audiofile": "/201805/21/3e58ce6c6c29ba79c93a5e328f6f7105.mp3",
+    "duration": 255,
+    "albumTitle": "Three Days Grace",
+    "year": "2016"
+  },
+  {
+    "id": 1055666,
+    "titleExecutorFull": "Buckcherry",
+    "titleTrack": "Sorry",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/c/4/1/8/6cc418103942939f1d59c34505e9b0f5.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 1055750,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "The Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/b/0/6/9/30b0690d58cf262ec6a36919bd0bc70c.png",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 1055835,
+    "titleExecutorFull": "The Him",
+    "titleTrack": "Solitary Man",
+    "coverOriginal": "/202008/33/7c9744214375b1aa299bd298b4da8db8.jpeg",
+    "audiofile": "/202008/33/09611ad9bb5787c058b3aa5d26e6f5a5.mp3",
+    "duration": 213,
+    "albumTitle": "And Love Said No...",
+    "year": "2004"
+  },
+  {
+    "id": 1055843,
+    "titleExecutorFull": "Hinder",
+    "titleTrack": "Without You",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/c/3/a/e/8/7c3ae8bd7d7ad725a5678085c282cde0.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 1055824,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Ha Ha You're Dead",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/2/9/b/c/b929bc46a3e186106be55e18e270fec8.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 1056152,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "B.Y.O.B.",
+    "coverOriginal": "/201803/12/d5b9cb97c08c1d877a03beb15f661306.jpeg",
+    "audiofile": "/201803/12/7246300314e0343441ba5dbff4591120.mp3",
+    "duration": 255,
+    "albumTitle": "Mezmerize",
+    "year": "2005"
+  },
+  {
+    "id": 1056112,
+    "titleExecutorFull": "Slipknot",
+    "titleTrack": "Before I Forget",
+    "coverOriginal": "/201406/b80e024b3b253cd828926a8e8e751307.jpg",
+    "audiofile": "/201406/a35ace6d632a51cfb0f11bfce4e1a4d2.mp3",
+    "duration": 278,
+    "albumTitle": "Vol. 3: The Subliminal Verses",
+    "year": "2004"
+  },
+  {
+    "id": 1055942,
+    "titleExecutorFull": "Metallica",
+    "titleTrack": "Cyanide",
+    "coverOriginal": "/201406/41e505800050b013b9574175f5eb19e1.png",
+    "audiofile": "/201406/388e5a98e746b8e0646cffd715976b68.mp3",
+    "duration": 394,
+    "albumTitle": "Death Magnetic",
+    "year": "2008"
+  },
+  {
+    "id": 1055584,
+    "titleExecutorFull": "Adema",
+    "titleTrack": "The Way You Like It",
+    "coverOriginal": "/201805/21/5d43cb1d5d8a1ebccbe31fd9b627432a.jpeg",
+    "audiofile": "/201805/21/42e0ed6d0aecc4bc93f57cf4293490c0.mp3",
+    "duration": 217,
+    "albumTitle": "Adema",
+    "year": "2011"
+  },
+  {
+    "id": 1056016,
+    "titleExecutorFull": "P.O.D.",
+    "titleTrack": "Satellite",
+    "coverOriginal": "/201805/21/08e63ae1e555c498a6c5c51d985a4d45.jpeg",
+    "audiofile": "/201805/21/8f92d7a65d689aa0463a6d8c0b1ad5c5.mp3",
+    "duration": 208,
+    "albumTitle": "Satellite",
+    "year": "2001"
+  },
+  {
+    "id": 1055551,
+    "titleExecutorFull": "10 Years",
+    "titleTrack": "Beautiful",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/9/8/2/b/c3982b055c75cdb19ebfed39539e8522.png",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 1055748,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Stupify",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/e/f/c/f/fdefcf002d3e41d4df64c9bcca56acdc.png",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 1056084,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Fine Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/1/3/2/e/31132e0c1153234bd7c45dd430caefd7.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 1055841,
+    "titleExecutorFull": "Hinder",
+    "titleTrack": "Up All Night",
+    "coverOriginal": "/201805/21/cac5ea6bfca19dd288eba436b1cf11c2.jpeg",
+    "audiofile": "/201805/21/ee0a9dbf09049fde2293780bd80b94fe.mp3",
+    "duration": 210,
+    "albumTitle": "Take It To The Limit",
+    "year": "2008"
+  },
+  {
+    "id": 1055642,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "Adam's Song",
+    "coverOriginal": "/201805/21/80447ff4607cfe1738ac7fa499fe6e77.jpeg",
+    "audiofile": "/201805/21/93119fa3c972beae80eaddd55f14f49d.mp3",
+    "duration": 250,
+    "albumTitle": "Adam's Song",
+    "year": "2014"
+  },
+  {
+    "id": 1055556,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Behind Those Eyes",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/d/f/1/7/26df17f19564a1cb725cdb47baedc33a.png",
+    "audiofile": "",
+    "duration": 273
+  },
+  {
+    "id": 2865082,
+    "titleExecutorFull": "Framing Hanley",
+    "titleTrack": "Lollipop (Lil Wayne Cover)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/b/e/9/f/27be9fe860a3c8ecb830caf3fdc4ebc5.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 1055634,
+    "titleExecutorFull": "Bad Religion",
+    "titleTrack": "Los Angeles Is Burning",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/c/c/4/7/96cc4741a5056390b0561bab7159454e.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 1055682,
+    "titleExecutorFull": "Cold",
+    "titleTrack": "Stupid Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/f/a/e/8/0/bfae80851e371e9c8021a4c19a3c9f2c.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 1055780,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Breakout",
+    "coverOriginal": "/201308/a9cee53801a7f9288a224c4ae8c4b1c0.jpg",
+    "audiofile": "/201308/1816a7468126767cf95aec4190cc2c69.mp3",
+    "duration": 200,
+    "albumTitle": "There Is Nothing Left To Lose",
+    "year": "1999"
+  },
+  {
+    "id": 1055564,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Let Me Go",
+    "coverOriginal": "/201407/cd47b13d98a4f64c4609fdac18bcc507.jpg",
+    "audiofile": "/201407/028054acdc39cab182fe1bd2cdca2a25.mp3",
+    "duration": 230,
+    "albumTitle": "Seventeen Days ",
+    "year": "2005"
+  },
+  {
+    "id": 1055895,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Twisted Transistor",
+    "coverOriginal": "/201410/22935b6564629e139ff1c3eee4cd4f91.jpg",
+    "audiofile": "/201410/b9cf3aa098ff7b1736ab6017ab1f1e86.mp3",
+    "duration": 250,
+    "albumTitle": "See You on the Other Side",
+    "year": "2005"
+  },
+  {
+    "id": 1055889,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Here To Stay",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/1/7/5/6/b/01756b037c8f7b103cb81bc9fd308531.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 1056172,
+    "titleExecutorFull": "The Darkness",
+    "titleTrack": "Love Is Only A Feeling",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/9/e/e/0/2/19ee0217d2ebd47f97cffa2ae4c09e19.png",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 1056051,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Livin' On Borrowed Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/3/a/a/f/f/f3aaffa3fbccb8fd487b52ffb0aebe35.png",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 1056209,
+    "titleExecutorFull": "Theory Of A Deadman",
+    "titleTrack": "Nothing Could Come Between Us",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/8/c/7/e/6a8c7ea5c0067b56a544603765f154df.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 1055909,
+    "titleExecutorFull": "Limp Bizkit",
+    "titleTrack": "Rollin' (Air Raid Vehicle)",
+    "coverOriginal": "/201803/12/6d4b161c5c778917e8ff36ef530a25b0.jpeg",
+    "audiofile": "/201803/12/84fa0e52e754b062836071fcd7f28b57.mp3",
+    "duration": 212,
+    "albumTitle": "Greatest Hitz",
+    "year": "2005"
+  },
+  {
+    "id": 1055618,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Be Yourself",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/8/9/5/e/0b895e0b2c9c9a6b8c02a9b10836c6b5.png",
+    "audiofile": "",
+    "duration": 287
+  },
+  {
+    "id": 1055977,
+    "titleExecutorFull": "My Chemical Romance",
+    "titleTrack": "Teenagers",
+    "coverOriginal": "/201805/21/d9a4bc60ea3b243ac94f0b6c38a3cf05.jpeg",
+    "audiofile": "/201805/21/3c218742cfbaa913bba854584cac06d5.mp3",
+    "duration": 156,
+    "albumTitle": "The Black Parade",
+    "year": "2006"
+  },
+  {
+    "id": 1056028,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Take Me",
+    "coverOriginal": "/201410/516f4371b1cc12fffcba4f4a88f1381b.jpg",
+    "audiofile": "/201803/12/2313fc632c2fd54bf34f6f05cad2c10c.mp3",
+    "duration": 200,
+    "albumTitle": "Getting Away With Murder ",
+    "year": "2004"
+  },
+  {
+    "id": 1056101,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "Devour",
+    "coverOriginal": "/201803/12/fd2a81e08c3b1d6cc8aacc4b31cd50cf.jpeg",
+    "audiofile": "/201805/21/1e6be14d207f35047b51344c85679372.mp3",
+    "duration": 223,
+    "albumTitle": "The Sound Of Madness",
+    "year": "2008"
+  },
+  {
+    "id": 1056001,
+    "titleExecutorFull": "Nine Inch Nails",
+    "titleTrack": "Every Day Is Exactly The Same",
+    "coverOriginal": "/202205/20/026b7717978be60d7be86653296d143c.jpeg",
+    "audiofile": "/202205/20/434efa2b2f1f50341ba7a40ead0ed1e0.mp3",
+    "duration": 293,
+    "albumTitle": "With Teeth (Bonus Tracks)",
+    "year": "2005"
+  },
+  {
+    "id": 1055742,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Just Stop",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/a/d/d/a/6caddaf60f3c6756b11e74f397e70828.png",
+    "audiofile": "",
+    "duration": 293
+  },
+  {
+    "id": 1055936,
+    "titleExecutorFull": "Marilyn Manson",
+    "titleTrack": "Personal Jesus",
+    "coverOriginal": "/202008/33/ae5d18150f8004059c98a9464d27b857.jpeg",
+    "audiofile": "/202008/33/ed47f74f1d3ee552befe9b45e5dc9d0a.mp3",
+    "duration": 245,
+    "albumTitle": "Lest We Forget (The Best Of)",
+    "year": "2007"
+  },
+  {
+    "id": 958619,
+    "titleExecutorFull": "Finger Eleven",
+    "titleTrack": "Paralyzer",
+    "coverOriginal": "/201805/21/fa45f3707a7958a76e8cca94adf4b49a.jpeg",
+    "audiofile": "/201805/21/10d57c60dfa9a775c39acffa880c5482.mp3",
+    "duration": 204,
+    "albumTitle": "Them vs. You vs. Me",
+    "year": "2007"
+  },
+  {
+    "id": 1056143,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "The Hell Song",
+    "coverOriginal": "/201804/15/48827c3544ba32a3ce55230e7ed866e5.jpeg",
+    "audiofile": "/201804/15/eb15c45228b67d16324ee74b19d4bb77.mp3",
+    "duration": 194,
+    "albumTitle": "Does This Look Infected?",
+    "year": "2002"
+  },
+  {
+    "id": 1055803,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Good Times, Bad Times",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/1/3/e/5/fc13e538385e21fb5839a8590c5c42d2.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 1055932,
+    "titleExecutorFull": "Lostprophets",
+    "titleTrack": "Last Train Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/7/3/4/a/8/1734a893bb42103bead4f647c271d2ac.jpg",
+    "audiofile": "",
+    "duration": 279
+  },
+  {
+    "id": 1055975,
+    "titleExecutorFull": "My Chemical Romance",
+    "titleTrack": "Helena",
+    "coverOriginal": "/201805/21/89d5881f58fa0e17d51a64f7708d5d62.jpeg",
+    "audiofile": "/201805/21/dd9f3fc8d3de5e605db8fb0697f5305f.mp3",
+    "duration": 201,
+    "albumTitle": "Three Cheers For Sweet Revenge",
+    "year": "2004"
+  },
+  {
+    "id": 1056160,
+    "titleExecutorFull": "Tantric",
+    "titleTrack": "Astounded",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/f/3/6/f/3/8f36f3b96e782e8f4653eefb76c957cb.png",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 1056222,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "Riot",
+    "coverOriginal": "/201803/12/351554fc20b67566857e0c0075598adc.jpeg",
+    "audiofile": "/201803/12/c15ab7a8942c3020c37853d63750febc.mp3",
+    "duration": 205,
+    "albumTitle": "One X",
+    "year": "2006"
+  },
+  {
+    "id": 1056185,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "Can't Repeat",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/3/d/a/7/6b3da7f1a59bc1f7e9e38c8da89031b1.png",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 1056216,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "Break",
+    "coverOriginal": "/201805/21/1f5b1812e0caa5abc851971817a79a2a.jpeg",
+    "audiofile": "/201805/21/616065b44253b377adf35bad737b9e5a.mp3",
+    "duration": 186,
+    "albumTitle": "Life Starts Now",
+    "year": "2016"
+  },
+  {
+    "id": 1055847,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "My Turn",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/0/f/1/4/a60f14af71df3887a7a3e20b1a60e056.png",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 1055766,
+    "titleExecutorFull": "Fall Out Boy",
+    "titleTrack": "This Ain't A Scene, It's An Arms Race",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/9/8/5/7/8098572a6eb1c82cea2fcaabce70727d.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 1056091,
+    "titleExecutorFull": "Serj Tankian",
+    "titleTrack": "Empty Walls",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/e/b/1/b/25eb1bd7915862fd3c678f76c1b94f4d.png",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 1055566,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "The Road I'm On",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/a/e/b/d/aaaebd50f71896e18d83ef6de84eb190.png",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 1023417,
+    "titleExecutorFull": "The Used",
+    "titleTrack": "The Taste Of Ink",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/a/0/d/9/b9a0d989396ebbadaeff94fd4cb4efb8.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 1056080,
+    "titleExecutorFull": "Scorpions",
+    "titleTrack": "Hour 1",
+    "coverOriginal": "/201508/bc9474d9b6f5abe25f218056d3b224b9.png",
+    "audiofile": "/201508/6d6c013a5e5a23ce4be92db2ca04173f.mp3",
+    "duration": 205,
+    "albumTitle": "Humanity  Hour I",
+    "year": "2007"
+  },
+  {
+    "id": 2820108,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "Epiphany",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/c/a/a/b/b/1caabba99269a4d34e799ebfcf57d990.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 1055786,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "No Way Back",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/4/3/a/8/7d43a83e13dbadde0064d14a517a80df.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 1056140,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "Motivation",
+    "coverOriginal": "/201805/21/12437d3446fb9782eeeb6bcf400caaab.jpeg",
+    "audiofile": "/201805/21/3846152e39b80bd86a882701816e3b0f.mp3",
+    "duration": 168,
+    "albumTitle": "All Killer No Filler",
+    "year": "2001"
+  },
+  {
+    "id": 1056253,
+    "titleExecutorFull": "Weezer",
+    "titleTrack": "Perfect Situation",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/6/5/7/4/2e65748272a7a4597b3feb3e3ff86bc3.png",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 1056149,
+    "titleExecutorFull": "Switchfoot",
+    "titleTrack": "Stars",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/e/8/6/e/7/de86e72c8b131a1c28d73bfdc5455e7a.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 1055886,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Did My Time",
+    "coverOriginal": "/201410/297cb225e04633eb1e6342bd47a65f69.jpg",
+    "audiofile": "/201410/3340a5cfd72bbe1fb4342dd6905db859.mp3",
+    "duration": 243,
+    "albumTitle": "Take a Look in the Mirror",
+    "year": "2003"
+  },
+  {
+    "id": 1049834,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Control",
+    "coverOriginal": "/201805/21/3ab6a322aa884305a738a0eec31097c9.jpeg",
+    "audiofile": "/201805/21/765910c0d189a3078a5804e30eb5d8a3.mp3",
+    "duration": 224,
+    "albumTitle": "Control",
+    "year": "2002"
+  },
+  {
+    "id": 1056146,
+    "titleExecutorFull": "Switchfoot",
+    "titleTrack": "I Dare You To Move",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/c/c/a/1/87cca1b373a0d6afb8b47913f9744c59.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 958777,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "New Divide",
+    "coverOriginal": "/201805/21/c0282873e781cf1db16353a533ef49ba.jpeg",
+    "audiofile": "/201805/21/3de98a4301f0808b0780252a0737dea2.mp3",
+    "duration": 264,
+    "albumTitle": "New Divide",
+    "year": "2009"
+  },
+  {
+    "id": 1055822,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Are We The Waiting",
+    "coverOriginal": "/201311/e2cc330ec2a05ba5b89d3684e5522cf1.jpg",
+    "audiofile": "/201803/12/d5b2e9c447f0f1bd800e49c52c50b209.mp3",
+    "duration": 161,
+    "albumTitle": "American Idiot",
+    "year": "2004"
+  },
+  {
+    "id": 1055661,
+    "titleExecutorFull": "Breaking Benjamin",
+    "titleTrack": "Sooner Or Later",
+    "coverOriginal": "/201805/21/387d0db37d4e60077e64987760f67a98.jpeg",
+    "audiofile": "/201805/21/a67bdb9cd16e90d57471f8a66e9a8765.mp3",
+    "duration": 214,
+    "albumTitle": "We Are Not Alone",
+    "year": "2004"
+  },
+  {
+    "id": 661179,
+    "titleExecutorFull": "ASHES dIVIDE",
+    "titleTrack": "The Stone",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/8/b/6/b/c48b6b884cf666fbb66a10903f18cb96.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1055988,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Figured You Out",
+    "coverOriginal": "/201410/81a617b1688b9ff03f41b8c6b41255b6.jpg",
+    "audiofile": "/201410/86f50716140948a043c14c9af1ff7edd.mp3",
+    "duration": 223,
+    "albumTitle": "The Long Road",
+    "year": "2003"
+  },
+  {
+    "id": 1056169,
+    "titleExecutorFull": "The Cult",
+    "titleTrack": "Rise",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/b/6/1/7/2bb61765f0aeeac6bc0fbafc9636dc44.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 1055585,
+    "titleExecutorFull": "Aerosmith",
+    "titleTrack": "Jaded",
+    "coverOriginal": "/201803/12/66d8b14aa573a8c45ce0d45a2d2c41c9.jpeg",
+    "audiofile": "/201803/12/2825a31ab1b050e6ee623a9fdc53ec72.mp3",
+    "duration": 210,
+    "albumTitle": "Just Push Play",
+    "year": "2001"
+  },
+  {
+    "id": 1055823,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Boulevard Of Broken Dreams",
+    "coverOriginal": "/201311/e2cc330ec2a05ba5b89d3684e5522cf1.jpg",
+    "audiofile": "/201804/16/0a8f75a1cdd4c8b1cc1bdd5e48ac178b.mp3",
+    "duration": 257,
+    "albumTitle": "American Idiot",
+    "year": "2004"
+  },
+  {
+    "id": 1055708,
+    "titleExecutorFull": "Dashboard Confessional",
+    "titleTrack": "Vindicated",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/9/4/f/2/1d94f20d39dac8ec057f9c89f1c3b5a9.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 615089,
+    "titleExecutorFull": "The Subways",
+    "titleTrack": "Rock & Roll Queen",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/9/e/9/a/f/59e9af392075fb33a649f32df356cd85.jpg",
+    "audiofile": "",
+    "duration": 171
+  },
+  {
+    "id": 595157,
+    "titleExecutorFull": "Oasis",
+    "titleTrack": "Go Let It Out",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/7/1/f/d/c/371fdc10816df509452c7c59174f6db9.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 1055749,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Ten Thousand Fists",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/a/d/d/a/6caddaf60f3c6756b11e74f397e70828.png",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 1055640,
+    "titleExecutorFull": "Black Stone Cherry",
+    "titleTrack": "Lonely Train",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/c/a/a/3/57caa32cac5e980ebad04ca295f9945c.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 958469,
+    "titleExecutorFull": "Bon Jovi",
+    "titleTrack": "Have A Nice Day",
+    "coverOriginal": "/201804/17/dbcd45d911645f0d4548aac56b5935a2.jpeg",
+    "audiofile": "/201804/17/bc97cd2a0f5b87683619c32a8591b7e7.mp3",
+    "duration": 216,
+    "albumTitle": "Have A Nice Day",
+    "year": "2005"
+  },
+  {
+    "id": 1056130,
+    "titleExecutorFull": "Stereomud",
+    "titleTrack": "Pain",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/f/d/a/f/e/3fdafe73854d1dc3136b0a010f5ecf7e.png",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 595249,
+    "titleExecutorFull": "Oasis",
+    "titleTrack": "The Shock Of The Lightning",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/5/9/c/c/b/559ccb706958636004decf65b73ef31c.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 1056078,
+    "titleExecutorFull": "Saliva",
+    "titleTrack": "Your Disease",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/0/4/1/c/b/9041cb421a6bb00cc8078532b885f500.png",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 1055712,
+    "titleExecutorFull": "Daughtry",
+    "titleTrack": "Over You",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/9/5/f/0/af95f0aca73d0c5320c3d8459edaafab.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 665795,
+    "titleExecutorFull": "Rage Against The Machine",
+    "titleTrack": "Sleep Now In The Fire",
+    "coverOriginal": "/201805/21/9134cf3c778d3b3f718fb6a4a2eb762b.jpeg",
+    "audiofile": "/201805/21/e165ef3e83626e8ce015fcc989f66b61.mp3",
+    "duration": 202,
+    "albumTitle": "The Battle Of Los Angeles",
+    "year": "1999"
+  },
+  {
+    "id": 1034158,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "Otherside",
+    "coverOriginal": "/201307/30a9821426aa31de356945285719cbc2.png",
+    "audiofile": "/201803/12/24e2eaee6bd8ce9ce658179ca013cfc7.mp3",
+    "duration": 251,
+    "albumTitle": "Californication",
+    "year": "1999"
+  },
+  {
+    "id": 1056230,
+    "titleExecutorFull": "Trapt",
+    "titleTrack": "Stand Up",
+    "coverOriginal": "/201805/21/f76ef4c2efaa1e50ea5d4a5d3127b0c0.jpeg",
+    "audiofile": "/201805/21/77a5b2eaa47a4035863c275632179535.mp3",
+    "duration": 233,
+    "albumTitle": "Someone in Control",
+    "year": "2005"
+  },
+  {
+    "id": 1055740,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Indestructible",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/b/0/6/9/30b0690d58cf262ec6a36919bd0bc70c.png",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 1056126,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "Outside",
+    "coverOriginal": "/201805/21/0ec4da6643a729c7747b0be74c17e035.jpeg",
+    "audiofile": "/201805/21/fb83311446e129de3751d935d41b5b43.mp3",
+    "duration": 287,
+    "albumTitle": "Break The Circle",
+    "year": "2001"
+  },
+  {
+    "id": 1049826,
+    "titleExecutorFull": "Fall Out Boy",
+    "titleTrack": "Sugar, We're Goin Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/1/7/4/4/641744a4faa239ab1e645c41202e0bbb.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1056038,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "I Am Mine",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/8/8/6/d/49886dbb50928ccc927cfcdef5c4ac03.png",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 1055998,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Someday",
+    "coverOriginal": "/201410/81a617b1688b9ff03f41b8c6b41255b6.jpg",
+    "audiofile": "/201410/fdb5e6496ff581bdf6b2ca7e507aad51.mp3",
+    "duration": 203,
+    "albumTitle": "The Long Road",
+    "year": "2003"
+  },
+  {
+    "id": 1055851,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "So Close, So Far",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/3/0/1/e/3a301e7872a2382afebf6c2ba9b57c35.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 1056187,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "Hit That",
+    "coverOriginal": "/201312/d31b617cfb180f3832eb11974c2ea23a.jpg",
+    "audiofile": "/201804/16/c009581480d6ddf3bd29667994d78714.mp3",
+    "duration": 164,
+    "albumTitle": "Splinter",
+    "year": "2003"
+  },
+  {
+    "id": 1055770,
+    "titleExecutorFull": "Five Finger Death Punch",
+    "titleTrack": "Never Enough",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/4/2/d/3/0f42d3a87afe3d9a7b272c16186297a0.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 1056087,
+    "titleExecutorFull": "Seether",
+    "titleTrack": "Rise Above This",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/7/2/e/4/9a72e441b99d18179fbf75ce4655b413.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 1055849,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "Running Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/4/1/9/4/424194ba730fd7e46344dcd4b3f9f735.jpg",
+    "audiofile": "",
+    "duration": 180
+  },
+  {
+    "id": 1055860,
+    "titleExecutorFull": "Injected",
+    "titleTrack": "Faithless",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/c/2/c/0/c4c2c0d87a4fb70bb48614a57b1eaf07.png",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 2865081,
+    "titleExecutorFull": "AC/DC",
+    "titleTrack": "War Machine",
+    "coverOriginal": "/201611/45/5c85bcf638b09e6010b40a7e6800f229.jpg",
+    "audiofile": "/201611/45/6d1104fdd24dcd2a80a7ceaa2e206acd.mp3",
+    "duration": 187,
+    "albumTitle": "Black Ice",
+    "year": "2008"
+  },
+  {
+    "id": 1055681,
+    "titleExecutorFull": "Cold",
+    "titleTrack": "No One",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/7/1/5/7/db7157e707c0d3726ac5f44f05134ef6.png",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 1056218,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "I Hate Everything About You",
+    "coverOriginal": "/201803/12/891cead48de7ba3f7f54d9d49189285c.jpeg",
+    "audiofile": "/201803/12/713751665a7f0f456a3008874f8a7f7f.mp3",
+    "duration": 229,
+    "albumTitle": "Three Days Grace",
+    "year": "2003"
+  },
+  {
+    "id": 1055837,
+    "titleExecutorFull": "Hinder",
+    "titleTrack": "Better Than Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/b/4/4/7/1/5b447184d2405d617454bb5b15800394.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 1055578,
+    "titleExecutorFull": "A Perfect Circle",
+    "titleTrack": "The Hollow",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/4/6/e/c/9646ec37f23dc5b6219f0d17f4d1c3f1.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 1056072,
+    "titleExecutorFull": "Rob Zombie",
+    "titleTrack": "Feel So Numb",
+    "coverOriginal": "/201805/21/de4ebeae36a41c2cc8ca90a1955b1a7c.jpeg",
+    "audiofile": "/201805/21/e9a950041cd8b2354afcee5ee9433033.mp3",
+    "duration": 229,
+    "albumTitle": "Past, Present & Future",
+    "year": "2003"
+  },
+  {
+    "id": 1055575,
+    "titleExecutorFull": "+44",
+    "titleTrack": "When Your Heart Stops Beating",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/a/2/e/9/8ca2e9e3b2616cba6e4f9257ee5cf8c5.png",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 1055758,
+    "titleExecutorFull": "Evanescence",
+    "titleTrack": "Everybody's Fool",
+    "coverOriginal": "/201311/928397d8a441e0903da1dbdbd00bdde3.jpg",
+    "audiofile": "/201311/e90cc6ce5ae4a0322d3d8cdc307d7c0f.mp3",
+    "duration": 190,
+    "albumTitle": "Fallen",
+    "year": "2003"
+  },
+  {
+    "id": 1055696,
+    "titleExecutorFull": "Collective Soul",
+    "titleTrack": "Why Pt. 2",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/5/a/3/a/4b5a3a0289c23338857d60be7fb4b52c.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 1056192,
+    "titleExecutorFull": "The Red Jumpsuit Apparatus",
+    "titleTrack": "Face Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/a/f/9/9/24af9977a186aa6e81a6d2c57dfde3bb.png",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 1055939,
+    "titleExecutorFull": "Maroon 5",
+    "titleTrack": "Harder To Breathe",
+    "coverOriginal": "/201306/d17d9ac776f31432ef9df9bbc5fd79bc.jpg",
+    "audiofile": "/201306/0fe53f12ab140a867dc39b2f9a47a7fa.mp3",
+    "duration": 172,
+    "albumTitle": "Songs About Jane",
+    "year": "2002"
+  },
+  {
+    "id": 1055590,
+    "titleExecutorFull": "AFI",
+    "titleTrack": "Silver And Cold",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/a/e/2/5/e2ae254086227c95dcf1d03c49e68156.png",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 609941,
+    "titleExecutorFull": "Vast",
+    "titleTrack": "Free",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/a/c/c/d/8caccd5affec8f0370ea757d71c985cc.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 1055916,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "In The End",
+    "coverOriginal": "/201406/a4246e766122254f8dd6ec6de53a56ea.png",
+    "audiofile": "/201406/9e2d1ab05c31ec4be32be47e7d791da5.mp3",
+    "duration": 211,
+    "albumTitle": "Hybrid Theory",
+    "year": "2000"
+  },
+  {
+    "id": 1055769,
+    "titleExecutorFull": "Five Finger Death Punch",
+    "titleTrack": "Bad Company",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/e/a/a/2/daeaa24d05f19e6c4da853c6fe2ae885.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 1055560,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "It's Not My Time",
+    "coverOriginal": "/201407/7a04985bd512c3172d515cd2266815d1.jpg",
+    "audiofile": "/201407/f85c37e3002a19b92516b3f0c76ce1bf.mp3",
+    "duration": 237,
+    "albumTitle": "3 Doors Down",
+    "year": "2008"
+  },
+  {
+    "id": 1055808,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Serenity",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/e/f/b/3/43efb39d31e6436c2087a815bd0f89f2.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 1055759,
+    "titleExecutorFull": "Evanescence",
+    "titleTrack": "Going Under",
+    "coverOriginal": "/201311/928397d8a441e0903da1dbdbd00bdde3.jpg",
+    "audiofile": "/201311/7c50f6c0db2bec8241cccdf66e023556.mp3",
+    "duration": 210,
+    "albumTitle": "Fallen",
+    "year": "2003"
+  },
+  {
+    "id": 1055842,
+    "titleExecutorFull": "Hinder",
+    "titleTrack": "Use Me",
+    "coverOriginal": "/201805/21/cac5ea6bfca19dd288eba436b1cf11c2.jpeg",
+    "audiofile": "/201805/21/a6e768cbe0a964a3e0669ed2deafce00.mp3",
+    "duration": 224,
+    "albumTitle": "Take It To The Limit",
+    "year": "2008"
+  },
+  {
+    "id": 1056189,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "Want You Bad",
+    "coverOriginal": "/201803/12/046cbd555adfbfd973c62a82a005321b.jpeg",
+    "audiofile": "/201803/12/f970f5e9d1ee52b250d152b0c6446f4b.mp3",
+    "duration": 199,
+    "albumTitle": "Greatest Hits",
+    "year": "2005"
+  },
+  {
+    "id": 1056155,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "Innervision",
+    "coverOriginal": "/201803/12/6023da26e69079d8fb6010399a4c7518.jpeg",
+    "audiofile": "/201805/21/a7f82725c987c36596c0264bde625112.mp3",
+    "duration": 153,
+    "albumTitle": "Steal This Album!",
+    "year": "2002"
+  },
+  {
+    "id": 1023379,
+    "titleExecutorFull": "The Kooks",
+    "titleTrack": "Naive",
+    "coverOriginal": "/201803/10/a1c86691be45894d6749cc8087d9c089.jpeg",
+    "audiofile": "/201803/10/f3bb23e5eb7cb2053f6fefc988e5bd84.mp3",
+    "duration": 204,
+    "albumTitle": "Naive (The Him Remix)",
+    "year": "2017"
+  },
+  {
+    "id": 1055867,
+    "titleExecutorFull": "Jet",
+    "titleTrack": "Are You Gonna Be My Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/5/8/6/3/3c586309bc3764207af8c9350ae4981b.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 1055775,
+    "titleExecutorFull": "Flyleaf",
+    "titleTrack": "Beautiful Bride",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/b/a/0/8/5/dba0852ed9ec112928c488e95d30628b.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 1056077,
+    "titleExecutorFull": "Saliva",
+    "titleTrack": "Click Click Boom",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/4/3/6/9/2/a43692f4572d2dfcb1f78218e06fdd3c.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 1055679,
+    "titleExecutorFull": "Chevelle",
+    "titleTrack": "Vitamin R (Leading Us Along)",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/9/1/c/6/3491c6d9bb5908cc01459175c6ef7aa5.png",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1055704,
+    "titleExecutorFull": "Crossfade",
+    "titleTrack": "Cold",
+    "coverOriginal": "/201802/08/31f430251aa244a8716b2ff037330f10.jpeg",
+    "audiofile": "/201802/08/6018679ea93120b05fb3141055c3f458.mp3",
+    "duration": 266,
+    "albumTitle": "Cold"
+  },
+  {
+    "id": 1056173,
+    "titleExecutorFull": "The Hives",
+    "titleTrack": "Tick Tick Boom",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/3/0/5/9/f/f3059f8d41c324937db81dd0ff3fa1a8.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 958637,
+    "titleExecutorFull": "Gorillaz",
+    "titleTrack": "Feel Good Inc.",
+    "coverOriginal": "/202204/16/f4454cf229580271a003154be13f5b7b.jpeg",
+    "audiofile": "/202204/16/76973fe9bd13183540c16e230bedc583.mp3",
+    "duration": 338
+  },
+  {
+    "id": 1055768,
+    "titleExecutorFull": "Filter",
+    "titleTrack": "Where Do We Go From Here",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/f/7/a/c/9/df7ac9aeb33d8f013a6a46f35356078f.png",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 1055935,
+    "titleExecutorFull": "Marilyn Manson",
+    "titleTrack": "Disposable Teens",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/e/9/d/3/fce9d32375b64a938db82485dd3f7011.png",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 1055767,
+    "titleExecutorFull": "Fall Out Boy",
+    "titleTrack": "Thnks Fr Th Mmrs",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/9/8/5/7/8098572a6eb1c82cea2fcaabce70727d.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 1056175,
+    "titleExecutorFull": "The Killers",
+    "titleTrack": "All These Things That I've Done",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/e/9/e/e/bce9eecaaeaf65c733c56116c7c7297a.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 1055673,
+    "titleExecutorFull": "Chevelle",
+    "titleTrack": "Closure",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/6/d/1/3/2f6d13006eb775a29534d539b3c70a7d.png",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 1055650,
+    "titleExecutorFull": "Bloc Party",
+    "titleTrack": "Banquet",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/6/5/c/5/af65c5e407fa5645b48da6d448374819.png",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 1055739,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Guarded",
+    "coverOriginal": "/201411/80a28d333256ac3ad51df8f097849fdf.jpg",
+    "audiofile": "/201411/ea67526c0151fe1ddaba0277fb132be6.mp3",
+    "duration": 198,
+    "albumTitle": "Ten Thousand Fists ",
+    "year": "2005"
+  },
+  {
+    "id": 1055984,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Breathe",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/6/2/3/b/06623bb6c10be5f8798bb0c986d31b27.png",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 959042,
+    "titleExecutorFull": "The Killers",
+    "titleTrack": "Mr. Brightside",
+    "coverOriginal": "/201308/085e0e060ab982e1c555eccb38b0dd3e.jpg",
+    "audiofile": "/201212/0503353dfdf02975301ec7edaf66549a.mp3",
+    "duration": 221,
+    "albumTitle": "Hot Fuss",
+    "year": "2004"
+  },
+  {
+    "id": 1023014,
+    "titleExecutorFull": "A Perfect Circle",
+    "titleTrack": "3 Libras",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/4/6/e/c/9646ec37f23dc5b6219f0d17f4d1c3f1.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 1055850,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "Same Direction",
+    "coverOriginal": "/201608/33/4f5986cbb9edacb3906d6118ed741291.jpg",
+    "audiofile": "/201608/33/e165993309d2283f42e00741a43e7aaf.mp3",
+    "duration": 193,
+    "albumTitle": "The Reason",
+    "year": "2003"
+  },
+  {
+    "id": 1055896,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Word Up!",
+    "coverOriginal": "/201805/21/3c82fa87bfced1f3415302c0bc0a6f45.jpeg",
+    "audiofile": "/201805/21/c02099127cef41538d7193f506d30498.mp3",
+    "duration": 166,
+    "albumTitle": "Greatest Hits Vol. I",
+    "year": "2004"
+  },
+  {
+    "id": 1055827,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Know Your Enemy",
+    "coverOriginal": "/201311/3f2628d0a9188dffd2f52d16324733c3.png",
+    "audiofile": "/201804/16/9bc8881698f95a7eac1133889682f665.mp3",
+    "duration": 189,
+    "albumTitle": "21st Century Breakdown",
+    "year": "2009"
+  },
+  {
+    "id": 1056157,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "Question!",
+    "coverOriginal": "/201803/12/d5b9cb97c08c1d877a03beb15f661306.jpeg",
+    "audiofile": "/201805/21/0d37c2f71981a51cbc3c20541e716b70.mp3",
+    "duration": 200,
+    "albumTitle": "Mezmerize",
+    "year": "2005"
+  },
+  {
+    "id": 1055707,
+    "titleExecutorFull": "Dashboard Confessional",
+    "titleTrack": "Hands Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/4/d/d/2/114dd260f97b0aaabf37251820eeb3fc.png",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 1055654,
+    "titleExecutorFull": "Bon Jovi",
+    "titleTrack": "It's My Life",
+    "coverOriginal": "/201305/374e55347db0ef0cb69ad22c77f3aca5.jpg",
+    "audiofile": "/201305/72b0ac72be5cd786c5d4dfe2def3494b.mp3",
+    "duration": 222,
+    "albumTitle": "Crush",
+    "year": "2000"
+  },
+  {
+    "id": 1056071,
+    "titleExecutorFull": "Rise Against",
+    "titleTrack": "The Good Left Undone",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/d/a/0/c/4/3da0c46616e37cdfd17b9733fcf89984.png",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 1056021,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "... To Be Loved",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/0/5/b/8/9405b800749b4084559390da646dfb81.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 1056183,
+    "titleExecutorFull": "The Mars Volta",
+    "titleTrack": "The Widow",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/f/1/5/9/eaf159724cc00a405af3982f0bd1b4bb.png",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 614684,
+    "titleExecutorFull": "Muse",
+    "titleTrack": "Resistance",
+    "coverOriginal": "/201303/ef69fbb9197985eb07af1603d789f910.jpg",
+    "audiofile": "/201708/33/c256cec81eb789684c384d6982d17cc0.mp3",
+    "duration": 343,
+    "albumTitle": "The Resistance",
+    "year": "2009"
+  },
+  {
+    "id": 1055632,
+    "titleExecutorFull": "Avenged Sevenfold",
+    "titleTrack": "Unholy Confessions",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/3/8/0/2/78380205001c087902e8115fc2301d77.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 1055597,
+    "titleExecutorFull": "All That Remains",
+    "titleTrack": "Forever In Your Hands",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/3/d/8/7/c43d87ae6846702887542448381b7153.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 616159,
+    "titleExecutorFull": "The Vines",
+    "titleTrack": "Get Free",
+    "coverOriginal": "/201406/763a76300e3f505e7b18d49217adfc33.jpg",
+    "audiofile": "/201406/7e9783850964445c9499f4b33d48ff15.mp3",
+    "duration": 123,
+    "albumTitle": "Highly Evolved ",
+    "year": "2002"
+  },
+  {
+    "id": 1055888,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Freak On A Leash (Unplugged)",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/f/f/3/d/5cff3d32b8a63657c0ce7fdfa3672206.png",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 1055854,
+    "titleExecutorFull": "Hurt",
+    "titleTrack": "Wars",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/0/b/b/6/e/40bb6e7fd118d6545d26864d9255f6df.png",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 1055811,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Straight Out Of Line",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/1/3/e/5/fc13e538385e21fb5839a8590c5c42d2.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 1056056,
+    "titleExecutorFull": "Queens Of The Stone Age",
+    "titleTrack": "The Lost Art Of Keeping A Secret",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/1/f/7/9/c81f79931a6c7d4f84379b8bbe7b74f4.png",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 1033899,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Warm Machine",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/c/a/b/2/d7cab2a369f35e69935c70bcd524d5ff.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 1056229,
+    "titleExecutorFull": "Trapt",
+    "titleTrack": "Headstrong",
+    "coverOriginal": "/201805/21/7f891abd89dc3742724f4670b89090ea.jpeg",
+    "audiofile": "/201805/21/1312db6776a8df8fb5dfc0d16531bd8f.mp3",
+    "duration": 278,
+    "albumTitle": "Trapt",
+    "year": "2002"
+  },
+  {
+    "id": 1055802,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Bad Magick",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/2/9/2/9/eb29294b1d2ca9f9757e55115059f841.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 1055902,
+    "titleExecutorFull": "Lifehouse",
+    "titleTrack": "Spin",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/3/4/2/e/26342e8be8605c5a065238647fe51657.jpg",
+    "audiofile": "",
+    "duration": 293
+  },
+  {
+    "id": 1055743,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Land Of Confusion",
+    "coverOriginal": "/201411/80a28d333256ac3ad51df8f097849fdf.jpg",
+    "audiofile": "/201411/ba89a28c3cdaff7d511505aa1085b088.mp3",
+    "duration": 285,
+    "albumTitle": "Ten Thousand Fists ",
+    "year": "2005"
+  },
+  {
+    "id": 1055907,
+    "titleExecutorFull": "Limp Bizkit",
+    "titleTrack": "My Generation",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/1/e/a/4/f41ea4c458ba227756e5456d625c1184.png",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1056232,
+    "titleExecutorFull": "Trapt",
+    "titleTrack": "Who's Going Home With You Tonight?",
+    "coverOriginal": "/201805/21/442a52ba95f290b5a5e6ca160a383242.jpeg",
+    "audiofile": "/201805/21/5bd6ec04558c94224c85b448b2e0db37.mp3",
+    "duration": 210,
+    "albumTitle": "Only Through The Pain",
+    "year": "2008"
+  },
+  {
+    "id": 1056020,
+    "titleExecutorFull": "P.O.D.",
+    "titleTrack": "Youth Of The Nation",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/5/1/e/a/1d51eaa43835c2e69cf2be41625d76a4.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 1055807,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Running Blind",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/7/1/b/0/0a71b07a32ffc1f05ec1aac30881843d.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 1055890,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Hold On",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/1/1/7/a/2b117a78c11874084252f84b18de169a.png",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 1055631,
+    "titleExecutorFull": "Avenged Sevenfold",
+    "titleTrack": "Bat Country",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/b/8/c/f/93b8cf5aab70f07766f5a84770ff7e26.jpg",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 1055914,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "Given Up",
+    "coverOriginal": "/201406/ef35fddc8d093e2cfe5f37c9bdb4892e.jpg",
+    "audiofile": "/201406/e05889b16cbdd2fa9272850915713de3.mp3",
+    "duration": 187,
+    "albumTitle": "Minutes to Midnight",
+    "year": "2007"
+  },
+  {
+    "id": 1055733,
+    "titleExecutorFull": "Deftones",
+    "titleTrack": "Change (In The House Of Flies)",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/d/e/9/5/09de954de96184af6eeec920f53b1cd9.png",
+    "audiofile": "",
+    "duration": 301
+  },
+  {
+    "id": 1055619,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Cochise",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/e/1/c/2/d/4e1c2db454a74988f8befa80e735b43d.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 1056128,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "Right Here",
+    "coverOriginal": "/201805/21/238a999a5812766bc74d90cd0cb42131.jpeg",
+    "audiofile": "/201805/21/326b361d6b1e15d1af0af500ae378da7.mp3",
+    "duration": 248,
+    "albumTitle": "Chapter V",
+    "year": "2005"
+  },
+  {
+    "id": 1056105,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "If You Only Knew",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/1/f/5/c/6/c1f5c63fca6597bf88c2a6b68d238471.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 1056215,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "Animal I Have Become",
+    "coverOriginal": "/201803/12/351554fc20b67566857e0c0075598adc.jpeg",
+    "audiofile": "/201803/12/659bd9db9baca2f1f60774986a9d5710.mp3",
+    "duration": 228,
+    "albumTitle": "One X",
+    "year": "2006"
+  },
+  {
+    "id": 1055649,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "The Rock Show",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/b/8/5/1/09b8513e6eefcb6f7b8bf7d2c18adb47.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 1055893,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Right Now",
+    "coverOriginal": "/201410/297cb225e04633eb1e6342bd47a65f69.jpg",
+    "audiofile": "/201410/edad219606843c12f078ec00c6595911.mp3",
+    "duration": 189,
+    "albumTitle": "Take a Look in the Mirror",
+    "year": "2003"
+  },
+  {
+    "id": 1055974,
+    "titleExecutorFull": "My Chemical Romance",
+    "titleTrack": "Famous Last Words",
+    "coverOriginal": "/201805/21/d9a4bc60ea3b243ac94f0b6c38a3cf05.jpeg",
+    "audiofile": "/201805/21/c7c4abcac380d82ce97f417e771ab230.mp3",
+    "duration": 297,
+    "albumTitle": "The Black Parade",
+    "year": "2006"
+  },
+  {
+    "id": 1055778,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "All My Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/e/5/f/8/a2e5f8364a43a5c9d2086098b144db6d.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 1056225,
+    "titleExecutorFull": "Tool",
+    "titleTrack": "Parabola",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/9/7/9/5/299795ebcb8272d22a34a21682781819.jpg",
+    "audiofile": "",
+    "duration": 364
+  },
+  {
+    "id": 1023176,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Love Hurts",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/c/d/0/a/31cd0a03cacd15a3bf2b706f8ba639e5.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 1056223,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "The Good Life",
+    "coverOriginal": "/201805/21/ab62a0fb7fa5e3a023389943a55db3e9.jpeg",
+    "audiofile": "/201805/21/c09b01e9d9ef24af649bcbc8f1ed2f57.mp3",
+    "duration": 168,
+    "albumTitle": "Life Starts Now",
+    "year": "2015"
+  },
+  {
+    "id": 1023068,
+    "titleExecutorFull": "Cage The Elephant",
+    "titleTrack": "Ain't No Rest For The Wicked",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/4/2/b/7/fd42b756eafed96cbd706d4f4bcb1d2e.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 1056246,
+    "titleExecutorFull": "Velvet Revolver",
+    "titleTrack": "Dirty Little Thing",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/a/f/2/7/f/5af27fd7a1a4128b4e3ed720b1faf1a8.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 1055826,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Jesus Of Suburbia",
+    "coverOriginal": "/201311/e2cc330ec2a05ba5b89d3684e5522cf1.jpg",
+    "audiofile": "/201804/16/fc4f2b3ed85f36154f086bbe785892dd.mp3",
+    "duration": 544,
+    "albumTitle": "American Idiot",
+    "year": "2004"
+  },
+  {
+    "id": 1056137,
+    "titleExecutorFull": "Sum 41",
+    "titleTrack": "Fat Lip",
+    "coverOriginal": "/201805/21/12437d3446fb9782eeeb6bcf400caaab.jpeg",
+    "audiofile": "/201805/21/b83ee9287818d4d4ef0f4dbe5738b236.mp3",
+    "duration": 177,
+    "albumTitle": "All Killer No Filler",
+    "year": "2001"
+  },
+  {
+    "id": 948471,
+    "titleExecutorFull": "Drowning Pool",
+    "titleTrack": "Sinner",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/6/e/7/8/6f6e78438dbbd45f5e1926dff406d37f.jpg",
+    "audiofile": "",
+    "duration": 147
+  },
+  {
+    "id": 1055798,
+    "titleExecutorFull": "Fuel",
+    "titleTrack": "Innocent",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/d/8/0/6/42d806a21c46f133aa1d6947cb38bd8e.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 1056047,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Away From Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/5/9/4/1/da5941670bcc6715a108e1d6367de496.png",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 1055657,
+    "titleExecutorFull": "Breaking Benjamin",
+    "titleTrack": "Breath",
+    "coverOriginal": "/201805/21/687d6099a5c6fec8aa4aab7db0fc9cc1.jpeg",
+    "audiofile": "/201805/21/49f81d0487427ec4c810e24f353e83ff.mp3",
+    "duration": 215,
+    "albumTitle": "Phobia",
+    "year": "2006"
+  },
+  {
+    "id": 1056094,
+    "titleExecutorFull": "Sevendust",
+    "titleTrack": "Enemy",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/3/5/c/4/6135c466179d3d0cf1c62f135f5af7b3.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 1055796,
+    "titleExecutorFull": "Fuel",
+    "titleTrack": "Falls On Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/5/3/1/f/e/f531fea36fe9d4d4f900550cb3d16f21.png",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 1056052,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Psycho",
+    "coverOriginal": "/201805/21/210b74e81d05e88f97da0da5b87e85d8.jpeg",
+    "audiofile": "/201805/21/ae580331bb472ae98d728ff80667b31f.mp3",
+    "duration": 207,
+    "albumTitle": "Famous",
+    "year": "2007"
+  },
+  {
+    "id": 1055677,
+    "titleExecutorFull": "Chevelle",
+    "titleTrack": "The Clincher",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/9/1/c/6/3491c6d9bb5908cc01459175c6ef7aa5.png",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 1055910,
+    "titleExecutorFull": "Limp Bizkit",
+    "titleTrack": "Take A Look Around",
+    "coverOriginal": "/201803/12/b7ff6a85b1e6e453ad5dba069e017698.jpg",
+    "audiofile": "/201803/12/dc559f699530f0fcdd8b791584ae48c8.mp3",
+    "duration": 313,
+    "albumTitle": "Greatest Hitz",
+    "year": "2005"
+  },
+  {
+    "id": 638645,
+    "titleExecutorFull": "Alter Bridge",
+    "titleTrack": "Open Your Eyes",
+    "coverOriginal": "/201805/21/2677d213b4b811d4da3f94568474da57.jpeg",
+    "audiofile": "/201805/21/0cfd4eb2ec627ddf73f5ed611581935e.mp3",
+    "duration": 293,
+    "albumTitle": "One Day Remains",
+    "year": "2004"
+  },
+  {
+    "id": 1055741,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Inside The Fire",
+    "coverOriginal": "/201411/e8df069218aba7ff6530778fef89621e.jpg",
+    "audiofile": "/201411/261dd60aa3d654bb7cd085f6f9535c68.mp3",
+    "duration": 227,
+    "albumTitle": "Indestructible",
+    "year": "2008"
+  },
+  {
+    "id": 1055879,
+    "titleExecutorFull": "Kaiser Chiefs",
+    "titleTrack": "I Predict A Riot",
+    "coverOriginal": "/201308/6cabdd0fb8a332991a63de21d99e8fc9.jpg",
+    "audiofile": "/201308/fa3af4db2bec51bd19ea1df018674cfc.mp3",
+    "duration": 231,
+    "albumTitle": "Employment",
+    "year": "2005"
+  },
+  {
+    "id": 1056120,
+    "titleExecutorFull": "Sparta",
+    "titleTrack": "Taking Back Control",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/1/8/9/8/4/e189846796a4fcb80e6df9fe7239cd52.png",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 958992,
+    "titleExecutorFull": "Silversun Pickups",
+    "titleTrack": "Lazy Eye",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/b/6/8/f/5eb68f7079785c302dd75c5ca1737239.jpg",
+    "audiofile": "",
+    "duration": 357
+  },
+  {
+    "id": 1056025,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Getting Away With Murder",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/e/f/e/3/a6efe362eb8a0820c65969900c0d26cd.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 1055744,
+    "titleExecutorFull": "Disturbed",
+    "titleTrack": "Liberate",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/6/8/a/9/c368a9670d93abeede12044a8afee989.png",
+    "audiofile": "",
+    "duration": 367
+  },
+  {
+    "id": 1055731,
+    "titleExecutorFull": "DEFAULT",
+    "titleTrack": "Wasting My Time",
+    "coverOriginal": "/201805/21/38aab1cc007a9edc6430c108ca16f6a1.jpeg",
+    "audiofile": "/201805/21/d6cdde3b08e9532a455063b3719d8a76.mp3",
+    "duration": 253,
+    "albumTitle": "The Fallout",
+    "year": "2001"
+  },
+  {
+    "id": 1055877,
+    "titleExecutorFull": "Jimmy Eat World",
+    "titleTrack": "The Middle",
+    "coverOriginal": "/201703/11/d32e90700261bb99ba72b8dfca587dd3.jpg",
+    "audiofile": "/201703/11/5b29c39520e6fa6e8ddc1a0e814cec42.mp3",
+    "duration": 164,
+    "albumTitle": "Bleed American",
+    "year": "2001"
+  },
+  {
+    "id": 1023407,
+    "titleExecutorFull": "The Strokes",
+    "titleTrack": "Heart In A Cage",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/8/5/4/3/8/385438f32f8c205bfb35157d530b508b.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 1023394,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "Hammerhead",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/8/7/8/a/9/8878a917b8de4f206267198bd5a14fcb.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 1055771,
+    "titleExecutorFull": "Five Finger Death Punch",
+    "titleTrack": "The Bleeding",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/f/4/2/d/3/0f42d3a87afe3d9a7b272c16186297a0.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 1056030,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Time Is Running Out",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/1/8/4/2/6418429da4fb9337114120eb7c00ac19.png",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 1056113,
+    "titleExecutorFull": "Slipknot",
+    "titleTrack": "Duality",
+    "coverOriginal": "/201810/41/6ad945648911875439a15ad4c9098f46.jpeg",
+    "audiofile": "/201810/41/2478006c97b12a1fc6cd93cb142af9aa.mp3",
+    "duration": 257,
+    "albumTitle": "Duality (Jauz X Sullivan King Remix)",
+    "year": "2014"
+  },
+  {
+    "id": 1055999,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Too Bad",
+    "coverOriginal": "/201410/71c46457c55e680ce02ecf32e46fd520.jpg",
+    "audiofile": "/201410/1979b853db2cca8382993a5bfa6b5054.mp3",
+    "duration": 229,
+    "albumTitle": "Silver Side Up",
+    "year": "2001"
+  },
+  {
+    "id": 1055665,
+    "titleExecutorFull": "Buckcherry",
+    "titleTrack": "Everything",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/c/4/1/8/6cc418103942939f1d59c34505e9b0f5.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 1056247,
+    "titleExecutorFull": "Velvet Revolver",
+    "titleTrack": "She Builds Quick Machines",
+    "coverOriginal": "/201805/21/d229bda451264a70e4a62fb1d903913c.jpeg",
+    "audiofile": "/201805/21/71c6cddf7e28c1a2fbf758942c80c5ab.mp3",
+    "duration": 241,
+    "albumTitle": "Libertad",
+    "year": "2007"
+  },
+  {
+    "id": 1055600,
+    "titleExecutorFull": "American Hi-Fi",
+    "titleTrack": "The Art Of Losing",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/d/d/e/5/c2dde53d8cad2dd3eab477df706358f0.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 1056066,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "Dani California",
+    "coverOriginal": "/201307/4e6b08e72ba3803d7b67eb5450279bcc.jpg",
+    "audiofile": "/201803/12/6f818b3583912ff33146530a9e6ba7fb.mp3",
+    "duration": 279,
+    "albumTitle": "Stadium Arcadium CD1",
+    "year": "2006"
+  },
+  {
+    "id": 1056106,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "Simple Man",
+    "coverOriginal": "/202008/33/e9ee807921ace67066e88542fe1b0c1f.jpeg",
+    "audiofile": "/202008/33/17f5a45ea16be23303886e09474c2642.mp3",
+    "duration": 261,
+    "albumTitle": "Simple Man",
+    "year": "2004"
+  },
+  {
+    "id": 1056208,
+    "titleExecutorFull": "Theory Of A Deadman",
+    "titleTrack": "No Surprise",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/6/7/6/b/d/d676bdedee9d4f2b4a88c94964d76594.png",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 1055659,
+    "titleExecutorFull": "Breaking Benjamin",
+    "titleTrack": "Polyamorous",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/e/f/c/3/4defc37f731f32b6a6b8c63895476483.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 1056220,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "Never Too Late",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/e/4/b/9/7/fe4b975ceb367cd50fde4766795d0051.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 1055908,
+    "titleExecutorFull": "Limp Bizkit",
+    "titleTrack": "My Way",
+    "coverOriginal": "/201805/21/e7cea74795c820cce881d9d4c17f8232.jpeg",
+    "audiofile": "/201805/21/f2d8424d9f5e821a98fd8dc975a57ba1.mp3",
+    "duration": 270,
+    "albumTitle": "Greatest Hits",
+    "year": "2005"
+  },
+  {
+    "id": 1055565,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Loser",
+    "coverOriginal": "/201407/9302157624ccf6adac1d830a9fe01736.jpg",
+    "audiofile": "/201407/1c0add198c381d8f34e22c4b554c5b03.mp3",
+    "duration": 260,
+    "albumTitle": "The Better Life",
+    "year": "2000"
+  },
+  {
+    "id": 1049836,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "She Hates Me",
+    "coverOriginal": "/201805/21/f3d887514dc3be45e77f1c6a7fc81e21.jpeg",
+    "audiofile": "/201805/21/88090039b91400b94915023d99be8e54.mp3",
+    "duration": 214,
+    "albumTitle": "Best OfExplicit Version",
+    "year": "2010"
+  },
+  {
+    "id": 1056040,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Life Wasted",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/2/e/5/a/3/32e5a3107802a467c45177848b3c844e.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 1056228,
+    "titleExecutorFull": "Trapt",
+    "titleTrack": "Contagious",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/2/7/2/3/d2272364ab4a878994b965a0829cb260.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 1055891,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Make Me Bad",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/1/e/d/8/6c1ed8769c46efdfbe21fb8fc06e2bf9.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 1055702,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "One Last Breath",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/9/e/8/0/a79e800b04c735eb651df661a326994e.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 662847,
+    "titleExecutorFull": "Alter Bridge",
+    "titleTrack": "Rise Today",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/4/8/4/e/97484eb31ff66d2970a39503c311ce72.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 1055885,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Coming Undone",
+    "coverOriginal": "/201410/22935b6564629e139ff1c3eee4cd4f91.jpg",
+    "audiofile": "/201410/9985e319936311249a3b66887e12ba54.mp3",
+    "duration": 198,
+    "albumTitle": "See You on the Other Side",
+    "year": "2005"
+  },
+  {
+    "id": 1055806,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Re-Align",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/7/1/b/0/0a71b07a32ffc1f05ec1aac30881843d.jpg",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 1055887,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Evolution",
+    "coverOriginal": "/201410/e97b1d96a0a88e3a077b5d80d3602d56.jpeg",
+    "audiofile": "/201410/c4f78ccad5b6d3c6ae5a4f12d9c23803.mp3",
+    "duration": 215,
+    "albumTitle": "Untitled",
+    "year": "2007"
+  },
+  {
+    "id": 1056102,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "Fly From The Inside",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/3/a/8/3/973a83cd9bdadfd6c51b77f59f550a3f.png",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 1056019,
+    "titleExecutorFull": "A Silent Film",
+    "titleTrack": "Will You",
+    "coverOriginal": "/201806/26/d43219079d233d79af396507eb61bac1.jpeg",
+    "audiofile": "/201806/26/97e8b4f83c2fb1f18a85294057995dd6.mp3",
+    "duration": 214,
+    "albumTitle": "The City That Sleeps",
+    "year": "2008"
+  },
+  {
+    "id": 1056005,
+    "titleExecutorFull": "No Doubt",
+    "titleTrack": "It's My Life",
+    "coverOriginal": "/201608/44d1ac14c8eb433e4860cd1f7c5d5a82.jpg",
+    "audiofile": "/201608/8a6b0e39930e936d561a5904e1d0b052.mp3",
+    "duration": 224,
+    "albumTitle": "It's My Life",
+    "year": "2003"
+  },
+  {
+    "id": 1055904,
+    "titleExecutorFull": "Limp Bizkit",
+    "titleTrack": "Behind Blue Eyes",
+    "coverOriginal": "/201306/7b0e43d2baedeb43d368188b9f84beeb.jpg",
+    "audiofile": "/201707/28/8d5eb83a0330206fbb23c282371ae6d7.mp3",
+    "duration": 361,
+    "albumTitle": "Results May Vary",
+    "year": "2003"
+  },
+  {
+    "id": 1055734,
+    "titleExecutorFull": "Deftones",
+    "titleTrack": "Hole In The Earth",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/b/d/2/f/3/6bd2f37ba577afed41213904b7b00fa3.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 1055671,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "The People That We Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/3/4/0/8/7734082e6968d54a650f3da079717c6e.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 1056219,
+    "titleExecutorFull": "Three Days Grace",
+    "titleTrack": "Just Like You",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/5/c/b/5/fb5cb5213423ec58ac746c40406039eb.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 1055872,
+    "titleExecutorFull": "Jimmy Eat World",
+    "titleTrack": "Big Casino",
+    "coverOriginal": "/201703/11/03c0865afea069713b5a639f965f0ad5.jpg",
+    "audiofile": "/201703/11/3e176383de46dce2c958f9a50d853ba6.mp3",
+    "duration": 216,
+    "albumTitle": "Chase This Light (CD 1)",
+    "year": "2007"
+  },
+  {
+    "id": 1055700,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Bullets",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/9/e/8/0/a79e800b04c735eb651df661a326994e.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 1049835,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Drift & Die",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/d/b/e/1/0adbe148bc49f0d73c7ac641063e436f.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 1055580,
+    "titleExecutorFull": "A Perfect Circle",
+    "titleTrack": "Weak And Powerless",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/3/6/9/1/d53691c7b5d932f57d56bcdf5f5852b9.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 1055834,
+    "titleExecutorFull": "Hawthorne Heights",
+    "titleTrack": "Saying Sorry",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/f/e/2/5/45fe25cadce77d7c76e872f1eb385fe4.png",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 1055818,
+    "titleExecutorFull": "Good Charlotte",
+    "titleTrack": "The River",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/a/c/a/1/4caca102d94b5c482ee81eebe98fb8d2.png",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 2713052,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Somebody Someone",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/f/3/4/7/c/9f347c2c50f99659ad61ab6bf3dee631.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 1023364,
+    "titleExecutorFull": "The Hives",
+    "titleTrack": "Hate To Say I Told You So",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/e/9/c/f/43e9cf3ca059e61c7cc262e117b12ad4.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 1056201,
+    "titleExecutorFull": "The White Stripes",
+    "titleTrack": "Fell In Love With A Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/7/7/7/c/f/b777cfa6a88ff078a76b845e56a2c829.jpg",
+    "audiofile": "",
+    "duration": 110
+  },
+  {
+    "id": 1055729,
+    "titleExecutorFull": "Def Leppard",
+    "titleTrack": "Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/c/6/a/1/4cc6a1777e1644b0c13fb1d19d2021f9.png",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 1055670,
+    "titleExecutorFull": "Bullet For My Valentine",
+    "titleTrack": "Waking The Demon",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/4/9/5/7/2c4957f581783991e4a2716b442288d1.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 1055961,
+    "titleExecutorFull": "Mudvayne",
+    "titleTrack": "Happy?",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/d/f/d/a/9/edfda90fd7e559d01c4f3a798b52b082.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 1055783,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Long Road To Ruin",
+    "coverOriginal": "/201803/12/69902c9db5440d1de27e5b26d94f90e7.jpeg",
+    "audiofile": "/201803/12/5dc7500116c47a57ee6ce63ac197827c.mp3",
+    "duration": 223,
+    "albumTitle": "Echoes, Silence, Patience And Grace",
+    "year": "2007"
+  },
+  {
+    "id": 1056207,
+    "titleExecutorFull": "Theory Of A Deadman",
+    "titleTrack": "Bad Girlfriend",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/7/3/a/a/c/173aac94e3edfa036a4063c198b1ce75.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 1055629,
+    "titleExecutorFull": "Avenged Sevenfold",
+    "titleTrack": "Afterlife",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/0/2/e/6/2/802e62c4572c71950c2ad9f327cc7ba6.jpg",
+    "audiofile": "",
+    "duration": 353
+  },
+  {
+    "id": 1055861,
+    "titleExecutorFull": "Iron Maiden",
+    "titleTrack": "The Wicker Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/0/1/d/5/1501d507277408d6f792a9bf26b25348.png",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 1055844,
+    "titleExecutorFull": "Hoobastank",
+    "titleTrack": "Crawling In The Dark",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/4/1/9/4/424194ba730fd7e46344dcd4b3f9f735.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 1055589,
+    "titleExecutorFull": "AFI",
+    "titleTrack": "Miss Murder",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/6/6/0/0/0/d660002174a103f0f694f798c6681ca1.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 1055856,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Nice To Know You",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/1/e/d/3/941ed3751e2501b459afdd4c94f97b66.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 1056133,
+    "titleExecutorFull": "Stone Sour",
+    "titleTrack": "Made Of Scars",
+    "coverOriginal": "/201805/21/033eca3ad082c9efa84148fcffb0d499.jpeg",
+    "audiofile": "/201805/21/c46fdea8a64271c40bfbad41d067383d.mp3",
+    "duration": 200,
+    "albumTitle": "Come What(Ever) May",
+    "year": "2006"
+  },
+  {
+    "id": 1055699,
+    "titleExecutorFull": "Crazy Town",
+    "titleTrack": "Drowning",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/d/1/b/0/96d1b0b40a6f2eadd1c1523a187ac24f.png",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 105910,
+    "titleExecutorFull": "SR-71",
+    "titleTrack": "Right Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/d/e/c/6/04dec6448dfd183668fc22c026f55956.png",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 1056115,
+    "titleExecutorFull": "Slipknot",
+    "titleTrack": "Vermilion",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/f/6/6/9/d8f669be38590b8b90e25d6017491d6b.png",
+    "audiofile": "",
+    "duration": 328
+  },
+  {
+    "id": 595990,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "Snow (Hey Oh)",
+    "coverOriginal": "/201307/4e6b08e72ba3803d7b67eb5450279bcc.jpg",
+    "audiofile": "/201803/12/012e5101bb3581ffc619bfbd4c797c63.mp3",
+    "duration": 332,
+    "albumTitle": "Stadium Arcadium CD1",
+    "year": "2006"
+  },
+  {
+    "id": 1055648,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "Man Overboard",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/6/2/1/a/b/8621abfe60a4482b36aaef6fe965d06b.png",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 1055825,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Holiday",
+    "coverOriginal": "/201311/e2cc330ec2a05ba5b89d3684e5522cf1.jpg",
+    "audiofile": "/201804/16/673ad0ef02ca3abd9000bd836a9ddafb.mp3",
+    "duration": 232,
+    "albumTitle": "American Idiot",
+    "year": "2004"
+  },
+  {
+    "id": 958991,
+    "titleExecutorFull": "Shinedown",
+    "titleTrack": "Second Chance",
+    "coverOriginal": "/201805/21/f8341de7ed75b4f69d45fb5b3dadef09.jpeg",
+    "audiofile": "/201805/21/ff1b5648cc3c630dce3c4db18eaabc00.mp3",
+    "duration": 218,
+    "albumTitle": "Second ChanceInternational",
+    "year": "2009"
+  },
+  {
+    "id": 1056163,
+    "titleExecutorFull": "Taproot",
+    "titleTrack": "Poem",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/1/5/c/1/f/415c1f9f1967cb9a34f6e0e1f3e48764.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 1056022,
+    "titleExecutorFull": "Papa Roach",
+    "titleTrack": "Between Angels And Insects",
+    "coverOriginal": "/201410/a209fce47d8192cd2d745c3641fe4b8a.jpg",
+    "audiofile": "/201410/5ee103d84ccffc7b89254ee9ebcdf24a.mp3",
+    "duration": 233,
+    "albumTitle": "Infest ",
+    "year": "2000"
+  },
+  {
+    "id": 1055922,
+    "titleExecutorFull": "Linkin Park",
+    "titleTrack": "One Step Closer",
+    "coverOriginal": "/201406/a4246e766122254f8dd6ec6de53a56ea.png",
+    "audiofile": "/201406/7e3038e2217bf88f10ea7206813825e5.mp3",
+    "duration": 154,
+    "albumTitle": "Hybrid Theory",
+    "year": "2000"
+  },
+  {
+    "id": 1056013,
+    "titleExecutorFull": "2Hounds",
+    "titleTrack": "Boom",
+    "coverOriginal": "/202110/40/0a58d5663cb5215635e20c2e313caaa3.jpeg",
+    "audiofile": "/202110/40/e60aba27014e04ec7a0dd60938074442.mp3",
+    "duration": 162,
+    "albumTitle": "Boom",
+    "year": "2020"
+  },
+  {
+    "id": 1056182,
+    "titleExecutorFull": "The Kooks",
+    "titleTrack": "Always Where I Need to Be",
+    "coverOriginal": "/201903/12/8b7099982e80f59fbda382636899d761.jpeg",
+    "audiofile": "/201903/12/c98135bbee7d0de68942151f06387f99.mp3",
+    "duration": 158,
+    "albumTitle": "Always Where I Need to Be"
+  },
+  {
+    "id": 1055774,
+    "titleExecutorFull": "Flyleaf",
+    "titleTrack": "All Around Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/3/c/a/7/a03ca74afe2725670924604332b6f92e.jpg",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 958618,
+    "titleExecutorFull": "Finger Eleven",
+    "titleTrack": "One Thing",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/0/4/b/8/2/004b82725c02d7ba5bd3ff5e595ecd12.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 1055644,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/b/0/4/a/aab04a4a2153b1ea4ceb9c2a897b237e.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 1023173,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Anna-Molly",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/a/1/9/f/a/8a19fa9d00c7d82cc92867792ed66c73.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 1056186,
+    "titleExecutorFull": "The Offspring",
+    "titleTrack": "Defy You",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/8/c/c/9/3/18cc9386abb1ac6fc4f847a9264b65b8.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1055829,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "Waiting",
+    "coverOriginal": "/201311/e2cc330ec2a05ba5b89d3684e5522cf1.jpg",
+    "audiofile": "/201803/12/d5b2e9c447f0f1bd800e49c52c50b209.mp3",
+    "duration": 161,
+    "albumTitle": "American Idiot",
+    "year": "2004"
+  },
+  {
+    "id": 1055997,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Side Of A Bullet",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/d/9/5/2/26d952cf05ae1b8c76110244a0eaf11c.png",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 2604238,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Trash",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/f/3/4/7/c/9f347c2c50f99659ad61ab6bf3dee631.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 1055873,
+    "titleExecutorFull": "Jimmy Eat World",
+    "titleTrack": "Bleed American",
+    "coverOriginal": "/201703/11/d32e90700261bb99ba72b8dfca587dd3.jpg",
+    "audiofile": "/201703/11/3dcbe6cd0dd93fd3432d1e2a385cfd5f.mp3",
+    "duration": 180,
+    "albumTitle": "Bleed American",
+    "year": "2001"
+  },
+  {
+    "id": 1056131,
+    "titleExecutorFull": "Stereophonics",
+    "titleTrack": "Dakota",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/d/5/f/1/4cd5f1c1006dfc1f6571238cc48a825d.png",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 1056258,
+    "titleExecutorFull": "YELLOWCARD",
+    "titleTrack": "Ocean Avenue",
+    "coverOriginal": "/202103/13/ae3e6a2eddda10a53c42c5338585e309.jpeg",
+    "audiofile": "/202103/13/ef98246e769c611d5667b85271361cf5.mp3",
+    "duration": 211,
+    "albumTitle": "Ocean Avenue. Remix",
+    "year": "2021"
+  },
+  {
+    "id": 1055626,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Show Me How To Live",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/f/4/8/7/2ef487c9b0143751fe834b333503900a.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 1055929,
+    "titleExecutorFull": "Allison Moorer",
+    "titleTrack": "Heaven",
+    "coverOriginal": "/201808/32/9872e143fa93c55851058ec5683e663e.jpeg",
+    "audiofile": "/201808/32/5441788481d9f90e1a1187e3de955be0.mp3",
+    "duration": 275,
+    "albumTitle": "The Ultimate Collection",
+    "year": "2008"
+  },
+  {
+    "id": 959005,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "It's Been Awhile",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/e/9/6/8/fae9684a8f4474702a05f02fe31a2ab2.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 1055586,
+    "titleExecutorFull": "AFI",
+    "titleTrack": "Girl's Not Grey",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/2/a/e/2/5/e2ae254086227c95dcf1d03c49e68156.png",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 1055623,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Original Fire",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/6/1/4/6/736146fb7874679ee56c27ebe61f0750.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 1055937,
+    "titleExecutorFull": "Marilyn Manson",
+    "titleTrack": "Tainted Love",
+    "coverOriginal": "/201408/6233ba5cb97b801a9777ff8930e84598.jpg",
+    "audiofile": "/201408/d597f20b7efaaf8eefc5f0b357f839e5.mp3",
+    "duration": 198,
+    "albumTitle": "The Golden Age of Grotesque",
+    "year": "2003"
+  },
+  {
+    "id": 1056154,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "Hypnotize",
+    "coverOriginal": "/201805/21/c525af688477113d4560c4171f8a5cb1.jpeg",
+    "audiofile": "/201805/21/464f70621cdfcb136bdba24928c0fb79.mp3",
+    "duration": 187,
+    "albumTitle": "Hypnotize",
+    "year": "2005"
+  },
+  {
+    "id": 1055906,
+    "titleExecutorFull": "Limp Bizkit",
+    "titleTrack": "Eat You Alive",
+    "coverOriginal": "/201306/7b0e43d2baedeb43d368188b9f84beeb.jpg",
+    "audiofile": "/201306/6f0dc2625fd3900bd0b26f415fcd1206.mp3",
+    "duration": 235,
+    "albumTitle": "Results May Vary",
+    "year": "2003"
+  },
+  {
+    "id": 1055821,
+    "titleExecutorFull": "Green Day",
+    "titleTrack": "American Idiot",
+    "coverOriginal": "/201311/e2cc330ec2a05ba5b89d3684e5522cf1.jpg",
+    "audiofile": "/201803/12/d0f33d08b27735b2e437f8ed3eb7d37f.mp3",
+    "duration": 173,
+    "albumTitle": "American Idiot",
+    "year": "2004"
+  },
+  {
+    "id": 1056050,
+    "titleExecutorFull": "Puddle Of Mudd",
+    "titleTrack": "Heel Over Head",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/a/5/9/4/1/da5941670bcc6715a108e1d6367de496.png",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 1056032,
+    "titleExecutorFull": "Paramore",
+    "titleTrack": "Crushcrushcrush",
+    "coverOriginal": "/202002/09/c6e36a2caa34384a631165b0fa762a13.jpeg",
+    "audiofile": "/202002/09/a93bbe37f2fbca668b1b1eb038f69102.mp3",
+    "duration": 215,
+    "albumTitle": "crushcrushcrush",
+    "year": "2020"
+  },
+  {
+    "id": 1056156,
+    "titleExecutorFull": "System Of A Down",
+    "titleTrack": "Lonely Day",
+    "coverOriginal": "/201805/21/c525af688477113d4560c4171f8a5cb1.jpeg",
+    "audiofile": "/201805/21/4c048ebf72a7289717c0fe8a4d211f85.mp3",
+    "duration": 166,
+    "albumTitle": "Hypnotize",
+    "year": "2005"
+  },
+  {
+    "id": 1055840,
+    "titleExecutorFull": "Hinder",
+    "titleTrack": "Lips Of An Angel",
+    "coverOriginal": "/201805/21/979cdfba02c569c14ae650d0b839713c.jpeg",
+    "audiofile": "/201805/21/df80d8e72e44b8a50c1fb069b5a81085.mp3",
+    "duration": 255,
+    "albumTitle": "Extreme Behavior",
+    "year": "2005"
+  },
+  {
+    "id": 2840069,
+    "titleExecutorFull": "Korn",
+    "titleTrack": "Falling Away From Me",
+    "coverOriginal": "/201410/0a239cdb31fe5af8ed19c55f7672eb45.jpg",
+    "audiofile": "/201410/4dc18b27a51262dc85ca7effadaa0db1.mp3",
+    "duration": 266,
+    "albumTitle": "Issues",
+    "year": "1999"
+  },
+  {
+    "id": 1055804,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Greed",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/2/9/2/9/eb29294b1d2ca9f9757e55115059f841.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 1055576,
+    "titleExecutorFull": "A Perfect Circle",
+    "titleTrack": "Judith",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/4/6/e/c/9646ec37f23dc5b6219f0d17f4d1c3f1.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 1055558,
+    "titleExecutorFull": "3 Doors Down",
+    "titleTrack": "Duck And Run",
+    "coverOriginal": "/201407/9302157624ccf6adac1d830a9fe01736.jpg",
+    "audiofile": "/201407/852fd603a10b2e3dea90589b0c8aa849.mp3",
+    "duration": 228,
+    "albumTitle": "The Better Life",
+    "year": "2000"
+  },
+  {
+    "id": 1056248,
+    "titleExecutorFull": "Velvet Revolver",
+    "titleTrack": "Slither",
+    "coverOriginal": "/202104/17/c981ec8ca347576775ef5ee61b180495.jpeg",
+    "audiofile": "/202104/17/22b75cdbf642f7567c87b9e2edaad6a0.mp3",
+    "duration": 246,
+    "albumTitle": "Slither",
+    "year": "2004"
+  },
+  {
+    "id": 958872,
+    "titleExecutorFull": "Nickelback",
+    "titleTrack": "Gotta Be Somebody",
+    "coverOriginal": "/201410/725acad8eab7077b7fc42f60a5be69a0.jpg",
+    "audiofile": "/201410/5a2b8b7759754a5ad59c02ef79968d10.mp3",
+    "duration": 249,
+    "albumTitle": "Dark Horse",
+    "year": "2008"
+  },
+  {
+    "id": 1055809,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Shine Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/d/d/5/4/d/1dd54dc7db64d9cfd7a0514bd27d0981.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 1056093,
+    "titleExecutorFull": "Sevendust",
+    "titleTrack": "Driven",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/2/c/6/5/d/22c65dfffe74b614c407c9f933c4b2f4.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 1056214,
+    "titleExecutorFull": "Third Eye Blind",
+    "titleTrack": "Never Let You Go",
+    "coverOriginal": "/201809/39/c210f142ddcd0fbbec0543699978e367.jpeg",
+    "audiofile": "/201809/39/e9274d32c02044375ccad13b36586a06.mp3",
+    "duration": 131,
+    "albumTitle": "Never Let You Go",
+    "year": "2000"
+  },
+  {
+    "id": 1023297,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "The Zephyr Song",
+    "coverOriginal": "/201905/21/ffe437d1b62cfdcac7cb319f74be94a0.jpeg",
+    "audiofile": "/201905/21/b75360cb84cfe5eeac52deae3589f3f6.mp3",
+    "duration": 251,
+    "albumTitle": "Live At Slane Castle",
+    "year": "2003"
+  },
+  {
+    "id": 1055703,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Weathered",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/9/e/8/0/a79e800b04c735eb651df661a326994e.jpg",
+    "audiofile": "",
+    "duration": 333
+  },
+  {
+    "id": 1055643,
+    "titleExecutorFull": "Blink-182",
+    "titleTrack": "Always",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/c/2/5/b/d2c25b1f16f34b21b8f110968c18d748.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 1055613,
+    "titleExecutorFull": "Arctic Monkeys",
+    "titleTrack": "Fluorescent Adolescent",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/e/d/0/b/a7ed0be1775572fc01c6653479a495e8.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 1055810,
+    "titleExecutorFull": "Godsmack",
+    "titleTrack": "Speak",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/6/5/d/4/5865d4963b6592f090518b9e9d3d4e3d.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 698818,
+    "titleExecutorFull": "Kaiser Chiefs",
+    "titleTrack": "Ruby",
+    "coverOriginal": "/201308/59c9396950104b739ed262c365fcd887.jpg",
+    "audiofile": "/201803/12/1dcffd4101547e23afe10a01ec8006dd.mp3",
+    "duration": 199,
+    "albumTitle": "Yours Truly, Angry Mob",
+    "year": "2007"
+  },
+  {
+    "id": 1055875,
+    "titleExecutorFull": "Jimmy Eat World",
+    "titleTrack": "Pain",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/0/b/5/c/980b5c679ea32aca64c0ec6769f3588b.jpg",
+    "audiofile": "",
+    "duration": 181
+  },
+  {
+    "id": 1056064,
+    "titleExecutorFull": "Red Hot Chili Peppers",
+    "titleTrack": "By The Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/8/6/0/f/2/5860f288481f1e4aacd7f90c05c7c419.png",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 1056119,
+    "titleExecutorFull": "Soil",
+    "titleTrack": "Redefine",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/6/e/b/5/7f6eb51c5107ca5c2f9a1586c78980da.png",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 1056044,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Thin Air",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/a/8/f/1/d0a8f1a9fdb19f8b350cd69a8bc7117e.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 1055608,
+    "titleExecutorFull": "Apocalyptica",
+    "titleTrack": "I Don't Care",
+    "coverOriginal": "/201708/34/d8724547a013a8a82974b407692ea789.jpeg",
+    "audiofile": "/201708/34/3a905207d2d1fcb6d6638a83333c6c5d.mp3",
+    "duration": 215,
+    "albumTitle": "Worlds Collide",
+    "year": "2007"
+  },
+  {
+    "id": 1023205,
+    "titleExecutorFull": "Brian T. Littrell",
+    "titleTrack": "Over My Head",
+    "coverOriginal": "/201903/11/d0fc674dd396c3573e4d2bc720d6dced.jpeg",
+    "audiofile": "/201903/11/2af9de4891efe617f046750ea7f43169.mp3",
+    "duration": 187,
+    "albumTitle": "Welcome Home",
+    "year": "2006"
+  },
+  {
+    "id": 1056123,
+    "titleExecutorFull": "Staind",
+    "titleTrack": "Falling",
+    "coverOriginal": "/201805/21/f0da8df28add7819476b64e9403108bf.png",
+    "audiofile": "/201805/21/b6c0ff0a7a23c265579f7049eee46f3c.mp3",
+    "duration": 257,
+    "albumTitle": "Chapter V (Limited Edition) CD1",
+    "year": "2005"
+  },
+  {
+    "id": 1055857,
+    "titleExecutorFull": "Incubus",
+    "titleTrack": "Talk Shows On Mute",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/8/b/1/e/778b1ea934de88c91f1473357f98b2da.png",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 1055624,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Out Of Exile",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/d/b/7/0/15db708284ad63899cc3858594fa4003.png",
+    "audiofile": "",
+    "duration": 299
+  }
+]

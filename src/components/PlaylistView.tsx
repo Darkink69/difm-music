@@ -1,3 +1,5 @@
+// PlaylistView.tsx
+
 import { useMemo, useState } from "react";
 import { useChannelTracks } from "../hooks/useChannelTracks";
 import type { ActiveChannelInfo } from "../types/track";

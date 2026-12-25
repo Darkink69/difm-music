@@ -1,3 +1,4 @@
+// TrackRow.tsx
 import { useFavorites } from "../hooks/useFavorites";
 import type { ActiveChannelInfo, Track } from "../types/track";
 import { buildAudioUrl, buildImageUrl, formatDuration } from "../utils/format";

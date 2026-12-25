@@ -1,3 +1,5 @@
+// useChannels.ts
+
 import { useEffect, useState } from "react";
 import { fetchChannels } from "../api/channels";
 import type { Channel } from "../types/channel";

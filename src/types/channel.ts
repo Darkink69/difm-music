@@ -1,3 +1,5 @@
+// channel.ts
+
 export interface ChannelImages {
   default?: string;
   compact?: string;

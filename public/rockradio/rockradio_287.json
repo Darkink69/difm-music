@@ -1,0 +1,5380 @@
+[
+  {
+    "id": 596188,
+    "titleExecutorFull": "Seven Mary Three",
+    "titleTrack": "Cumbersome",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/9/d/5/3/3/99d533b2b28b809355a63dae639c41fa.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 639402,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Stone",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/8/a/6/b/248a6badd7106ecd0d2ae88c97825bdd.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 726421,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Dead & Bloated",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/f/1/b/3/a6f1b3fc0c29522a2b6e8f26ad5117ba.jpg",
+    "audiofile": "",
+    "duration": 310
+  },
+  {
+    "id": 596909,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Holy Roller",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/0/4/c/4/b/104c4b17063fc7f1e594cdce44ca4ab6.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 735102,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Leafy Incline",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/3/8/b/6/9/538b693595253c887d7986acb811feb9.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 596363,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Rusty Cage",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/5/9/1/1/14591101810dd22f753209ffc667ab1a.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 676736,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Thru Fade Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/1/3/3/a/ee133a76b43ff65ab203876746db958a.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 705489,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Stain",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/3/e/7/4/343e74d79eec6b92a2c96ef2f73fe408.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 689112,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Blow Up the Outside World",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/6/5/7/f/9e657f120fa3dd279d3090490c1b03f9.jpg",
+    "audiofile": "",
+    "duration": 348
+  },
+  {
+    "id": 796142,
+    "titleExecutorFull": "Lullwater",
+    "titleTrack": "Blind",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/0/9/e/8/8/d09e88f51092930aa2bd54aed41acba0.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 596291,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Misery",
+    "coverOriginal": "/201809/39/c23ea9005740d7f131164c3663ca429f.jpeg",
+    "audiofile": "/201809/39/8df73d7bcda4a802f7e58cdd6ab5951b.mp3",
+    "duration": 262,
+    "albumTitle": "Misery",
+    "year": "1995"
+  },
+  {
+    "id": 601285,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Personal Holloway",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/b/4/8/0/b5b480076856bf778b8255e2a99667ce.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 614003,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Revelations",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/0/4/b/2/2b04b2fbc2f245f816fa44f1737fde3a.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 663371,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Japanese Freight Train",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/b/5/9/b/e9b59be12f2f2155838cbd634de54eac.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 592844,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "What If",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/4/2/e/2/b542e2fb3a49feb68f7845bcff283089.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 594860,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Radio Friendly Unit Shifter",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/1/c/9/c/4c1c9c65cd283784b061ab95eee13207.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 596325,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Black Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/5/c/9/0/755c90db74ca0f232d30dd41be945849.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 609305,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Got Some",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/6/c/4/4/3/36c443d89f885fff658ae1af72fa08b9.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 609300,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Force of Nature",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/1/5/a/5/1415a5ff3ca8ee1ee62fe8c2cf7421bd.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 596356,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Outshined",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/f/6/9/3/0df693ad8ee49a8590edec42ef8a8192.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 597190,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Whale & Wasp",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/a/0/8/0/0da080e848ffd742729912b565a13356.jpg",
+    "audiofile": "",
+    "duration": 157
+  },
+  {
+    "id": 600712,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Asking for It",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/3/a/2/e/7f3a2e9ff8eb457bfc791e5e1548577c.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 616095,
+    "titleExecutorFull": "Porno For Pyros",
+    "titleTrack": "Bali Eyes",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/f/e/f/3/8/afef38bdb5cbb5804c8342acb594ba6e.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 734895,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "Free Drug Zone",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/b/c/a/b/7/abcab7bf68cb10f7d2bd88b838ef9d9c.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 676712,
+    "titleExecutorFull": "Lunachicks",
+    "titleTrack": "The Passenger",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/9/6/d/9/7d96d9ef226d189423c39b55d52e0a95.jpg",
+    "audiofile": "",
+    "duration": 151
+  },
+  {
+    "id": 614022,
+    "titleExecutorFull": "Beck",
+    "titleTrack": "Nausea",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/f/5/f/2/21f5f2bc276a9cf2e44e111561b2f362.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 735085,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Plush",
+    "coverOriginal": "/201805/21/a084ae4d9ee3be6d5a803301453b870f.jpeg",
+    "audiofile": "/202104/17/7fc3975ddbfa576e185309ff28175ea4.mp3",
+    "duration": 309,
+    "albumTitle": "Core",
+    "year": "1992"
+  },
+  {
+    "id": 618298,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Nobody's Daughter",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/b/0/3/f/96b03fbdb84906e07da5d5c358e18a79.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 756781,
+    "titleExecutorFull": "L7",
+    "titleTrack": "Everglade",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/5/c/0/1/f/a5c01f460d1701dc4cd9ed79613f08c8.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 599801,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "My Hero",
+    "coverOriginal": "/201805/21/ddac1b2a46fe57586e83fada6afac408.jpeg",
+    "audiofile": "/202304/16/a668a3928d21c77d810cd393b595291f.mp3",
+    "duration": 256,
+    "albumTitle": "Greatest Hits",
+    "year": "2009"
+  },
+  {
+    "id": 881976,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Over Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/3/0/3/0/a73030db4111f183751af12a94bc1708.jpg",
+    "audiofile": "",
+    "duration": 432
+  },
+  {
+    "id": 614824,
+    "titleExecutorFull": "Ruth Ruth",
+    "titleTrack": "Uninvited",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/5/7/f/1/8/357f1882c416ca819f2841762b588fac.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 596338,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Fell On Black Days",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/2/b/8/f/8c2b8f0b0cdea0385dc421aa90c1ee3b.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 596181,
+    "titleExecutorFull": "Semisonic",
+    "titleTrack": "Closing Time",
+    "coverOriginal": "/201808/32/8b193d138e9b144a18bab6719a64080d.jpeg",
+    "audiofile": "/201808/32/114661f3b4b9cb8abffaa47624416388.mp3",
+    "duration": 268,
+    "albumTitle": "Feeling Strangely Fine",
+    "year": "1998"
+  },
+  {
+    "id": 597781,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Black, Red, Yellow",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/7/9/a/e/7979ae76c3010f548a566f51fd8d55e1.png",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 870803,
+    "titleExecutorFull": "Nowadays",
+    "titleTrack": "Cold And New",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/c/8/3/1/78c8316072922b3fc4065037fcb0b4a1.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 597771,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Alone",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/6/0/8/9/c860891ac9cdc20a8c6005522add4902.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 610105,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Even Flow",
+    "coverOriginal": "/202004/16/4d09247dd9eeed019cca3c851df851f3.jpeg",
+    "audiofile": "/202004/16/bb7d30e1606b9bc77705a0218b9deff2.mp3",
+    "duration": 290,
+    "albumTitle": "Ten",
+    "year": "1992"
+  },
+  {
+    "id": 597707,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Mother's Spinning in Her Grave (Glass Dick Jones)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/d/3/3/8/f/8d338fd67ade2eac25f374ffe73100fa.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 610107,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Garden",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/2/5/a/a/2625aabd35f30a2288c59015564f65c7.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 705481,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Big Long Now",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/b/2/a/a/02b2aa45f7f361884c3bdbb93adc9f1f.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 592807,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "On My Sleeve",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/1/1/1/8/6/e111863f6c1d99a36bd34848865adf43.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 597228,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Independent Slaves",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 734999,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Freak",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/4/a/e/a/b64aea30ac22723c7cc42f39ad9769f4.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 596400,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/a/b/4/7/54ab4702a273509a9d2be29f9cf68267.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 593223,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Everlong",
+    "coverOriginal": "/201308/8458bb47d5180e39762e3da2f4579085.jpg",
+    "audiofile": "/201805/21/b74997506fccecc3ab0c7501e4e43f24.mp3",
+    "duration": 245,
+    "albumTitle": "The Colour And The Shape",
+    "year": "1997"
+  },
+  {
+    "id": 596405,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Sour Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/9/c/4/9/d29c493c50992a50f5b7aef22cf667b3.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 734998,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Emotion Sickness",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/7/4/1/1/6/c74116a7e5a2e7f90cceda4a5dffccde.jpg",
+    "audiofile": "",
+    "duration": 360
+  },
+  {
+    "id": 609274,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Can't Keep",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/6/f/0/9/576f09ccec1f71dfecbe2bafca8b6e05.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 592390,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "I Wonder",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/e/2/f/c/d8e2fca58694e569a7390b56349c383c.jpg",
+    "audiofile": "",
+    "duration": 331
+  },
+  {
+    "id": 728542,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Poisoned Water",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/1/e/e/d/291eed843ba9a8b167d0f99d10e5e4ba.jpg",
+    "audiofile": "",
+    "duration": 165
+  },
+  {
+    "id": 598808,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "All Hail Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/4/4/b/b/7/d44bb78fc9a5d263953b4f2a16449611.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 596531,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "1979",
+    "coverOriginal": "/201804/16/39920e0dcb040dc97ef007aeadf12a54.jpeg",
+    "audiofile": "/201804/16/226b7a94dfcf49c29bc0217846e741cb.mp3",
+    "duration": 251,
+    "albumTitle": "Mellon Collie And The Infinite Sadness (CD2)",
+    "year": "1995"
+  },
+  {
+    "id": 592381,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Harmfull Belly",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/f/4/2/0/a9f420d6e0348e0c7b966b7d1860af34.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 594397,
+    "titleExecutorFull": "MAZZY STAR",
+    "titleTrack": "Fade Into You",
+    "coverOriginal": "/201812/51/417b9da9a87af61d45473fc2e94d7cf9.jpeg",
+    "audiofile": "/201812/51/92e2c7329e236a0a0ad0103b71e14488.mp3",
+    "duration": 279,
+    "albumTitle": "Fade Into You",
+    "year": "1994"
+  },
+  {
+    "id": 592112,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "I Stay Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/7/0/1/3/267013bd7a472203788c80b20aae630f.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 609286,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Don't Be Shy",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/9/b/7/b/249b7bdc64bd74304a1de3a72c02e36d.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 596336,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Fell On Black Days (Video Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/7/f/5/3/1/77f5310ae0343bd586f31b0c2d511a91.jpg",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 597789,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Immortality",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/b/f/d/7/26bfd7c51ed5a28c437c991613d1755a.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 597783,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Bu$hleaguer",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 734935,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "One Out Of Four",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/8/b/a/9/258ba99b365eee7918e8125ff06c10b0.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 596348,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Hunted Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/5/f/4/9/935f49a717c608f8649964a6f017dcf7.jpg",
+    "audiofile": "",
+    "duration": 160
+  },
+  {
+    "id": 725917,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Sex Type Thing",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/7/e/7/f/7/97e7f75ae4789bd5bfb3a0915284333f.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 596366,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Spoonman",
+    "coverOriginal": "/201805/21/930f2cd4548ee4e93480f81f21f4aedb.jpeg",
+    "audiofile": "/202104/17/b7432b19c4c41ffaaca02226fb6b1399.mp3",
+    "duration": 244,
+    "albumTitle": "A-Sides",
+    "year": "1997"
+  },
+  {
+    "id": 597799,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Spin the Black Circle",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/b/a/9/6/45ba96441e17e22a1b19c7dd2c3df12c.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 596314,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "All Your Lies",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/6/d/c/b/746dcb3bc9ff946dad282106af4eecde.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 735010,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Suicidal Dream",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/d/3/5/b/83d35b1fc13a15c7f6f933f47c7e32ee.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 700114,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Spawn Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/3/d/c/d/613dcddcc1443f54704bb96621752fc0.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 597788,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "I Am Mine",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 597685,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Angel Eyes",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/e/e/e/3/eaeee3bd8ca021a76d75b191e4f01ed9.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 596361,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Room A Thousand Years Wide (Single Version)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/4/a/4/3/4/24a434e99dcfe02527fb4f81236825c0.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 597811,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Undone",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/9/7/c/a2497c4d1c3b9f7e9c230873f6488026.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 611842,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "I Don’t Wanna Be a Soldier (remix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/1/1/6/2/d71162cdc9e1b3551551246c19133389.jpg",
+    "audiofile": "",
+    "duration": 352
+  },
+  {
+    "id": 726036,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Let the Records Play",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 735097,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Grease Box",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/1/e/1/a/4a1e1af7bd21556e5b8ea3d70ed304fe.jpg",
+    "audiofile": "",
+    "duration": 233
+  },
+  {
+    "id": 611358,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Take Me There",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/5/8/e/5/0958e540011a9dcbca362a46ae6f5792.jpg",
+    "audiofile": "",
+    "duration": 212
+  },
+  {
+    "id": 597705,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Hurts, Don't It",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 596903,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Gentle Groove",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/3/a/c/8/4b3ac801a2fe9f566210e0f55543f906.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 598871,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Get Back",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/b/d/1/6/4/ebd164d00a2c2e13752388575fd581cc.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 609283,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Dirty Frank",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/7/a/4/4/707a445dcd1601f097b62a3bfe45b021.jpg",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 593263,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "The Pretender",
+    "coverOriginal": "/201308/6ed73ee46b4b0ba2a680090d21ad36bb.jpg",
+    "audiofile": "/201811/46/a85b91b84d9f67c14c03907631871ba4.mp3",
+    "duration": 266,
+    "albumTitle": "Echoes, Silence, Patience & Grace",
+    "year": "2007"
+  },
+  {
+    "id": 734596,
+    "titleExecutorFull": "Green River",
+    "titleTrack": "Unwind",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/0/8/a/c/d708acca2644af35733cdcdc06e6bca9.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 611855,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "Slip Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/1/1/6/2/d71162cdc9e1b3551551246c19133389.jpg",
+    "audiofile": "",
+    "duration": 339
+  },
+  {
+    "id": 735003,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "No Association",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/6/a/f/a/dc6afabcbc14f4d469b7dd42208281ff.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 597689,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Bargain Basement Howard Hughes",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 338
+  },
+  {
+    "id": 596352,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Loud Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/4/c/0/1/fa4c01261e39309ace73b54cba1ee495.jpg",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 594970,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Where Did You Sleep Last Night [Ledbelly]",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/c/f/d/9/b6cfd9bbf1f1064f575825862da97174.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 607600,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "You Got It",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/0/7/b/3/ee07b3e5474b9024923cc20786f4b819.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 611356,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Suck You Dry",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/5/8/e/5/0958e540011a9dcbca362a46ae6f5792.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 730952,
+    "titleExecutorFull": "Dinosaur Jr.",
+    "titleTrack": "On The Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/b/a/8/2/a6ba822b1966f5264c9856fb56a7741b.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 734898,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "Hard Times",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/0/7/8/a/11078a6b305148870ae8e9c681a8d305.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 596330,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Burden in My Hand",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/6/5/7/f/9e657f120fa3dd279d3090490c1b03f9.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 597716,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Siddhartha",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 362
+  },
+  {
+    "id": 594921,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Son of a Gun",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/0/a/a/4/d30aa4baf14455e04f2735095937b737.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 637750,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Bring ’em Back Alive",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 637751,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Exploder",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 607587,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Flat Out Fucked",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/c/6/f/3/e6c6f3b8b2db1ff954eb92f988e74705.jpg",
+    "audiofile": "",
+    "duration": 136
+  },
+  {
+    "id": 796001,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Plateau",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/b/2/2/cb9b2262ee98d45333da8b6db05c5950.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 903596,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Bodies In Motion",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/4/d/6/a/f44d6a8457e3deef298e8aa7d8d986ee.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 596900,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Crown Of Thorns",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/0/7/d/8/e907d85bc071389636e91f428e683320.jpg",
+    "audiofile": "",
+    "duration": 382
+  },
+  {
+    "id": 597775,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Around the Bend",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/6/0/8/9/c860891ac9cdc20a8c6005522add4902.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 609289,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Don't Gimme No Lip",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/6/0/8/9/c860891ac9cdc20a8c6005522add4902.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 594991,
+    "titleExecutorFull": "Nixons",
+    "titleTrack": "Sister",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/2/f/a/a/292faa65717f52c96ecb174afe971035.jpg",
+    "audiofile": "",
+    "duration": 270
+  },
+  {
+    "id": 596256,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Bitter Pill",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/b/f/f/c/45bffc1645c34d9bf7d91383917659b0.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 592803,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Ode",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/2/6/6/0/7b26602302a840b0c800fb093ce004db.jpg",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 612423,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Your Time Has Come",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/e/2/1/c/a7e21c647305261b5abaa5c4654aa7d6.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 597706,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Locked On",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/a/f/9/d/31af9dbaa4f994bb1d28cc459c52a0c0.jpg",
+    "audiofile": "",
+    "duration": 336
+  },
+  {
+    "id": 637756,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "The Last Remaining Light",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 593912,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Malibu",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/b/a/b/9/14bab94a7dec2abfbe98763007ea2cee.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 614274,
+    "titleExecutorFull": "Eddie Vedder",
+    "titleTrack": "Hard Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/d/a/0/2/5/eda0259e4ccc95528e380aca5c10a233.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 592602,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "How Does It Feel",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/f/6/e/051f6e8ddea03095c2dc9a4865ed5ded.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 599004,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Used To Know Her",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/b/f/f/e/f4bffeec0f33a8b9bcc7803ba1ebd075.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 592900,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Enemy",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 311
+  },
+  {
+    "id": 592891,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Days in Our Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 735112,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Paregoric",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/c/b/b/f/27cbbfc5cb87e25904fd5be5b112d9ae.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 597662,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Bridge Burning",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/2/7/0/8/542708767e0ebf3e398ec886da331395.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 597817,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Who You Are",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/3/8/9/3/7/0389373ca45ab40ebb8f2ee3a72a60e0.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 609265,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Arms Aloft",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/3/9/1/9/bd39192984ee99b47920e21c96eaad0f.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 593192,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "A Matter of Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/2/7/0/8/542708767e0ebf3e398ec886da331395.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 735120,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Ulcer",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/c/b/b/f/27cbbfc5cb87e25904fd5be5b112d9ae.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 592847,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "What's This Life For",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/6/e/3/c/826e3c0448154f55007d81076602b01c.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 609302,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/f/1/8/f/84f18f14cbd1aa0c855bb80a433e2e6e.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 601237,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Bonedriven",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/b/4/8/0/b5b480076856bf778b8255e2a99667ce.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 610100,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Alive",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/9/5/0/1/3/c950136dbf9a75a8a5ea185c19ca7e36.jpg",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 609307,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Gremmie Out of Control",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/9/7/c/a2497c4d1c3b9f7e9c230873f6488026.jpg",
+    "audiofile": "",
+    "duration": 145
+  },
+  {
+    "id": 596195,
+    "titleExecutorFull": "Seven Mary Three",
+    "titleTrack": "Without You Feels",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/3/4/3/1/ba34311394882f6602a8ddeffb5a74a9.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 594108,
+    "titleExecutorFull": "The Lemonheads",
+    "titleTrack": "Into Your Arms",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/c/7/7/5/e3c775886115d9c23014dc205d1349a1.jpg",
+    "audiofile": "",
+    "duration": 163
+  },
+  {
+    "id": 734658,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Slow Scorch",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 598913,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Officially Dead",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/4/9/b/0/0/d49b00fa40e711c1cea7bfd30087f214.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 593237,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Long Road To Ruin",
+    "coverOriginal": "/201803/12/69902c9db5440d1de27e5b26d94f90e7.jpeg",
+    "audiofile": "/201803/12/5dc7500116c47a57ee6ce63ac197827c.mp3",
+    "duration": 223,
+    "albumTitle": "Echoes, Silence, Patience And Grace",
+    "year": "2007"
+  },
+  {
+    "id": 596370,
+    "titleExecutorFull": "Spacehog",
+    "titleTrack": "I Want to Live",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/5/b/a/5/9d5ba5cde37f2aa5189c69a0ccc9da0b.jpg",
+    "audiofile": "",
+    "duration": 246
+  },
+  {
+    "id": 734585,
+    "titleExecutorFull": "Green River",
+    "titleTrack": "Smiling And Dyin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/0/8/a/c/d708acca2644af35733cdcdc06e6bca9.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 596275,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Freaks",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/1/b/d/9/a11bd98e1c12102937b95755114bfc38.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 734891,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "Crush Us All",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/a/7/6/0/5/4a7605ed0c0281eac72df34943533d90.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 734643,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Melt",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/2/2/9/5/bd22951e435ac5158d5dc5b466cb9045.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 734623,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Flesh Fever",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/2/2/9/5/bd22951e435ac5158d5dc5b466cb9045.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 734634,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Lose",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 593219,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "DOA",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/c/3/3/4/c/5c334c56f029cc834c5caed5e0b77668.png",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 592819,
+    "titleExecutorFull": "Creed (Rock Band)",
+    "titleTrack": "Overcome",
+    "coverOriginal": "/201703/10/5ba37631cd5db252fbc3108daaf6aa1d.jpg",
+    "audiofile": "/201703/10/1a9eb1f1a0519fd848523df4dbabb139.mp3",
+    "duration": 224,
+    "albumTitle": "Full Circle",
+    "year": "2009"
+  },
+  {
+    "id": 592607,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "Miss You",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/2/7/2/1/742721b0fb3aba65dbfe370f0b62b3a4.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 597784,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Corduroy",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/5/9/2/4/f659245edc0d525f6dcc0060e879a022.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 611849,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "Long Gone Day",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 594801,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Jesus Doesn't Want Me For A Sunbeam",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/b/2/2/cb9b2262ee98d45333da8b6db05c5950.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 594984,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "You Know You're Right",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/8/3/2/e/9a832e81e5ee80afcd34abd90bc411cf.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 734594,
+    "titleExecutorFull": "Green River",
+    "titleTrack": "Together We'll Never",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/0/8/a/c/d708acca2644af35733cdcdc06e6bca9.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 734870,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "Antilyrical",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/b/c/2/b/93bc2b9b2a5ea90107d8b6765a19ddd7.jpg",
+    "audiofile": "",
+    "duration": 162
+  },
+  {
+    "id": 612411,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Cochise",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 593925,
+    "titleExecutorFull": "I Mother Earth",
+    "titleTrack": "Summertime In The Void",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/e/9/2/b/cfe92b91d45023af16aea7a1c834e390.jpg",
+    "audiofile": "",
+    "duration": 426
+  },
+  {
+    "id": 596921,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Stargazer",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/a/a/4/f/4daa4f83c863a2b2e2f1f9ba21e35df5.jpg",
+    "audiofile": "",
+    "duration": 292
+  },
+  {
+    "id": 609263,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Amongst the Waves",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/1/5/a/5/1415a5ff3ca8ee1ee62fe8c2cf7421bd.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 594347,
+    "titleExecutorFull": "Local H",
+    "titleTrack": "Bound For The Floor",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/d/5/1/b/ccd51bdff38c0046e371fb7554a06f52.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 731008,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "No Song III",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/e/1/4/3/9de143a7341cda408c4da73128fe7b62.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 596890,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Capricorn Sister",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/a/a/4/f/4daa4f83c863a2b2e2f1f9ba21e35df5.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 592347,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Deserted",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/e/2/f/c/d8e2fca58694e569a7390b56349c383c.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 593248,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Monkey Wrench",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/3/e/c/2/813ec2c91068c648dc50eec4bc13092a.png",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 592590,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "A Kiss Before",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/b/4/3/9/9/1b439935ba1d0543ce6161245eeb9f84.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 596887,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Bone China",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/6/b/1/f/516b1f64d3ceed255b6dbc4e3ae206b0.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 904057,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Loneliness Is A Killer",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/e/6/3/3/5ee633e31aa5b67655b7081af0e6fdd4.jpg",
+    "audiofile": "",
+    "duration": 317
+  },
+  {
+    "id": 607583,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "By Her Own Hand",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/0/7/b/3/ee07b3e5474b9024923cc20786f4b819.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 592555,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Glycerine",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/f/c/0/e/76fc0e7b0f7fbf2dd721863adacebbd9.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 597105,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Am I Inside",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/f/3/f/4/7ff3f4f847b92810335a206c3481980e.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 593153,
+    "titleExecutorFull": "Feeder",
+    "titleTrack": "Buck Rogers",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/8/2/3/5/d/38235d390b40c2c5bb57acc8ec5b60c6.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 881971,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Got Me Wrong",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/3/d/d/8/433dd824457b36ca9dc65026cce5fb05.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 614849,
+    "titleExecutorFull": "Scott Weiland",
+    "titleTrack": "Missing Cleveland",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/9/8/1/a/21981a1a1ec38745397dec16ddb2806f.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 594746,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Come As You Are (Devonshire Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/7/e/2/8/b97e280582c630ab9bbbb3ce147ce172.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 592147,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "We Die Young",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/f/a/1/9/b/4fa19b443452b3ca9415cfe1ecfcd8d6.jpg",
+    "audiofile": "",
+    "duration": 152
+  },
+  {
+    "id": 592363,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Father Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/4/4/8/0/2/e448023d3a5aef94fe216c04289e91de.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 637754,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Light My Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/b/5/b/5/9db5b5f98e55d58956a13badc7a9be53.jpg",
+    "audiofile": "",
+    "duration": 303
+  },
+  {
+    "id": 676729,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Lady Godiva Blues (bonus)",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/b/0/4/1/eab041ec304f5c6d168de353dc9be79f.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 592430,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "So High",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/f/4/2/0/a9f420d6e0348e0c7b966b7d1860af34.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 601232,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Body",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/f/c/0/e/76fc0e7b0f7fbf2dd721863adacebbd9.jpg",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 729650,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Touch Me I'm Sick",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/4/7/9/1/d/b4791dfc7735146387aaa385fbfc840a.jpg",
+    "audiofile": "",
+    "duration": 153
+  },
+  {
+    "id": 596192,
+    "titleExecutorFull": "Seven Mary Three",
+    "titleTrack": "Wait",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/0/8/9/d/e/c089de1d3dcc791c8f363c9fb0ad7720.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 592800,
+    "titleExecutorFull": "Creed (Rock Band)",
+    "titleTrack": "My Sacrifice",
+    "coverOriginal": "/201703/10/133f61de51504d9837dd522d400f3a5e.jpg",
+    "audiofile": "/201703/10/e5ddaeba17ae53ab91d746b2945d6c3e.mp3",
+    "duration": 283,
+    "albumTitle": "Weathered",
+    "year": "2001"
+  },
+  {
+    "id": 593894,
+    "titleExecutorFull": "Harvey Danger",
+    "titleTrack": "Flagpole Sitta",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/e/2/5/4/0/ae254070fbd3319303e166e08a94bca6.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 727891,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Oblivion",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/1/e/e/d/291eed843ba9a8b167d0f99d10e5e4ba.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 609281,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Dead Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/6/f/7/b/7d6f7baab6e60db8208c127ee6cf46f2.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 623810,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Gasoline",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 279
+  },
+  {
+    "id": 903548,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Dangerous Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/4/d/6/a/f44d6a8457e3deef298e8aa7d8d986ee.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 725656,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Creep",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/f/1/b/3/a6f1b3fc0c29522a2b6e8f26ad5117ba.jpg",
+    "audiofile": "",
+    "duration": 333
+  },
+  {
+    "id": 592898,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Dirty Road",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 756911,
+    "titleExecutorFull": "Paw",
+    "titleTrack": "Jessie",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/c/4/a/8/9ac4a88161e9de8ce4ac7a7d6fb95211.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 592833,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Torn",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/b/0/f/e34b0f01e7abdb15216fe8ee1926b5c4.jpg",
+    "audiofile": "",
+    "duration": 383
+  },
+  {
+    "id": 597708,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Owned",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/a/f/9/d/31af9dbaa4f994bb1d28cc459c52a0c0.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 592837,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Unforgiven",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/2/6/6/0/7b26602302a840b0c800fb093ce004db.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 594769,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Drain You",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/1/6/f/b/fa16fb0c8e3a1a6a173bbac1c5fbad3a.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 735117,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Throat Locust",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/c/b/b/f/27cbbfc5cb87e25904fd5be5b112d9ae.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 592906,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Giving In",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 344
+  },
+  {
+    "id": 592783,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Higher",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/2/6/e/3/c/826e3c0448154f55007d81076602b01c.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 676749,
+    "titleExecutorFull": "L7",
+    "titleTrack": "Shitlist",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/4/6/6/c/94466ce376fa9d76fc86b63203687ff2.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 609318,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Speed of Sound",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/1/5/a/5/1415a5ff3ca8ee1ee62fe8c2cf7421bd.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 903481,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "The Gift",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/4/d/6/a/f44d6a8457e3deef298e8aa7d8d986ee.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 594978,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Where Did You Sleep Last Night?",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/b/2/2/cb9b2262ee98d45333da8b6db05c5950.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 601286,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Prizefighter",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/1/3/3/0/421330a2969ecc34c3dfc7de628c255c.jpg",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 592479,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "With The Right Set Of Eyes",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/f/4/2/0/a9f420d6e0348e0c7b966b7d1860af34.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 597165,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Right Turn",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/f/3/f/4/7ff3f4f847b92810335a206c3481980e.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 601259,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Greedy Fly",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/3/2/f/1/ec32f1c236fbd0d0c3d261131a14ea8c.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 609309,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Hard To Imagine",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/6/f/7/b/7d6f7baab6e60db8208c127ee6cf46f2.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 597693,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Castaway",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 728675,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Today Is a Good Day",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/6/c/8/9/b06c89720a8c234cf8863cb468d1bde1.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 870694,
+    "titleExecutorFull": "The Sunset Limited",
+    "titleTrack": "Never Give Up",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/c/4/3/7/e/6c437ec33e7411dbb73738442a20cab7.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 601222,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "40 Miles From the Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/1/3/3/0/421330a2969ecc34c3dfc7de628c255c.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 592894,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Die Born",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/b/c/8/7/b/8bc87bddb05e2f181a3bcce142e38484.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 594837,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "On A Plain (Devonshire Mix)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/7/e/2/8/b97e280582c630ab9bbbb3ce147ce172.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 592618,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "You",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/1/b/1/0/0/d1b100a378cfa55f699698cbb3cab81e.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 705071,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Leave Me Out",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/d/3/5/b/83d35b1fc13a15c7f6f933f47c7e32ee.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 903618,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "The Only Way Out",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/3/a/c/1/ea3ac124395e9b678f514f7755acbdec.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 599233,
+    "titleExecutorFull": "Sonic Youth",
+    "titleTrack": "100%",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/c/4/2/f/76c42f4efbd49ff5e104c27eb4a91a4f.jpg",
+    "audiofile": "",
+    "duration": 149
+  },
+  {
+    "id": 592564,
+    "titleExecutorFull": "Butthole Surfers",
+    "titleTrack": "Pepper",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/1/4/0/3/961403eaf6beb1c625a13a90649366e8.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 731012,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Orange Ball-Peen Hammer",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/6/c/8/9/b06c89720a8c234cf8863cb468d1bde1.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 611326,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Check-out Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/a/8/e/8/73a8e8b3a83a26b4f26982396dae41b6.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 593233,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Live‐In Skin",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/a/7/5/9/6/aa7596ec91e1fba1d66299ae194798df.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 735000,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Israel's Son",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/d/3/5/b/83d35b1fc13a15c7f6f933f47c7e32ee.jpg",
+    "audiofile": "",
+    "duration": 318
+  },
+  {
+    "id": 597712,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Psychotic Break",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/a/f/9/d/31af9dbaa4f994bb1d28cc459c52a0c0.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 598955,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Shutterbug",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/d/a/a/2/6adaa220b01f8fea86d053094ae53f62.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 610103,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Deep",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/2/5/a/a/2625aabd35f30a2288c59015564f65c7.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 596917,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Stardog Champion",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/8/1/b/7/ac81b7b33b6f533d238d8379684b896b.jpg",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 595275,
+    "titleExecutorFull": "Oleander",
+    "titleTrack": "Are You There",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/5/0/f/7/4/a50f7470ad901b60d163111433478428.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 595283,
+    "titleExecutorFull": "Oleander",
+    "titleTrack": "Hands Off The Wheel",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/1/9/d/d/fa19dd556e2a120653eda2c22fdff467.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 898255,
+    "titleExecutorFull": "Three Finger Lid",
+    "titleTrack": "Ain't it So",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/e/b/2/6/0beb26b77dee8f1cb8358b5a4e10c249.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 689115,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Jesus Christ Pose",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/3/4/5/1/423451ba244a732ca6582ad3a6a0130f.jpg",
+    "audiofile": "",
+    "duration": 353
+  },
+  {
+    "id": 597164,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Real Thing",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/1/f/5/c/271f5cbfe665e895a0c75e46dd39076c.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 734615,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Crazy Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 734664,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Tribe",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 597820,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "You Are",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 596343,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Fopp",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/5/f/4/9/935f49a717c608f8649964a6f017dcf7.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 597144,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Junkhead",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/5/f/4/3/475f43ab68e4353b53964ed0df1e83a6.jpg",
+    "audiofile": "",
+    "duration": 309
+  },
+  {
+    "id": 639394,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Choke",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/8/f/c/f/8c8fcf159d6294f4409821adb6af762c.jpg",
+    "audiofile": "",
+    "duration": 344
+  },
+  {
+    "id": 609294,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Education",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/9/7/c/a2497c4d1c3b9f7e9c230873f6488026.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 601220,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Machinehead",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/f/c/0/e/76fc0e7b0f7fbf2dd721863adacebbd9.jpg",
+    "audiofile": "",
+    "duration": 256
+  },
+  {
+    "id": 734997,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Cemetery",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/6/a/f/a/dc6afabcbc14f4d469b7dd42208281ff.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 592593,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "Bitches Brewin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/f/6/e/051f6e8ddea03095c2dc9a4865ed5ded.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 614004,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Show Me How To Live",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/b/a/0/6/74ba066f1c2c30fb1f7d77995b1e592c.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 596289,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Miracle Mile",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/e/2/b/c/4/3e2bc43b2a70efb973b6a050f00f47bd.jpg",
+    "audiofile": "",
+    "duration": 138
+  },
+  {
+    "id": 608877,
+    "titleExecutorFull": "Feeder",
+    "titleTrack": "Sunrise",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/d/f/f/a/5/edffa52460b927df2d5c7cf21a4d6393.jpg",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 639395,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Hollow",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/f/3/4/8/b/ff348bf9e7040a254c8e52b0652304b6.jpg",
+    "audiofile": "",
+    "duration": 341
+  },
+  {
+    "id": 597791,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Last Exit",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/b/a/9/6/45ba96441e17e22a1b19c7dd2c3df12c.jpg",
+    "audiofile": "",
+    "duration": 174
+  },
+  {
+    "id": 592849,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "With Arms Wide Open",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/3/1/b/f/1331bf97ad4d41703a606c2ba627f0e3.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 610448,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Playing Your Song",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/b/e/1/f/6ebe1fcdb38201ddd8a8c7f3afc0df7f.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 593278,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Walk",
+    "coverOriginal": "/201803/12/c9031b04dfab140c652e371fd2228b1d.jpg",
+    "audiofile": "/201803/12/d0332065d22e08f0c6915efee0a8aba4.mp3",
+    "duration": 254,
+    "albumTitle": "Wasting Light",
+    "year": "2011"
+  },
+  {
+    "id": 594754,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Curmudgeon [B-Side]",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/3/8/1/1/f73811fad82f90a073e4d5549a94005e.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 870924,
+    "titleExecutorFull": "The Sunset Limited",
+    "titleTrack": "Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/c/5/0/9/1/cc509122e01a9a6282232094819db1f4.jpg",
+    "audiofile": "",
+    "duration": 175
+  },
+  {
+    "id": 592406,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Mouthful of Cavities",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/5/f/1/e/675f1e08441ef666cc95dea30394ab40.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 725999,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Lightning Bolt",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 637753,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Hypnotize",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 609312,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Hold On",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/6/8/c/e/7f68ce64ea2a4ee2ba5e33fe35b2763a.jpg",
+    "audiofile": "",
+    "duration": 262
+  },
+  {
+    "id": 734655,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Racked",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 592415,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "No Rain",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/2/e/9/2/9/02e9291603c0424f255a251c17b9c99f.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 596261,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Can't Go Back",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/5/5/5/3/65555311791017863e1e2cfd7be73158.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 727375,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Big Empty",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/8/4/5/6/648456c604fc4e8bed3fe639216a18aa.jpg",
+    "audiofile": "",
+    "duration": 294
+  },
+  {
+    "id": 596403,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Interstate Love Song",
+    "coverOriginal": "/201803/12/cb54b2bbb0af5fdbd8dc79b29fe7b478.jpeg",
+    "audiofile": "/201803/12/b51a39d5227cd63b45e52bbd65291f05.mp3",
+    "duration": 191,
+    "albumTitle": "Purple",
+    "year": "1994"
+  },
+  {
+    "id": 593907,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Doll Parts",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/5/5/b/1/0/655b107624f2a6fe3f53fddccddd0571.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 904062,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Surrender",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/2/d/7/a/f42d7a32bab84b2eeeac6e42cec01081.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 594743,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Breed",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/9/8/2/4/309824767debc6e98273c850966dcd13.jpg",
+    "audiofile": "",
+    "duration": 185
+  },
+  {
+    "id": 734599,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Above Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 607595,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Running Loaded",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/c/6/f/3/e6c6f3b8b2db1ff954eb92f988e74705.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 597291,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "It's All Over Now, Baby Blue",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/c/2/4/0/76c24027eeb0f37d4d60d0906a530121.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 614157,
+    "titleExecutorFull": "Chris Cornell",
+    "titleTrack": "No Such Thing",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/f/6/2/e/c3f62ee239833856f80055d4b9606265.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 592475,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Wishing Well",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/a/d/8/4/d/0ad84d2cdad04bc75d81395924629a89.jpg",
+    "audiofile": "",
+    "duration": 257
+  },
+  {
+    "id": 609268,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Army Reserve",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/4/f/1/8/f/84f18f14cbd1aa0c855bb80a433e2e6e.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 597769,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "All or None",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 592840,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Weathered",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/f/f/f/1/62fff15fceb00cbec48d7435d12967d3.jpg",
+    "audiofile": "",
+    "duration": 330
+  },
+  {
+    "id": 735040,
+    "titleExecutorFull": "Skin Yard",
+    "titleTrack": "Not In Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/d/4/d/8/4/fd4d84bba3a3d55d6b9256ff2b71c6e2.png",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 598966,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "So Weird",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/c/6/8/c/7/3c68c72258fc09fe194b8066ee6568d8.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 735027,
+    "titleExecutorFull": "Skin Yard",
+    "titleTrack": "Inside The Eye",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/d/b/6/0/9/ddb609dfae5911c3254feec1ed6a78ed.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 597792,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Last Kiss",
+    "coverOriginal": "/202008/33/548a08c19e3dbfa2aacd7915f74a36cc.jpeg",
+    "audiofile": "/202008/33/9d5b719e2ae24926c4d5ae0073ddff91.mp3",
+    "duration": 193,
+    "albumTitle": "Lost Dogs",
+    "year": "2003"
+  },
+  {
+    "id": 881977,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Rooster",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/c/0/4/5/81c0454a37979aa2e965881dabcf66d1.jpg",
+    "audiofile": "",
+    "duration": 400
+  },
+  {
+    "id": 594807,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Lake Of Fire",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/1/1/4/6/c211465aac60d59a0f881d99b51ab811.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 592812,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "One Last Breath",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/f/f/f/1/62fff15fceb00cbec48d7435d12967d3.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 597123,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Frogs",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/f/f/f/2/75fff2252f1933164b4f8c8857470ac3.jpg",
+    "audiofile": "",
+    "duration": 450
+  },
+  {
+    "id": 609296,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Fatal",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/6/f/7/b/7d6f7baab6e60db8208c127ee6cf46f2.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 608828,
+    "titleExecutorFull": "Chris Cornell",
+    "titleTrack": "Can’t Change Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/d/a/0/d/25da0d2fcdf1fbd0fc35e590d3d44a74.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 663376,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Reasons",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/b/5/9/b/e9b59be12f2f2155838cbd634de54eac.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 611339,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Let It Slide",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/a/8/e/8/73a8e8b3a83a26b4f26982396dae41b6.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 705983,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Faultline",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/d/3/5/b/83d35b1fc13a15c7f6f933f47c7e32ee.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 592910,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Hang on to This",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 734872,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "Assistant (To The Manager)",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/b/c/2/b/93bc2b9b2a5ea90107d8b6765a19ddd7.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 600722,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Jennifer’s Body",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/f/3/a/2/e/7f3a2e9ff8eb457bfc791e5e1548577c.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 676719,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Capricorn Sister (Shine Version) (bonus)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/9/4/2/f/ba942ffdf45ba4f5a41eb0e41309c367.jpg",
+    "audiofile": "",
+    "duration": 238
+  },
+  {
+    "id": 597785,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Get Right",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/9/7/c/a2497c4d1c3b9f7e9c230873f6488026.jpg",
+    "audiofile": "",
+    "duration": 158
+  },
+  {
+    "id": 601301,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Warm Machine",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/1/3/3/0/421330a2969ecc34c3dfc7de628c255c.jpg",
+    "audiofile": "",
+    "duration": 265
+  },
+  {
+    "id": 597297,
+    "titleExecutorFull": "L7",
+    "titleTrack": "Off the Wagon",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/8/7/5/5/3/9875539718d00f4b08c6a76bf560f97a.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 726645,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Wicked Garden",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/f/1/b/3/a6f1b3fc0c29522a2b6e8f26ad5117ba.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 592103,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Heaven Beside You",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/8/7/3/3/2a8733e2604f508068f84ec5b0747b12.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 593269,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "These Days",
+    "coverOriginal": "/201803/12/5b369fdbd22aeea7c722a58d7ecdc118.jpeg",
+    "audiofile": "/201803/12/eff9350cd07b8e17be7e68287caa116c.mp3",
+    "duration": 295,
+    "albumTitle": "Wasting Light",
+    "year": "2011"
+  },
+  {
+    "id": 610102,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Black",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/c/f/8/7/5/2cf875c3ea528dd8230ee89bc21ec33f.jpg",
+    "audiofile": "",
+    "duration": 343
+  },
+  {
+    "id": 609301,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Ghost",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 597159,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Nutshell",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/7/5/c/f/8175cf235e19f0514f97e7a70c3d1a9d.jpg",
+    "audiofile": "",
+    "duration": 297
+  },
+  {
+    "id": 663364,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Float",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/a/6/a/d/1ea6add0af0efe5d966c40012e546a7d.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 726576,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Crackerman",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/6/f/1/b/3/a6f1b3fc0c29522a2b6e8f26ad5117ba.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 881968,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Brother",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/3/d/d/8/433dd824457b36ca9dc65026cce5fb05.jpg",
+    "audiofile": "",
+    "duration": 327
+  },
+  {
+    "id": 735011,
+    "titleExecutorFull": "Skin Yard",
+    "titleTrack": "1000 Smiling Knuckles",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/b/3/2/f/2fb32f583d994ed1d4903ae32cf08624.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 614002,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Original Fire",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/e/e/e/5/bceee50b5959b40485750098451e9926.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 592467,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Vernie",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/0/0/3/3/d30033453304261776d85d1a372a2599.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 662857,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Doesn’t Remind Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/e/2/1/c/a7e21c647305261b5abaa5c4654aa7d6.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 611354,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Something So Clear",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/a/8/e/8/73a8e8b3a83a26b4f26982396dae41b6.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 735009,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Slave",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/6/a/f/a/dc6afabcbc14f4d469b7dd42208281ff.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 735099,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Just Bought The Farm",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/4/d/a/9/6/54da9697ab2b671f63f755e7aad0e2d6.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 592460,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Tones Of Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/5/d/f/a/0/c5dfa0f7374205426bfe2bff6693733c.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 596365,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Slaves & Bulldozers",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/4/f/4/0/f/04f40fcecd4536903fe39a2798625508.jpg",
+    "audiofile": "",
+    "duration": 417
+  },
+  {
+    "id": 596541,
+    "titleExecutorFull": "The Verve Pipe",
+    "titleTrack": "The Freshmen",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/3/5/9/0/4b35906cd59f3076b08be2fb7424253d.jpg",
+    "audiofile": "",
+    "duration": 269
+  },
+  {
+    "id": 597814,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Whale Song",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/9/7/c/a2497c4d1c3b9f7e9c230873f6488026.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 735008,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Shade",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/d/3/5/b/83d35b1fc13a15c7f6f933f47c7e32ee.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 601593,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "All Night Thing",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 592473,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Wilt",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/5/f/1/e/675f1e08441ef666cc95dea30394ab40.jpg",
+    "audiofile": "",
+    "duration": 150
+  },
+  {
+    "id": 596539,
+    "titleExecutorFull": "Toadies",
+    "titleTrack": "Possum Kingdom",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/3/7/1/4/6/13714609a8f1b2a5e7e9a02ad3fb92f5.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 601617,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Say Hello 2 Heaven",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 384
+  },
+  {
+    "id": 611857,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "Wake Up",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 459
+  },
+  {
+    "id": 597183,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Sunshine",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/1/f/5/c/271f5cbfe665e895a0c75e46dd39076c.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 592829,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Sister",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/2/f/9/6/f42f96cb0fa89a723b32af2a1fb98da6.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 592074,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/8/7/3/3/2a8733e2604f508068f84ec5b0747b12.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 735025,
+    "titleExecutorFull": "Skin Yard",
+    "titleTrack": "Headswill",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/f/b/3/2/f/2fb32f583d994ed1d4903ae32cf08624.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 601300,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "The Disease of the Dancing Cats",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/1/3/3/0/421330a2969ecc34c3dfc7de628c255c.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 601253,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Everything Zen",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/5/9/2/4/155924df00300eb2bd53d0c07f19e017.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 596925,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "This Is Shangrila",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/0/7/d/8/e907d85bc071389636e91f428e683320.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 592455,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Time",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/e/2/f/c/d8e2fca58694e569a7390b56349c383c.jpg",
+    "audiofile": "",
+    "duration": 362
+  },
+  {
+    "id": 592398,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Last Laugh",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/9/f/4/2/0/a9f420d6e0348e0c7b966b7d1860af34.jpg",
+    "audiofile": "",
+    "duration": 247
+  },
+  {
+    "id": 593206,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Best Of You",
+    "coverOriginal": "/201805/21/d89d6004c70c58b1aefdeb47956a1726.jpeg",
+    "audiofile": "/201805/21/bf09f9f762fd29cb0f89dc5a58e553b9.mp3",
+    "duration": 253,
+    "albumTitle": "In Your Honor",
+    "year": "2005"
+  },
+  {
+    "id": 596367,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Superunknown",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/2/b/8/f/8c2b8f0b0cdea0385dc421aa90c1ee3b.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 597787,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Hail, Hail",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/a/6/8/c/faa68ccd822fd8de0d7ca8fe4a7a4763.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 594874,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Scentless Apprentice",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/8/e/2/9/6d8e2958345959c68c6fec573161b6cc.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 596912,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Man Of Golden Words",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/3/4/6/f/3/6346f3fcb998f92699788f05fd0b42f9.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 594843,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "On A Plain",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/9/d/f/8/5/f9df8506385291953eb79fd9bfef364d.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 597703,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Hellbound",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/0/8/5/9/d/60859dfe07c65d78a5cad3f0b1b9c45e.jpg",
+    "audiofile": "",
+    "duration": 405
+  },
+  {
+    "id": 597815,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Whipping",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/8/d/1/6/fc8d16dea2edbc70952e74b98d93bda1.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 756752,
+    "titleExecutorFull": "Seven Mary Three",
+    "titleTrack": "Honey Of Generation",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/2/b/7/9/b/d2b79bd84ac27cabbf0135437432ae7e.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 595288,
+    "titleExecutorFull": "Oleander",
+    "titleTrack": "Yours If You Like",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/5/0/f/7/4/a50f7470ad901b60d163111433478428.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 592616,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "Underneath It All",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/2/7/2/1/742721b0fb3aba65dbfe370f0b62b3a4.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 616299,
+    "titleExecutorFull": "Chris Cornell",
+    "titleTrack": "Billie Jean",
+    "coverOriginal": "/201404/dd70cd554c83f419f0f3b36b58388efc.jpg",
+    "audiofile": "/201404/58faa54588e614627af09868fc3bb2e2.mp3",
+    "duration": 279,
+    "albumTitle": "Carry On",
+    "year": "2007"
+  },
+  {
+    "id": 881992,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Polly",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/b/2/2/cb9b2262ee98d45333da8b6db05c5950.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 597252,
+    "titleExecutorFull": "Feeder",
+    "titleTrack": "Come Back Around",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/8/c/b/0/a/68cb0a69325313efc1e87ed2f9a66d7d.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 734933,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "One Inch Punch",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/1/0/7/8/a/11078a6b305148870ae8e9c681a8d305.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 734628,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Gotta Believe",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 734578,
+    "titleExecutorFull": "Green River",
+    "titleTrack": "Queen Bitch",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/0/8/a/c/d708acca2644af35733cdcdc06e6bca9.jpg",
+    "audiofile": "",
+    "duration": 177
+  },
+  {
+    "id": 609310,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Help Help",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 597763,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "1/2 Full",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 601278,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Little Things",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/5/5/9/2/4/155924df00300eb2bd53d0c07f19e017.jpg",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 610437,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Hit So Hard",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/e/b/e/1/f/6ebe1fcdb38201ddd8a8c7f3afc0df7f.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 598946,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Seether",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/6/e/5/c/476e5cc4484b6d7615c6cfa5f628df51.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 597136,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "I Know Something (About You)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/0/a/1/3/210a13e2550599d5364fd555a8fa9de2.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 597696,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Dying Inside",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 386
+  },
+  {
+    "id": 734694,
+    "titleExecutorFull": "Love Battery",
+    "titleTrack": "I Just Can't Be Happy Today (The Damned cover)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/3/4/6/d/b/f346db8004cce4663a7b845bce24c70d.jpg",
+    "audiofile": "",
+    "duration": 182
+  },
+  {
+    "id": 639401,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Scalpel",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/8/e/f/c/1a8efc34d33c47cd2e9547dc83daa1c6.jpg",
+    "audiofile": "",
+    "duration": 321
+  },
+  {
+    "id": 601244,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Cold Contagious",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/b/4/8/0/b5b480076856bf778b8255e2a99667ce.jpg",
+    "audiofile": "",
+    "duration": 360
+  },
+  {
+    "id": 592923,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Touch, Peel and Stand",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/0/8/b/2/b/f08b2b677e80cf70bf537f9d063116d2.png",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 597130,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Hate to Feel",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/0/a/f/3/1e0af33a4c68afc4f68a7d0501e15083.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 734994,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Abuse Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/6/a/f/a/dc6afabcbc14f4d469b7dd42208281ff.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 870973,
+    "titleExecutorFull": "Nowadays",
+    "titleTrack": "Saint",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/b/b/a/c/9/2bbac9dd595a14f888a37f2c0efcc1e7.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 599015,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Volcano Girls",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/8/2/c/c/1/f82cc120a12ceb5eae51b8609b203109.jpg",
+    "audiofile": "",
+    "duration": 198
+  },
+  {
+    "id": 734705,
+    "titleExecutorFull": "Love Battery",
+    "titleTrack": "Nehru Jacket",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/7/2/d/1/5/572d15275d3c1045af4396e2e8f28285.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 793600,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Oh Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/b/2/2/cb9b2262ee98d45333da8b6db05c5950.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 598817,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Benjamin",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/0/8/8/6/750886a769352fb24766bf6c9556fea4.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 601230,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Altered States",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/1/3/3/0/421330a2969ecc34c3dfc7de628c255c.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 612425,
+    "titleExecutorFull": "Melissa Auf der Maur",
+    "titleTrack": "Followed The Waves",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/a/8/4/2/f/7a842ff5c6fa397d588798c2491715af.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 757789,
+    "titleExecutorFull": "Presidents of the U.S.A.",
+    "titleTrack": "Peaches",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/4/5/4/0/78454035429b36f4344c2a6484cc1731.jpg",
+    "audiofile": "",
+    "duration": 171
+  },
+  {
+    "id": 592560,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "The Chemicals Between Us",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/2/3/1/0/6/123106ccb1ad8afbb8c2c48d216a69bb.jpg",
+    "audiofile": "",
+    "duration": 217
+  },
+  {
+    "id": 597111,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Dam That River",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/0/a/f/3/1e0af33a4c68afc4f68a7d0501e15083.jpg",
+    "audiofile": "",
+    "duration": 189
+  },
+  {
+    "id": 597715,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "She Was My Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 612417,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Out of Exile",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/e/2/1/c/a7e21c647305261b5abaa5c4654aa7d6.jpg",
+    "audiofile": "",
+    "duration": 289
+  },
+  {
+    "id": 594869,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Rape Me",
+    "coverOriginal": "/201712/49/a82e555bc6a497a43f8ea0d0dc5e2432.jpg",
+    "audiofile": "/201712/49/859a0443a4520befebcf8fa9d9be58ac.mp3",
+    "duration": 179,
+    "albumTitle": "Nevermind",
+    "year": "1991"
+  },
+  {
+    "id": 596238,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "Doomsday Clock",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/e/1/d/e/fce1dedcb74ebe07d1f04171a81d59da.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 594909,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Something In The Way / Endless, Nameless",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/2/6/7/3/7/c26737c8d091e94aea0108cca65deae2.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 597464,
+    "titleExecutorFull": "The Toadies",
+    "titleTrack": "Heel",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/5/7/b/5/d357b500b52f8e7adbabc85b81b46315.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 598941,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Save You",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/0/d/7/7/060d770200a0392046ba0e8280f6a349.jpg",
+    "audiofile": "",
+    "duration": 264
+  },
+  {
+    "id": 596226,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Tomorrow",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/7/0/0/a/3/3700a3d21871cab462ea9873b2da1926.png",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 592093,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Grind",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/a/8/7/3/3/2a8733e2604f508068f84ec5b0747b12.jpg",
+    "audiofile": "",
+    "duration": 286
+  },
+  {
+    "id": 601226,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "A Tendency to Start Fires",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/b/4/8/0/b5b480076856bf778b8255e2a99667ce.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 598790,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Forsythia",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/a/f/1/e/9daf1eebb580b9eb0c0addba1d529922.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 601596,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Call Me a Dog",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 734996,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Anthem for the Year 2000",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/7/4/1/1/6/c74116a7e5a2e7f90cceda4a5dffccde.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 639404,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Voices",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/8/e/f/c/1a8efc34d33c47cd2e9547dc83daa1c6.jpg",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 734631,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Inside Yours",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/d/2/2/9/5/bd22951e435ac5158d5dc5b466cb9045.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 601620,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Times of Trouble",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 729844,
+    "titleExecutorFull": "Dinosaur Jr.",
+    "titleTrack": "Get Out of This",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/9/9/a/6/4599a659cf24767203d6dc375dee18a2.jpg",
+    "audiofile": "",
+    "duration": 325
+  },
+  {
+    "id": 734924,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "Magic Mountainman",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/8/4/7/8/a08478a9edf79a8b208f6d9a2f332d10.jpg",
+    "audiofile": "",
+    "duration": 226
+  },
+  {
+    "id": 756754,
+    "titleExecutorFull": "Seven Mary Three",
+    "titleTrack": "Rock Crown",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/f/4/1/1/9/ef41199f9b37c3778d33aada2eadc775.jpg",
+    "audiofile": "",
+    "duration": 165
+  },
+  {
+    "id": 725618,
+    "titleExecutorFull": "Dinosaur Jr.",
+    "titleTrack": "Feel The Pain",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/a/d/e/d/87adedbaeffce1c5784c05acbcd29db5.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 601292,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Swallowed",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/e/8/5/d/f2e85d9e57c21dd4be162596e75f9479.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 734834,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Pendulum",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 593202,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Alone + Easy Target",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/e/a/5/0/b/aea50b7d70f0c794068d91d6e7499df9.png",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 593197,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "All My Life",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/c/b/6/0/b/dcb60b780ce34d0acfa3286561166fca.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 676731,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Mindshaker Meltdown",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/1/3/3/a/ee133a76b43ff65ab203876746db958a.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 594760,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Dive",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/3/c/b/2/813cb2df6d351ed909f24600e514db64.jpg",
+    "audiofile": "",
+    "duration": 235
+  },
+  {
+    "id": 616037,
+    "titleExecutorFull": "Chris Cornell",
+    "titleTrack": "Mission 2000",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/d/0/1/2/d5d012b11da103231add9efb9e0fb77c.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 676703,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Can't Even Tell",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/c/6/e/3/8/0c6e38d17da568efa9d77d20de43fc12.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 728839,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "In The Bloody",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/e/1/4/3/9de143a7341cda408c4da73128fe7b62.jpg",
+    "audiofile": "",
+    "duration": 188
+  },
+  {
+    "id": 730994,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "In My Finest Suit",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/6/c/8/9/b06c89720a8c234cf8863cb468d1bde1.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 881958,
+    "titleExecutorFull": "L7",
+    "titleTrack": "Pretend We’re Dead",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/4/4/6/6/c/94466ce376fa9d76fc86b63203687ff2.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 597184,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Swing on This",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/a/0/8/0/0da080e848ffd742729912b565a13356.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 639398,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Low Ceiling",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/8/e/f/c/1a8efc34d33c47cd2e9547dc83daa1c6.jpg",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 592773,
+    "titleExecutorFull": "Creed (Rock Band)",
+    "titleTrack": "Don't Stop Dancing",
+    "coverOriginal": "/201703/10/133f61de51504d9837dd522d400f3a5e.jpg",
+    "audiofile": "/201703/10/605f26b64d8487779ce831f221453f0b.mp3",
+    "duration": 263,
+    "albumTitle": "Weathered",
+    "year": "2001"
+  },
+  {
+    "id": 592385,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Holyman",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/e/2/f/c/d8e2fca58694e569a7390b56349c383c.jpg",
+    "audiofile": "",
+    "duration": 287
+  },
+  {
+    "id": 610111,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Once",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/9/5/0/1/3/c950136dbf9a75a8a5ea185c19ca7e36.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 735004,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Pure Massacre",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/d/3/5/b/83d35b1fc13a15c7f6f933f47c7e32ee.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 598866,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Fly",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/7/d/e/0/9/f7de09c21cdc4a1ac21ca38204deaaed.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 881960,
+    "titleExecutorFull": "Presidents of the U.S.A.",
+    "titleTrack": "Lump",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/e/2/c/c/fbe2cc5acd9c7a82c505cd4565ad64fc.jpg",
+    "audiofile": "",
+    "duration": 134
+  },
+  {
+    "id": 597154,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Love, Hate, Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/f/d/c/2/8/efdc28a059eec001ed5332120d4b334a.jpg",
+    "audiofile": "",
+    "duration": 386
+  },
+  {
+    "id": 734650,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Paint",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/4/b/9/1/9a4b9112a512bfc5e1c88a60fc4067e7.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 596354,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "My Wave",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/2/b/8/f/8c2b8f0b0cdea0385dc421aa90c1ee3b.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 726615,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Yellow Moon",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 232
+  },
+  {
+    "id": 601627,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Your Saviour",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/d/8/2/d/51d82d687ed5b7b1f6bd1b53f95a5b69.jpg",
+    "audiofile": "",
+    "duration": 244
+  },
+  {
+    "id": 594830,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Milk It",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/1/c/9/c/4c1c9c65cd283784b061ab95eee13207.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 791923,
+    "titleExecutorFull": "Lullwater",
+    "titleTrack": "Oddline",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/e/9/a/e/51e9ae57852baf32590ce6d56a0188ae.jpg",
+    "audiofile": "",
+    "duration": 209
+  },
+  {
+    "id": 609303,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Gonna See My Friend",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/1/5/a/5/1415a5ff3ca8ee1ee62fe8c2cf7421bd.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 596317,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Big Dumb Sex",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/3/1/8/1/fb3181f46e84cb84f67151195b4a4640.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 597711,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Pro False Idol",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 437
+  },
+  {
+    "id": 597701,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Gone",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/d/b/3/7/6/3db376a4490f9071ab266de79a45b472.jpg",
+    "audiofile": "",
+    "duration": 306
+  },
+  {
+    "id": 597162,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Put You Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/1/f/5/c/271f5cbfe665e895a0c75e46dd39076c.jpg",
+    "audiofile": "",
+    "duration": 196
+  },
+  {
+    "id": 608867,
+    "titleExecutorFull": "Feeder",
+    "titleTrack": "Children of the Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/0/b/0/d/ee0b0dcfc265e465a91d1ade2a0bd15e.jpg",
+    "audiofile": "",
+    "duration": 260
+  },
+  {
+    "id": 601612,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Reach Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 672
+  },
+  {
+    "id": 598950,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Shimmer Like a Girl",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/7/8/e/8/b/b78e8b43ce8e8776b1a4a2b9c651fd6c.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 601266,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Insect Kin",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/b/4/8/0/b5b480076856bf778b8255e2a99667ce.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 594785,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Heart-Shaped Box",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/7/d/e/2/9d7de2b90f21b1ac734c4b981c20ab83.png",
+    "audiofile": "",
+    "duration": 285
+  },
+  {
+    "id": 639400,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Pretty Done",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/8/e/f/c/1a8efc34d33c47cd2e9547dc83daa1c6.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 592920,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Once Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 596345,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Hands All Over",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/b/3/1/8/1/fb3181f46e84cb84f67151195b4a4640.jpg",
+    "audiofile": "",
+    "duration": 358
+  },
+  {
+    "id": 598843,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Damage Done",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/7/0/b/8/e/b70b8e580dadcf0e52dabad021596b24.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 593227,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Learn To Fly",
+    "coverOriginal": "/201308/a9cee53801a7f9288a224c4ae8c4b1c0.jpg",
+    "audiofile": "/201803/12/7345a66d6a5958b101e642dc11470d29.mp3",
+    "duration": 231,
+    "albumTitle": "There Is Nothing Left To Lose",
+    "year": "1999"
+  },
+  {
+    "id": 592822,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Pity for a Dime",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/2/6/6/0/7b26602302a840b0c800fb093ce004db.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 592769,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Bread of Shame",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/1/1/1/8/6/e111863f6c1d99a36bd34848865adf43.jpg",
+    "audiofile": "",
+    "duration": 236
+  },
+  {
+    "id": 596333,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Dusty",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/6/5/7/f/9e657f120fa3dd279d3090490c1b03f9.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 594739,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Been a Son",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/4/3/e/7/4/343e74d79eec6b92a2c96ef2f73fe408.jpg",
+    "audiofile": "",
+    "duration": 147
+  },
+  {
+    "id": 726957,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Judgement, Rage, Retribution And Thyme",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/6/c/8/9/b06c89720a8c234cf8863cb468d1bde1.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 596236,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "Bring The Light",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/e/1/d/e/fce1dedcb74ebe07d1f04171a81d59da.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 637815,
+    "titleExecutorFull": "Foo Fighters feat. Brian May",
+    "titleTrack": "Have A Cigar",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/5/d/0/1/2/d5d012b11da103231add9efb9e0fb77c.jpg",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 903518,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Man On The Run",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/e/b/9/0/7/7eb90768f310d46d989a7c3ee5e096b0.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 639399,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Phantom Limb",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/8/e/f/c/1a8efc34d33c47cd2e9547dc83daa1c6.jpg",
+    "audiofile": "",
+    "duration": 427
+  },
+  {
+    "id": 729420,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "I Have to Laugh",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/1/e/e/d/291eed843ba9a8b167d0f99d10e5e4ba.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 594936,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Stay Away",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/1/6/f/b/fa16fb0c8e3a1a6a173bbac1c5fbad3a.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 692739,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Why Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/2/5/a/a/2625aabd35f30a2288c59015564f65c7.jpg",
+    "audiofile": "",
+    "duration": 200
+  },
+  {
+    "id": 597800,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Strangest Tribe",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/8/2/d/8/6a82d8cbb883258c07ac8aa5be29e364.jpg",
+    "audiofile": "",
+    "duration": 229
+  },
+  {
+    "id": 881986,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Dumb",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/b/2/2/cb9b2262ee98d45333da8b6db05c5950.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 592087,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Bleed The Freak",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/f/a/1/9/b/4fa19b443452b3ca9415cfe1ecfcd8d6.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 593209,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Breakout",
+    "coverOriginal": "/201308/a9cee53801a7f9288a224c4ae8c4b1c0.jpg",
+    "audiofile": "/201308/1816a7468126767cf95aec4190cc2c69.mp3",
+    "duration": 200,
+    "albumTitle": "There Is Nothing Left To Lose",
+    "year": "1999"
+  },
+  {
+    "id": 734995,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Ana’s Song (Open Fire)",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/7/4/1/1/6/c74116a7e5a2e7f90cceda4a5dffccde.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 608878,
+    "titleExecutorFull": "Feeder",
+    "titleTrack": "Tiny Minds",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/d/f/f/a/5/edffa52460b927df2d5c7cf21a4d6393.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 639393,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Breath on A Window",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/8/f/c/f/8c8fcf159d6294f4409821adb6af762c.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 734710,
+    "titleExecutorFull": "Love Battery",
+    "titleTrack": "Out Of Focus",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/1/0/f/f/5/b10ff50273a9213bb022fcd21b1b7964.jpg",
+    "audiofile": "",
+    "duration": 324
+  },
+  {
+    "id": 601605,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Hunger Strike",
+    "coverOriginal": "/202104/17/000243cc3210bd04886914cf8523fb95.jpeg",
+    "audiofile": "/202104/17/567168c68f3c66996cb4bc11c32557f6.mp3",
+    "duration": 238,
+    "albumTitle": "Najlepsze Hity Dla Ciebie - Rockowe",
+    "year": "2014"
+  },
+  {
+    "id": 593242,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Low",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/c/6/9/0/62c6901f5dd15e0a8ccb8996500bce14.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 597795,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Not For You",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/b/1/d/2/bbb1d2fc73d9cc9102534b43a5b5deab.jpg",
+    "audiofile": "",
+    "duration": 352
+  },
+  {
+    "id": 596915,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Mr. Danny Boy",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/1/6/b/1/f/516b1f64d3ceed255b6dbc4e3ae206b0.jpg",
+    "audiofile": "",
+    "duration": 290
+  },
+  {
+    "id": 609317,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Mankind",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/1/f/9/9/4/91f994dc02d723c64fc59c20882e4dab.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 770814,
+    "titleExecutorFull": "Caught The Flow",
+    "titleTrack": "Over the Clouds",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/d/2/1/2/e/dd212e80f6f6e892e0227a723dc2f708.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 734610,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Broken",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/e/6/0/c/2/5e60c2ed70ace2a131836b8265f1c9d3.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 597778,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Better Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/6/5/9/2/4/f659245edc0d525f6dcc0060e879a022.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 596323,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Black Hole Sun",
+    "coverOriginal": "/201803/12/a478b756ab9b39e77be0f45e906e8e34.jpeg",
+    "audiofile": "/201803/12/0e3fca0288838462ca1abe0fbeb3415c.mp3",
+    "duration": 315,
+    "albumTitle": "Superunknown",
+    "year": "1994"
+  },
+  {
+    "id": 596273,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Easy Street",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/7/4/7/9/207479e4efad7b3cfb91d2e962bee528.jpg",
+    "audiofile": "",
+    "duration": 214
+  },
+  {
+    "id": 607589,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Get Into Yours",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/c/6/f/3/e6c6f3b8b2db1ff954eb92f988e74705.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 611838,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "Black Book of Fear",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/1/1/6/2/d71162cdc9e1b3551551246c19133389.jpg",
+    "audiofile": "",
+    "duration": 368
+  },
+  {
+    "id": 592904,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Fighting With Clay",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 735035,
+    "titleExecutorFull": "Skin Yard",
+    "titleTrack": "Miss You",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/d/b/6/0/9/ddb609dfae5911c3254feec1ed6a78ed.jpg",
+    "audiofile": "",
+    "duration": 168
+  },
+  {
+    "id": 596536,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "Tonight, Tonight",
+    "coverOriginal": "/201809/39/5efb82ee5f99bab1766b9dff8cb4e002.jpeg",
+    "audiofile": "/201809/39/9b9f74330c5b905ceb47b4119e234bf3.mp3",
+    "duration": 252,
+    "albumTitle": "Tonight, Tonight",
+    "year": "1996"
+  },
+  {
+    "id": 731033,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "What Moves the Heart?",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/6/c/8/9/b06c89720a8c234cf8863cb468d1bde1.jpg",
+    "audiofile": "",
+    "duration": 192
+  },
+  {
+    "id": 881969,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Down In A Hole (MTV Unplugged)",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/c/0/4/5/81c0454a37979aa2e965881dabcf66d1.jpg",
+    "audiofile": "",
+    "duration": 345
+  },
+  {
+    "id": 734575,
+    "titleExecutorFull": "Green River",
+    "titleTrack": "Porkfist",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/c/8/0/a/6/8c80a69c35b65393ff2e852514559bc7.jpg",
+    "audiofile": "",
+    "duration": 193
+  },
+  {
+    "id": 726492,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Sirens",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 340
+  },
+  {
+    "id": 639397,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Lab Monkey",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/8/e/f/c/1a8efc34d33c47cd2e9547dc83daa1c6.jpg",
+    "audiofile": "",
+    "duration": 358
+  },
+  {
+    "id": 609311,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Hitchhiker",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/6/f/7/b/7d6f7baab6e60db8208c127ee6cf46f2.jpg",
+    "audiofile": "",
+    "duration": 197
+  },
+  {
+    "id": 592452,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "The Pusher",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/4/5/e/e/ee45ee36fdf6d66998663d458c86f9a3.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 729100,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "My Father's Son",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 611847,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "Locomotive",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/1/1/6/2/d71162cdc9e1b3551551246c19133389.jpg",
+    "audiofile": "",
+    "duration": 274
+  },
+  {
+    "id": 597713,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "S.O.S",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 307
+  },
+  {
+    "id": 597301,
+    "titleExecutorFull": "Local H",
+    "titleTrack": "What Can I Tell You",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/1/6/3/3/ac16335041e70bb8437a3395f35fb33a.jpg",
+    "audiofile": "",
+    "duration": 267
+  },
+  {
+    "id": 597812,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Wash",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/0/7/a/4/4/707a445dcd1601f097b62a3bfe45b021.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 597796,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Nothingman",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/b/a/9/6/45ba96441e17e22a1b19c7dd2c3df12c.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 592471,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Walk",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/5/f/1/e/675f1e08441ef666cc95dea30394ab40.jpg",
+    "audiofile": "",
+    "duration": 167
+  },
+  {
+    "id": 881963,
+    "titleExecutorFull": "The Melvins",
+    "titleTrack": "Revolve",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/b/6/b/3/7/4b6b3741cfd0aedf02c8fa8fa6d96c65.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 734815,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Getaway",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 597174,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Sea Of Sorrow",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/f/a/1/9/b/4fa19b443452b3ca9415cfe1ecfcd8d6.jpg",
+    "audiofile": "",
+    "duration": 349
+  },
+  {
+    "id": 729798,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Mind Your Manners",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 158
+  },
+  {
+    "id": 592420,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Paper Scratcher",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/e/2/f/c/d8e2fca58694e569a7390b56349c383c.jpg",
+    "audiofile": "",
+    "duration": 194
+  },
+  {
+    "id": 597777,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Bee Girl  4.20.02",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/6/0/8/9/c860891ac9cdc20a8c6005522add4902.jpg",
+    "audiofile": "",
+    "duration": 336
+  },
+  {
+    "id": 881996,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "The Man Who Sold the World",
+    "coverOriginal": "/201905/21/8f50f283d551afc7b94b5d821ed85a96.jpeg",
+    "audiofile": "/201905/21/44a67e8869040b8e9fdcec8ea27c8014.mp3",
+    "duration": 250,
+    "albumTitle": "MTV Unplugged In New York",
+    "year": "2008"
+  },
+  {
+    "id": 592791,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "In America",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/2/6/6/0/7b26602302a840b0c800fb093ce004db.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 612566,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Headful Of Ghosts",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/b/5/9/b/e9b59be12f2f2155838cbd634de54eac.jpg",
+    "audiofile": "",
+    "duration": 261
+  },
+  {
+    "id": 612414,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "I Am The Highway",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 335
+  },
+  {
+    "id": 595569,
+    "titleExecutorFull": "Porno For Pyros",
+    "titleTrack": "Pets",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/f/1/5/6/2/4f1562a2df2019dc1edaf6106fb241f8.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 609330,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "World Wide Suicide",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/8/d/1/6/fc8d16dea2edbc70952e74b98d93bda1.jpg",
+    "audiofile": "",
+    "duration": 206
+  },
+  {
+    "id": 592332,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Change",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/5/d/f/a/0/c5dfa0f7374205426bfe2bff6693733c.jpg",
+    "audiofile": "",
+    "duration": 221
+  },
+  {
+    "id": 597700,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Give It a Name",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 611859,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "X-Ray Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 313
+  },
+  {
+    "id": 870787,
+    "titleExecutorFull": "Nowadays",
+    "titleTrack": "Advertisement",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/0/8/9/7/0/108970799c279ea8d4593b474f95e8a2.jpg",
+    "audiofile": "",
+    "duration": 148
+  },
+  {
+    "id": 728439,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Real Low Vibe",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/1/e/e/d/291eed843ba9a8b167d0f99d10e5e4ba.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 903979,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "This House Is On Fire",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/6/a/b/c/8/d6abc867a526225e4135fbc4a386e7e5.jpg",
+    "audiofile": "",
+    "duration": 315
+  },
+  {
+    "id": 597782,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Brother",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/3/7/c/9/ac37c9afb9653a510d529bdb6f755e5b.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 616150,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "The Everlasting Gaze",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/f/2/3/5/21f235be4a6cd56c95859dd43ee432b9.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 592787,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Illusion",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/d/5/c/c/8/ad5cc83cab2d50db4e4df1c747ee7b58.jpg",
+    "audiofile": "",
+    "duration": 277
+  },
+  {
+    "id": 601609,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Pushin Forward Back",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 225
+  },
+  {
+    "id": 593255,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "New Way Home",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/3/e/c/2/813ec2c91068c648dc50eec4bc13092a.png",
+    "audiofile": "",
+    "duration": 342
+  },
+  {
+    "id": 609306,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Green Disease",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/8/d/1/6/fc8d16dea2edbc70952e74b98d93bda1.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 729737,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Crankcase Blues",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/0/6/c/8/9/b06c89720a8c234cf8863cb468d1bde1.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 623813,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Set It Off",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 601601,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Four Walled World",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 414
+  },
+  {
+    "id": 602976,
+    "titleExecutorFull": "Beck Hansen",
+    "titleTrack": "Loser",
+    "coverOriginal": "/201802/05/5f35551bc63f610fea216cc52b39328b.jpg",
+    "audiofile": "/201802/05/ee2978ff2a2ae522c28a41702ee1ca6f.mp3",
+    "duration": 228,
+    "albumTitle": "Loser ( DGC DGCDM-21930)",
+    "year": "1994"
+  },
+  {
+    "id": 597717,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Solitude",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/1/a/f/9/d/31af9dbaa4f994bb1d28cc459c52a0c0.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 881989,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Pennyroyal Tea",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/b/9/b/2/2/cb9b2262ee98d45333da8b6db05c5950.jpg",
+    "audiofile": "",
+    "duration": 220
+  },
+  {
+    "id": 594821,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Lounge Act",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/1/6/f/b/fa16fb0c8e3a1a6a173bbac1c5fbad3a.jpg",
+    "audiofile": "",
+    "duration": 156
+  },
+  {
+    "id": 601298,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Testosterone",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/f/c/0/e/76fc0e7b0f7fbf2dd721863adacebbd9.jpg",
+    "audiofile": "",
+    "duration": 259
+  },
+  {
+    "id": 734743,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Chloe Dancer / Crown Of Thorns",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/1/3/3/a/ee133a76b43ff65ab203876746db958a.jpg",
+    "audiofile": "",
+    "duration": 502
+  },
+  {
+    "id": 611845,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "Lifeless Dead",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 268
+  },
+  {
+    "id": 593272,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Times Like These",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/c/6/9/0/62c6901f5dd15e0a8ccb8996500bce14.jpg",
+    "audiofile": "",
+    "duration": 266
+  },
+  {
+    "id": 618095,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Live to Rise",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/b/0/8/e/9db08e2c1f1d48746dd93f80f5189a81.jpg",
+    "audiofile": "",
+    "duration": 280
+  },
+  {
+    "id": 676717,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Release + Master,Slave",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/6/2/1/6/4/d62164ec63c0736ef5432c7bbee57272.jpg",
+    "audiofile": "",
+    "duration": 527
+  },
+  {
+    "id": 612415,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Like A Stone",
+    "coverOriginal": "/201804/16/a432a5a1fac36424aa0074225bd9bc0d.jpeg",
+    "audiofile": "/201804/16/6765736d91da4fc0143e223e32f29a8a.mp3",
+    "duration": 290,
+    "albumTitle": "Audioslave",
+    "year": "2002"
+  },
+  {
+    "id": 594882,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Serve the Servants",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/1/c/9/c/4c1c9c65cd283784b061ab95eee13207.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 597307,
+    "titleExecutorFull": "Meat Puppets",
+    "titleTrack": "Animal",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/2/d/1/b/092d1b36a881e8a4b9d76c775f381ca4.jpg",
+    "audiofile": "",
+    "duration": 271
+  },
+  {
+    "id": 597218,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Broken TV",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/4/b/5/0/4d4b50475b0069d162084eb16b9d78d4.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 592777,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Fear",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/1/1/1/8/6/e111863f6c1d99a36bd34848865adf43.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 592930,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Words",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 611851,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "November Hotel",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 427
+  },
+  {
+    "id": 610110,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Oceans",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/2/4/d/6/f/924d6ffd1d77607ccc5635a7bbe7dc2d.jpg",
+    "audiofile": "",
+    "duration": 161
+  },
+  {
+    "id": 601275,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Letting the Cables Sleep",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/2/1/3/3/0/421330a2969ecc34c3dfc7de628c255c.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 592917,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Never Drown",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 305
+  },
+  {
+    "id": 639396,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Hung on A Hook",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/a/9/f/8/6aa9f8b20ca55c49976badec80a6096a.jpg",
+    "audiofile": "",
+    "duration": 334
+  },
+  {
+    "id": 663365,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Fugitive",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/9/b/5/9/b/e9b59be12f2f2155838cbd634de54eac.jpg",
+    "audiofile": "",
+    "duration": 242
+  },
+  {
+    "id": 597767,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "All Night",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/8/6/0/8/9/c860891ac9cdc20a8c6005522add4902.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 597808,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Tremor Christ",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/b/b/1/d/2/bbb1d2fc73d9cc9102534b43a5b5deab.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 611835,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "Artificial Red",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 378
+  },
+  {
+    "id": 592816,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "One",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/b/0/f/e34b0f01e7abdb15216fe8ee1926b5c4.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 597110,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Confusion",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/1/f/5/c/271f5cbfe665e895a0c75e46dd39076c.jpg",
+    "audiofile": "",
+    "duration": 344
+  },
+  {
+    "id": 593922,
+    "titleExecutorFull": "I Mother Earth",
+    "titleTrack": "Like The Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/0/f/1/c/060f1ceec6d08213760d51e4052dadb1.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 596893,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Captain Hi-Top",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/a/d/8/4/3/3ad843d2b6a0b42177615fe6238bbe8c.jpg",
+    "audiofile": "",
+    "duration": 186
+  },
+  {
+    "id": 726371,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "A Thousand Forms of Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/9/1/e/e/d/291eed843ba9a8b167d0f99d10e5e4ba.jpg",
+    "audiofile": "",
+    "duration": 283
+  },
+  {
+    "id": 616149,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "Stand Inside Your Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/1/f/2/3/5/21f235be4a6cd56c95859dd43ee432b9.jpg",
+    "audiofile": "",
+    "duration": 252
+  },
+  {
+    "id": 609278,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Cropduster",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 611844,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "I’m Above",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 344
+  },
+  {
+    "id": 705487,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Sliver",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/3/c/b/2/813cb2df6d351ed909f24600e514db64.jpg",
+    "audiofile": "",
+    "duration": 136
+  },
+  {
+    "id": 610112,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Porch",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/6/2/5/a/a/2625aabd35f30a2288c59015564f65c7.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 639426,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "The People That We Love",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/4/c/1/a/0/c4c1a0ab02281051b0f355932d4c97bd.jpg",
+    "audiofile": "",
+    "duration": 241
+  },
+  {
+    "id": 592350,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Down On The Pharmacy",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/7/c/8/4/3/17c843ce54c8467ee83a36fcffe06eb9.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 597710,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Pig Charmer",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 491
+  },
+  {
+    "id": 609293,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Drifting",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/9/7/c/a2497c4d1c3b9f7e9c230873f6488026.jpg",
+    "audiofile": "",
+    "duration": 173
+  },
+  {
+    "id": 594901,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Smells Like Teen Spirit",
+    "coverOriginal": "/201309/8f76b0b1fc6e43689a41ce07fa925c9d.png",
+    "audiofile": "/201707/28/82f1c2bfbb2f78c7b40f294093ae123e.mp3",
+    "duration": 286,
+    "albumTitle": "Nevermind",
+    "year": "1991"
+  },
+  {
+    "id": 597798,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Save You",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 593260,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "The One",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/b/a/c/9/9ebac9665df4b567f997178234590864.jpg",
+    "audiofile": "",
+    "duration": 164
+  },
+  {
+    "id": 592781,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Full Circle",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/1/1/1/8/6/e111863f6c1d99a36bd34848865adf43.jpg",
+    "audiofile": "",
+    "duration": 248
+  },
+  {
+    "id": 597163,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Rain When I Die",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/0/a/f/3/1e0af33a4c68afc4f68a7d0501e15083.jpg",
+    "audiofile": "",
+    "duration": 361
+  },
+  {
+    "id": 735002,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Madman",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/3/d/3/5/b/83d35b1fc13a15c7f6f933f47c7e32ee.jpg",
+    "audiofile": "",
+    "duration": 163
+  },
+  {
+    "id": 596245,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "Tarantula",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/c/e/1/d/e/fce1dedcb74ebe07d1f04171a81d59da.jpg",
+    "audiofile": "",
+    "duration": 228
+  },
+  {
+    "id": 598960,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Sick As Your Secrets",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/5/0/3/8/d/25038de835689499685436258243aac3.jpg",
+    "audiofile": "",
+    "duration": 336
+  },
+  {
+    "id": 601623,
+    "titleExecutorFull": "Temple Of The Dog",
+    "titleTrack": "Wooden Jesus",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/1/c/f/d/6/61cfd69833f275c30eaeb3a99a5e00e6.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 601294,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Swim",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/f/c/0/e/76fc0e7b0f7fbf2dd721863adacebbd9.jpg",
+    "audiofile": "",
+    "duration": 295
+  },
+  {
+    "id": 598799,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Number One Blind",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/d/a/c/6/43dac6f8f33654711d1a8190da9d4e1e.jpg",
+    "audiofile": "",
+    "duration": 224
+  },
+  {
+    "id": 592424,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Pull",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/4/5/e/e/ee45ee36fdf6d66998663d458c86f9a3.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 727830,
+    "titleExecutorFull": "Dinosaur Jr.",
+    "titleTrack": "Muck",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/a/7/0/5/f/6a705fa3a0015cddff01c15654c9b7ef.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 596358,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Pretty Noose",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/e/6/5/7/f/9e657f120fa3dd279d3090490c1b03f9.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 676726,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Half Ass Monkey Boy",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/1/3/3/a/ee133a76b43ff65ab203876746db958a.jpg",
+    "audiofile": "",
+    "duration": 201
+  },
+  {
+    "id": 596241,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "G.L.O.W.",
+    "coverOriginal": "/201804/16/39920e0dcb040dc97ef007aeadf12a54.jpeg",
+    "audiofile": "/201804/16/226b7a94dfcf49c29bc0217846e741cb.mp3",
+    "duration": 251,
+    "albumTitle": "Mellon Collie And The Infinite Sadness (CD2)",
+    "year": "1995"
+  },
+  {
+    "id": 705480,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Beeswax",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/8/2/a/5/e/d82a5e07d7d31adbc1be42565f61cf3c.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 593919,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Violet",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/1/3/2/b/3/a132b397b8be4ed97fb56a9376e6f1a3.jpg",
+    "audiofile": "",
+    "duration": 204
+  },
+  {
+    "id": 597177,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Sickman",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/0/a/f/3/1e0af33a4c68afc4f68a7d0501e15083.jpg",
+    "audiofile": "",
+    "duration": 329
+  },
+  {
+    "id": 597681,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "3132",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/a/e/e/e/3/eaeee3bd8ca021a76d75b191e4f01ed9.jpg",
+    "audiofile": "",
+    "duration": 445
+  },
+  {
+    "id": 897884,
+    "titleExecutorFull": "Witchingseason",
+    "titleTrack": "Spiders",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/9/3/6/e/6/6936e65d64d6b6bb09699279c0608c7a.jpg",
+    "audiofile": "",
+    "duration": 284
+  },
+  {
+    "id": 593229,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Let It Die",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/1/d/b/7/1/f1db71099490425cd1f50d5b2aabcabc.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 614158,
+    "titleExecutorFull": "Chris Cornell",
+    "titleTrack": "She'll Never Be Your Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/3/f/6/2/e/c3f62ee239833856f80055d4b9606265.jpg",
+    "audiofile": "",
+    "duration": 202
+  },
+  {
+    "id": 705484,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Hairspray Queen",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/6/3/d/e/c/b63dec5dede9769d29a951a98df28528.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 592152,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Would",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/8/3/4/2/2e8342650d5fb276b9b615adf1e9ddc1.jpg",
+    "audiofile": "",
+    "duration": 208
+  },
+  {
+    "id": 596320,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Birth Ritual",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/1/7/7/a/e/f177ae4f4a9824f61495ee57fb46c380.jpg",
+    "audiofile": "",
+    "duration": 363
+  },
+  {
+    "id": 609314,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "In My Tree",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/f/f/e/5/b/cffe5b294e055fb3328dd3d7763ba3ff.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 735114,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Rotor",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/c/b/b/f/27cbbfc5cb87e25904fd5be5b112d9ae.jpg",
+    "audiofile": "",
+    "duration": 243
+  },
+  {
+    "id": 611333,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Good Enough",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/3/a/8/e/8/73a8e8b3a83a26b4f26982396dae41b6.jpg",
+    "audiofile": "",
+    "duration": 205
+  },
+  {
+    "id": 597104,
+    "titleExecutorFull": "7 Mary 3",
+    "titleTrack": "Blackwing",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/7/0/8/a/27708accd333c3c556f4efcd34117f0c.jpg",
+    "audiofile": "",
+    "duration": 227
+  },
+  {
+    "id": 592079,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Angry Chair",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/3/d/d/8/433dd824457b36ca9dc65026cce5fb05.jpg",
+    "audiofile": "",
+    "duration": 288
+  },
+  {
+    "id": 881979,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Would?",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/3/d/d/8/433dd824457b36ca9dc65026cce5fb05.jpg",
+    "audiofile": "",
+    "duration": 223
+  },
+  {
+    "id": 881984,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Come As You Are (Unplugged)",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/7/e/2/8/b97e280582c630ab9bbbb3ce147ce172.jpg",
+    "audiofile": "",
+    "duration": 253
+  },
+  {
+    "id": 734648,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Not A Lot To Save",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/6/9/b/b/e/069bbe291a8c9ea9f122dc3875c79299.jpg",
+    "audiofile": "",
+    "duration": 230
+  },
+  {
+    "id": 639403,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "The Devil Put Dinosaurs Here",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/a/8/e/f/c/1a8efc34d33c47cd2e9547dc83daa1c6.jpg",
+    "audiofile": "",
+    "duration": 398
+  },
+  {
+    "id": 596340,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "Flower (BBC Session)",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/2/5/c/2/c/f25c2cf4fde89555fc67b967b3ab6aca.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 757816,
+    "titleExecutorFull": "This Year's Ghost",
+    "titleTrack": "Circle In The Sand",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/0/2/3/6/a00236f8f6108727156158e3fd6b1a7f.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 725623,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Make It Now Again",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/e/1/4/3/9de143a7341cda408c4da73128fe7b62.jpg",
+    "audiofile": "",
+    "duration": 275
+  },
+  {
+    "id": 611853,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "River of Deceit",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/7/1/1/6/2/d71162cdc9e1b3551551246c19133389.jpg",
+    "audiofile": "",
+    "duration": 304
+  },
+  {
+    "id": 607596,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "The Farther I Go",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/6/c/6/f/3/e6c6f3b8b2db1ff954eb92f988e74705.jpg",
+    "audiofile": "",
+    "duration": 127
+  },
+  {
+    "id": 592140,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Them Bones",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/6/b/0/a246b0bf0de93b77e4b66ac73fba10b9.jpg",
+    "audiofile": "",
+    "duration": 150
+  },
+  {
+    "id": 597805,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Thumbing My Way",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/e/9/f/b/64e9fbc127eb88a845c935c2b4aec6b9.jpg",
+    "audiofile": "",
+    "duration": 250
+  },
+  {
+    "id": 596219,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "Stoned",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/d/7/7/0/75d7708406ca5fa15cea7a727bf4b89d.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 596372,
+    "titleExecutorFull": "Spacehog",
+    "titleTrack": "In the Meantime",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/5/d/c/9/2/75dc9221f452ea35376ddf68c8f73f34.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 903656,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Just Like My Other Sins",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/4/d/6/a/f44d6a8457e3deef298e8aa7d8d986ee.jpg",
+    "audiofile": "",
+    "duration": 203
+  },
+  {
+    "id": 881974,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "No Excuses",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/1/c/0/4/5/81c0454a37979aa2e965881dabcf66d1.jpg",
+    "audiofile": "",
+    "duration": 296
+  },
+  {
+    "id": 596300,
+    "titleExecutorFull": "Soul Asylum",
+    "titleTrack": "Runaway Train",
+    "coverOriginal": "/201809/39/1bc095e3847f389b96d097618f8db6a9.jpeg",
+    "audiofile": "/201809/39/94531edfeef25d8c8ebc0d413c8941bd.mp3",
+    "duration": 257,
+    "albumTitle": "Runaway Train",
+    "year": "1993"
+  },
+  {
+    "id": 593905,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Celebrity Skin",
+    "coverOriginal": "/201805/21/42183fa1bd83ad3f1a3cda9779a726b9.jpeg",
+    "audiofile": "/201805/21/aefaf78fc38d23b42e332cd5d0e46335.mp3",
+    "duration": 160,
+    "albumTitle": "Celebrity Skin",
+    "year": "1998"
+  },
+  {
+    "id": 592794,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "My Own Prison",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/b/0/f/e34b0f01e7abdb15216fe8ee1926b5c4.jpg",
+    "audiofile": "",
+    "duration": 298
+  },
+  {
+    "id": 881983,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "All Apologies",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/8/e/2/9/6d8e2958345959c68c6fec573161b6cc.jpg",
+    "audiofile": "",
+    "duration": 263
+  },
+  {
+    "id": 881978,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Sludge Factory",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/3/3/d/d/8/433dd824457b36ca9dc65026cce5fb05.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 601263,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "History",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/5/b/4/8/0/b5b480076856bf778b8255e2a99667ce.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 597810,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "U",
+    "coverOriginal": "/202404/17/e462776d665da4747a65ab80d92cdca5.jpeg",
+    "audiofile": "/202404/17/e3cfc0604e2201840472690ae417fd0d.mp3",
+    "duration": 208,
+    "albumTitle": "Dark Matter",
+    "year": "2024"
+  },
+  {
+    "id": 637755,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Shadow on the Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 343
+  },
+  {
+    "id": 734618,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Crucifunkin'",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/7/1/d/1/3/871d13f3828ec286cb7cd03007832708.jpg",
+    "audiofile": "",
+    "duration": 272
+  },
+  {
+    "id": 726874,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Swallowed Whole",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 231
+  },
+  {
+    "id": 881957,
+    "titleExecutorFull": "Babes in Toyland",
+    "titleTrack": "Bruise Violet",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/9/2/1/a/b9921ab7b0b961d18c227bfbc03cee59.jpg",
+    "audiofile": "",
+    "duration": 172
+  },
+  {
+    "id": 734653,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Push",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 190
+  },
+  {
+    "id": 596533,
+    "titleExecutorFull": "The Smashing Pumpkins",
+    "titleTrack": "Bullet With Butterfly Wings",
+    "coverOriginal": "//cdn-images.audioaddict.com/3/0/9/8/c/0/3098c0e203fa9bddaee70bd9b274bb8b.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 592596,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "Breathe Me In",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/2/7/2/1/742721b0fb3aba65dbfe370f0b62b3a4.jpg",
+    "audiofile": "",
+    "duration": 312
+  },
+  {
+    "id": 793442,
+    "titleExecutorFull": "Kill Matilda",
+    "titleTrack": "Pomegranate",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/e/b/f/3/e/eebf3e325a32120b97f7a1bfa17ad561.jpg",
+    "audiofile": "",
+    "duration": 166
+  },
+  {
+    "id": 596896,
+    "titleExecutorFull": "Mother Love Bone",
+    "titleTrack": "Come Bite the Apple",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/d/a/a/4/f/4daa4f83c863a2b2e2f1f9ba21e35df5.jpg",
+    "audiofile": "",
+    "duration": 326
+  },
+  {
+    "id": 618301,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Skinny Little Bitch",
+    "coverOriginal": "/201805/21/f74e4ad51ab7241501f8bc6dc3a366fc.jpeg",
+    "audiofile": "/201805/21/f56437a5c4581777c8f9cc43c45b161f.mp3",
+    "duration": 185,
+    "albumTitle": "Ottawa Bluesfest",
+    "year": "2010"
+  },
+  {
+    "id": 726206,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Unglued",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/8/4/5/6/648456c604fc4e8bed3fe639216a18aa.jpg",
+    "audiofile": "",
+    "duration": 154
+  },
+  {
+    "id": 598899,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "My Sharona",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/f/6/e/3/50f6e34b614829d3a056ad8976212762.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 612409,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Be Yourself",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/e/2/1/c/a7e21c647305261b5abaa5c4654aa7d6.jpg",
+    "audiofile": "",
+    "duration": 278
+  },
+  {
+    "id": 592120,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Man In The Box",
+    "coverOriginal": "/201703/10/c889327154919d57f3c64845538c6c30.jpeg",
+    "audiofile": "/201703/10/830bec66031222343ab3cb20b125d993.mp3",
+    "duration": 283,
+    "albumTitle": "Facelift",
+    "year": "1990"
+  },
+  {
+    "id": 881973,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Killer Is Me",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/3/8/5/3/e/a3853e550dd544795c26b0c4e47a852e.jpg",
+    "audiofile": "",
+    "duration": 323
+  },
+  {
+    "id": 593213,
+    "titleExecutorFull": "Foo Fighters",
+    "titleTrack": "Come Back",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/2/c/6/9/0/62c6901f5dd15e0a8ccb8996500bce14.jpg",
+    "audiofile": "",
+    "duration": 469
+  },
+  {
+    "id": 870933,
+    "titleExecutorFull": "Nowadays",
+    "titleTrack": "11 Hours",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/8/c/8/3/1/78c8316072922b3fc4065037fcb0b4a1.jpg",
+    "audiofile": "",
+    "duration": 127
+  },
+  {
+    "id": 596392,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Church On Tuesday",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/a/e/a/f/e/9aeafed6f485edefdee6775113cfd9f6.jpg",
+    "audiofile": "",
+    "duration": 179
+  },
+  {
+    "id": 593188,
+    "titleExecutorFull": "Flys",
+    "titleTrack": "Got You",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/9/a/0/1/6/49a016abcde1259bf78b97e19ee19882.jpg",
+    "audiofile": "",
+    "duration": 239
+  },
+  {
+    "id": 609291,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Down",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/d/6/f/7/b/7d6f7baab6e60db8208c127ee6cf46f2.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 592457,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Toes Across the Floor",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/5/f/1/e/675f1e08441ef666cc95dea30394ab40.jpg",
+    "audiofile": "",
+    "duration": 187
+  },
+  {
+    "id": 735016,
+    "titleExecutorFull": "Skin Yard",
+    "titleTrack": "Fight",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/d/b/6/0/9/ddb609dfae5911c3254feec1ed6a78ed.jpg",
+    "audiofile": "",
+    "duration": 218
+  },
+  {
+    "id": 726975,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Pretty Penny",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/9/0/6/5/f/79065fbc5aca979bd5ad46d7b3b9b475.jpg",
+    "audiofile": "",
+    "duration": 222
+  },
+  {
+    "id": 597818,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Yellow Ledbetter",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/f/2/1/3/3/ef2133eb746b3d47c7f48045965dcff3.jpg",
+    "audiofile": "",
+    "duration": 300
+  },
+  {
+    "id": 594809,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Lithium",
+    "coverOriginal": "/201905/21/768f0ef9d00649bdd1abd3c0f81ba715.png",
+    "audiofile": "/201905/21/d9263ebbc748fbd7514e684e2f44f673.mp3",
+    "duration": 250,
+    "albumTitle": "From The Muddy Banks",
+    "year": "1996"
+  },
+  {
+    "id": 729303,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Vasoline",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/4/8/4/5/6/648456c604fc4e8bed3fe639216a18aa.jpg",
+    "audiofile": "",
+    "duration": 176
+  },
+  {
+    "id": 734702,
+    "titleExecutorFull": "Love Battery",
+    "titleTrack": "Mr. Soul (Neil Young cover)",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/e/c/3/d/1/2ec3d1050a8369f32d3ff96edd4fb380.jpg",
+    "audiofile": "",
+    "duration": 169
+  },
+  {
+    "id": 607584,
+    "titleExecutorFull": "Mudhoney",
+    "titleTrack": "Come To Mind",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/d/e/f/7/3/9def737684b18293d7d08fb2ecc398b8.jpg",
+    "audiofile": "",
+    "duration": 291
+  },
+  {
+    "id": 592611,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "Stand",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/2/7/2/1/742721b0fb3aba65dbfe370f0b62b3a4.jpg",
+    "audiofile": "",
+    "duration": 210
+  },
+  {
+    "id": 596396,
+    "titleExecutorFull": "Stone Temple Pilots",
+    "titleTrack": "Days Of The Week",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/9/c/b/8/7/b9cb8795cb76803e87517acdc1770863.jpg",
+    "audiofile": "",
+    "duration": 155
+  },
+  {
+    "id": 615773,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Into the Blue",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/4/9/6/e/1/4496e101f8cae51ec4cf4efbb12bb356.jpg",
+    "audiofile": "",
+    "duration": 255
+  },
+  {
+    "id": 612421,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "What You Are",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 596368,
+    "titleExecutorFull": "Soundgarden",
+    "titleTrack": "The Day I Tried To Live",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/6/8/4/d/a/9684da45bf0aac6031cebfb35309f891.jpg",
+    "audiofile": "",
+    "duration": 321
+  },
+  {
+    "id": 609561,
+    "titleExecutorFull": "Sonic Youth",
+    "titleTrack": "Teen Age Riot",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/b/e/8/7/9/7be8791dc6196d468cf52ec1a492ea8a.jpg",
+    "audiofile": "",
+    "duration": 416
+  },
+  {
+    "id": 609316,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Johnny Guitar",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/4/1/5/a/5/1415a5ff3ca8ee1ee62fe8c2cf7421bd.jpg",
+    "audiofile": "",
+    "duration": 170
+  },
+  {
+    "id": 734638,
+    "titleExecutorFull": "Gruntruck",
+    "titleTrack": "Machine Action",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/f/b/b/7/e/6fbb7e236c64c7e64021dd7818c00317.jpg",
+    "audiofile": "",
+    "duration": 340
+  },
+  {
+    "id": 594797,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "In Bloom",
+    "coverOriginal": "/202312/49/53a49dc71deeec636578cd04dd53619b.jpeg",
+    "audiofile": "/202312/49/9da0eac1f1a4b58ba7aaa5ef64752a12.mp3",
+    "duration": 252,
+    "albumTitle": "Nevermind (Remastered)",
+    "year": "2011"
+  },
+  {
+    "id": 609319,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "The Fixer",
+    "coverOriginal": "/201806/26/4039165fa05d58a40be68085bd58042a.jpeg",
+    "audiofile": "/201806/26/206fdb273df73cbac58b4965d44300d9.mp3",
+    "duration": 171,
+    "albumTitle": "The Fixer",
+    "year": "2009"
+  },
+  {
+    "id": 596224,
+    "titleExecutorFull": "Silverchair",
+    "titleTrack": "The Greatest View",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/5/4/0/0/b/85400bf52d5725e48ccb5c24760cdab1.jpg",
+    "audiofile": "",
+    "duration": 237
+  },
+  {
+    "id": 592826,
+    "titleExecutorFull": "Creed (Rock Band)",
+    "titleTrack": "Rain",
+    "coverOriginal": "/201703/10/5ba37631cd5db252fbc3108daaf6aa1d.jpg",
+    "audiofile": "/201703/10/a9362d9a9daa3e4391adc92328a9ab9a.mp3",
+    "duration": 200,
+    "albumTitle": "Full Circle",
+    "year": "2009"
+  },
+  {
+    "id": 692437,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "In the Moonlight",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/a/0/6/2/7/ba0627567acdcc2147764be69a525746.jpg",
+    "audiofile": "",
+    "duration": 183
+  },
+  {
+    "id": 609308,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Habit",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/8/f/8/1/678f816a133e5ac8cdbc8e1c7edc8fb9.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 637752,
+    "titleExecutorFull": "Audioslave",
+    "titleTrack": "Getaway Car",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/c/4/e/0/b/bc4e0b83a69922d45f38889f7040a538.jpg",
+    "audiofile": "",
+    "duration": 299
+  },
+  {
+    "id": 734822,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Infallible",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/5/1/7/e/6/0517e69d96e57c50584134f150caab24.jpg",
+    "audiofile": "",
+    "duration": 322
+  },
+  {
+    "id": 601284,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Mouth",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/c/3/2/f/1/ec32f1c236fbd0d0c3d261131a14ea8c.jpg",
+    "audiofile": "",
+    "duration": 344
+  },
+  {
+    "id": 881982,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "About a Girl",
+    "coverOriginal": "/201905/21/8f50f283d551afc7b94b5d821ed85a96.jpeg",
+    "audiofile": "/201905/21/c33c96102ba4261d445b28483adc1a45.mp3",
+    "duration": 260,
+    "albumTitle": "MTV Unplugged In New York",
+    "year": "2008"
+  },
+  {
+    "id": 611840,
+    "titleExecutorFull": "Mad Season",
+    "titleTrack": "I Don't Know Anything",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/0/1/2/d/4/2012d41b2ea78d6152c490d8f22c44b1.jpg",
+    "audiofile": "",
+    "duration": 302
+  },
+  {
+    "id": 592605,
+    "titleExecutorFull": "Candlebox",
+    "titleTrack": "Into the Sun",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/4/2/7/2/1/742721b0fb3aba65dbfe370f0b62b3a4.jpg",
+    "audiofile": "",
+    "duration": 293
+  },
+  {
+    "id": 705477,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Aero Zeppelin",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/7/8/f/8/3/a78f83c0eac1e84a49388d8500f0012a.jpg",
+    "audiofile": "",
+    "duration": 281
+  },
+  {
+    "id": 735014,
+    "titleExecutorFull": "Skin Yard",
+    "titleTrack": "Blindfold",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/e/1/6/0/c/ce160ceedb132cfdc96fb21c74e78321.jpg",
+    "audiofile": "",
+    "duration": 254
+  },
+  {
+    "id": 592321,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "2 X 4",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/7/5/f/1/e/675f1e08441ef666cc95dea30394ab40.jpg",
+    "audiofile": "",
+    "duration": 240
+  },
+  {
+    "id": 597694,
+    "titleExecutorFull": "Jerry Cantrell",
+    "titleTrack": "Chemical Tribe",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/5/7/9/4/c/45794c683277232356d521ec8363d259.jpg",
+    "audiofile": "",
+    "duration": 395
+  },
+  {
+    "id": 594730,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Aneurysm",
+    "coverOriginal": "//cdn-images.audioaddict.com/8/f/e/1/9/f/8fe19fee44d96a9a441c9e94ccd947c3.jpg",
+    "audiofile": "",
+    "duration": 276
+  },
+  {
+    "id": 592913,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Hang On",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 251
+  },
+  {
+    "id": 594780,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Frances Farmer Will Have Her Revenge On Seattle",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/c/1/c/9/c/4c1c9c65cd283784b061ab95eee13207.jpg",
+    "audiofile": "",
+    "duration": 249
+  },
+  {
+    "id": 592925,
+    "titleExecutorFull": "Days of the New",
+    "titleTrack": "Where Are You",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/c/e/5/5/7/ace557daf2e32bcb2d6d16593a8a8891.jpg",
+    "audiofile": "",
+    "duration": 213
+  },
+  {
+    "id": 705490,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Turnaround",
+    "coverOriginal": "//cdn-images.audioaddict.com/d/3/0/a/a/4/d30aa4baf14455e04f2735095937b737.jpg",
+    "audiofile": "",
+    "duration": 139
+  },
+  {
+    "id": 592440,
+    "titleExecutorFull": "Blind Melon",
+    "titleTrack": "Soul One",
+    "coverOriginal": "//cdn-images.audioaddict.com/7/6/9/0/e/0/7690e010e99c6a11bd2c4f0aea30ffaf.jpg",
+    "audiofile": "",
+    "duration": 195
+  },
+  {
+    "id": 600844,
+    "titleExecutorFull": "Hole",
+    "titleTrack": "Garbage Man",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/6/a/b/1/1/46ab11b28cf105d2a66aba2cbd999466.jpg",
+    "audiofile": "",
+    "duration": 199
+  },
+  {
+    "id": 592831,
+    "titleExecutorFull": "Creed",
+    "titleTrack": "Suddenly",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/1/1/1/8/6/e111863f6c1d99a36bd34848865adf43.jpg",
+    "audiofile": "",
+    "duration": 211
+  },
+  {
+    "id": 597113,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Dirt",
+    "coverOriginal": "//cdn-images.audioaddict.com/4/7/5/f/4/3/475f43ab68e4353b53964ed0df1e83a6.jpg",
+    "audiofile": "",
+    "duration": 316
+  },
+  {
+    "id": 598086,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Jeremy",
+    "coverOriginal": "//cdn-images.audioaddict.com/c/9/5/a/5/a/c95a5af8748285444b41a7812eedeffc.jpg",
+    "audiofile": "",
+    "duration": 319
+  },
+  {
+    "id": 597315,
+    "titleExecutorFull": "Morphine",
+    "titleTrack": "Murder For The Money",
+    "coverOriginal": "//cdn-images.audioaddict.com/9/3/f/7/8/4/93f784eee452109c424884fb38294a5f.jpg",
+    "audiofile": "",
+    "duration": 216
+  },
+  {
+    "id": 897009,
+    "titleExecutorFull": "Three Finger Lid",
+    "titleTrack": "Thirty Minutes",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/b/e/b/2/6/0beb26b77dee8f1cb8358b5a4e10c249.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 597170,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "Rotten Apple",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/d/a/0/8/0/0da080e848ffd742729912b565a13356.jpg",
+    "audiofile": "",
+    "duration": 418
+  },
+  {
+    "id": 735104,
+    "titleExecutorFull": "Tad",
+    "titleTrack": "Luminol",
+    "coverOriginal": "//cdn-images.audioaddict.com/2/7/c/b/b/f/27cbbfc5cb87e25904fd5be5b112d9ae.jpg",
+    "audiofile": "",
+    "duration": 282
+  },
+  {
+    "id": 734441,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Distant Voices",
+    "coverOriginal": "//cdn-images.audioaddict.com/e/3/4/e/f/e/e34efe7477f47debbeea330e47dc891b.jpg",
+    "audiofile": "",
+    "duration": 399
+  },
+  {
+    "id": 594402,
+    "titleExecutorFull": "Meat Puppets",
+    "titleTrack": "Backwater",
+    "coverOriginal": "//cdn-images.audioaddict.com/0/9/2/d/1/b/092d1b36a881e8a4b9d76c775f381ca4.jpg",
+    "audiofile": "",
+    "duration": 219
+  },
+  {
+    "id": 734931,
+    "titleExecutorFull": "Seaweed",
+    "titleTrack": "Not Saying Anything",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/0/8/4/7/8/a08478a9edf79a8b208f6d9a2f332d10.jpg",
+    "audiofile": "",
+    "duration": 245
+  },
+  {
+    "id": 598160,
+    "titleExecutorFull": "The Breeders",
+    "titleTrack": "Cannonball",
+    "coverOriginal": "//cdn-images.audioaddict.com/6/d/d/6/d/b/6dd6dbf165117a73defa86b261598433.jpg",
+    "audiofile": "",
+    "duration": 215
+  },
+  {
+    "id": 903533,
+    "titleExecutorFull": "Bush",
+    "titleTrack": "Broken in Paradise",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/4/2/d/7/a/f42d7a32bab84b2eeeac6e42cec01081.jpg",
+    "audiofile": "",
+    "duration": 258
+  },
+  {
+    "id": 594943,
+    "titleExecutorFull": "Nirvana",
+    "titleTrack": "Territorial Pissings",
+    "coverOriginal": "//cdn-images.audioaddict.com/f/a/1/6/f/b/fa16fb0c8e3a1a6a173bbac1c5fbad3a.jpg",
+    "audiofile": "",
+    "duration": 133
+  },
+  {
+    "id": 609298,
+    "titleExecutorFull": "Pearl Jam",
+    "titleTrack": "Footsteps",
+    "coverOriginal": "//cdn-images.audioaddict.com/a/2/4/9/7/c/a2497c4d1c3b9f7e9c230873f6488026.jpg",
+    "audiofile": "",
+    "duration": 234
+  },
+  {
+    "id": 598837,
+    "titleExecutorFull": "Veruca Salt",
+    "titleTrack": "Closer",
+    "coverOriginal": "//cdn-images.audioaddict.com/b/7/0/b/8/e/b70b8e580dadcf0e52dabad021596b24.jpg",
+    "audiofile": "",
+    "duration": 207
+  },
+  {
+    "id": 597069,
+    "titleExecutorFull": "The Folk Implosion",
+    "titleTrack": "Natural One",
+    "coverOriginal": "//cdn-images.audioaddict.com/5/0/7/4/6/4/5074642eaba820f96852ea0b63134a2d.jpg",
+    "audiofile": "",
+    "duration": 191
+  },
+  {
+    "id": 597126,
+    "titleExecutorFull": "Alice In Chains",
+    "titleTrack": "God Smack",
+    "coverOriginal": "//cdn-images.audioaddict.com/1/e/0/a/f/3/1e0af33a4c68afc4f68a7d0501e15083.jpg",
+    "audiofile": "",
+    "duration": 230
+  }
+]
